@@ -297,7 +297,8 @@
      no shadow. */
   .product-detail__media {
     display: flex; flex-direction: column;
-    background: color-mix(in srgb, var(--paper-leaf) 25%, var(--paper));
+    /* V81: limewash page ground — cutout bucket floats without a backdrop box. */
+    background: var(--limewash);
     border: 1px solid var(--border);
     border-radius: var(--r-panel); overflow: hidden;
   }
@@ -349,7 +350,8 @@
     <div class="product-detail__hero" data-reveal>
       <figure class="product-detail__media">
         <div class="product-detail__panel">
-          <picture><source type="image/avif" srcset="../../assets/images/ecosystem/prakritik-emulsion-solo-v70-640.avif 640w, ../../assets/images/ecosystem/prakritik-emulsion-solo-v70-960.avif 960w" sizes="(min-width: 1200px) 630px, (min-width: 1024px) 55vw, calc(100vw - 2.5rem)"><source type="image/webp" srcset="../../assets/images/ecosystem/prakritik-emulsion-solo-v70-640.webp 640w, ../../assets/images/ecosystem/prakritik-emulsion-solo-v70-960.webp 960w" sizes="(min-width: 1200px) 630px, (min-width: 1024px) 55vw, calc(100vw - 2.5rem)"><img class="media-product" loading="eager" fetchpriority="high"  src="../../assets/images/ecosystem/prakritik-emulsion-solo-v70-960.jpg" alt="Prakritik Emulsion paint pack — a clean single Emulsion bucket from the Prakritik Paint range" width="960" height="1199" decoding="async"></picture>
+          <!-- V81: transparent bucket cutout on the limewash ground. -->
+          <picture><source type="image/webp" srcset="../../assets/images/client/prakritik-emulsion-single-cut.webp"><img class="media-product" src="../../assets/images/client/prakritik-emulsion-single-cut.png" alt="Prakritik Emulsion paint pack — a clean single Emulsion bucket from the Prakritik Paint range" width="1122" height="1402" loading="eager" fetchpriority="high" decoding="async"></picture>
         </div>
         <div class="product-detail__strip" aria-hidden="true">
           <picture><source type="image/webp" srcset="../../assets/editorial/exterior-finish-study.webp"><img class="media-strip" src="../../assets/editorial/exterior-finish-study.jpg" alt="" width="1344" height="768" loading="lazy" decoding="async"></picture>

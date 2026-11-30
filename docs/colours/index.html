@@ -283,6 +283,24 @@
   }
   .colour-readout__hint { font-size: 0.9375rem; color: var(--fg-muted); max-width: 26rem; }
 
+  /* ===== V81 client corrections (WhatsApp review, batch 1) ===== */
+  #wall-preview .section-heading__desc { text-align: left; hyphens: none; }
+  /* Client (Hindi): "wall color choose karne ka option samne hi hona chahiye,
+     otherwise interaction to site will be missed" — inline chooser under
+     the wall, inside the wall-preview section. */
+  .wall-inline-chooser { margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+  .wall-inline-chooser__head {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem;
+    margin-bottom: 0.875rem;
+  }
+  .wall-inline-chooser__title {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(1.125rem, 2vw, 1.375rem); color: var(--charcoal);
+  }
+  .wall-inline-chooser__note { font-size: 0.8125rem; color: var(--fg-muted); }
+  .wall-inline-chooser .shade-grid { grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); }
+  .wall-inline-chooser__more { margin-top: 0.875rem; }
+
   .colour-tabs {
     display: inline-flex; border: 1px solid var(--border); border-radius: var(--r-pill);
     overflow: hidden; background: var(--paper);
@@ -472,6 +490,141 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               <span class="copy-btn__label">Copy link to this shade</span>
             </button>
+          </p>
+        </div>
+
+        <!-- V81: shade chooser placed right in front (client instruction) —
+             the twelve Signature swatches render directly under the wall;
+             selecting here drives the same wall preview and readout. -->
+        <div class="wall-inline-chooser" role="group" aria-label="Choose a shade for the wall preview">
+          <div class="wall-inline-chooser__head">
+            <h3 class="wall-inline-chooser__title">Choose a shade</h3>
+            <span class="wall-inline-chooser__note">Tap a swatch — the wall changes instantly.</span>
+          </div>
+          <div class="shade-grid" role="radiogroup" aria-label="Signature Collection shades (inline chooser)">
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #F5EDE0;"
+                  data-shade="#F5EDE0"
+                  data-shade-name="Ivory White"
+                  data-shade-code="GK-101"
+                  aria-label="Ivory White — GK-101">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Ivory White</span>
+            <span class="shade__code">GK-101</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #EFE4CE;"
+                  data-shade="#EFE4CE"
+                  data-shade-name="Pearl Cream"
+                  data-shade-code="GK-102"
+                  aria-label="Pearl Cream — GK-102">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Pearl Cream</span>
+            <span class="shade__code">GK-102</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #E0CDA5;"
+                  data-shade="#E0CDA5"
+                  data-shade-name="Sand Beige"
+                  data-shade-code="GK-103"
+                  aria-label="Sand Beige — GK-103">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Sand Beige</span>
+            <span class="shade__code">GK-103</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #F8AE03;"
+                  data-shade="#F8AE03"
+                  data-shade-name="Mango Yellow"
+                  data-shade-code="GK-104"
+                  aria-label="Mango Yellow — GK-104">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Mango Yellow</span>
+            <span class="shade__code">GK-104</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #D58F18;"
+                  data-shade="#D58F18"
+                  data-shade-name="Turmeric Glow"
+                  data-shade-code="GK-105"
+                  aria-label="Turmeric Glow — GK-105">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Turmeric Glow</span>
+            <span class="shade__code">GK-105</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #985A36;"
+                  data-shade="#985A36"
+                  data-shade-name="Earth Brown"
+                  data-shade-code="GK-106"
+                  aria-label="Earth Brown — GK-106">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Earth Brown</span>
+            <span class="shade__code">GK-106</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #1E4825;"
+                  data-shade="#1E4825"
+                  data-shade-name="Forest Green"
+                  data-shade-code="GK-107"
+                  aria-label="Forest Green — GK-107">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Forest Green</span>
+            <span class="shade__code">GK-107</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #6D9A57;"
+                  data-shade="#6D9A57"
+                  data-shade-name="Neem Green"
+                  data-shade-code="GK-108"
+                  aria-label="Neem Green — GK-108">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Neem Green</span>
+            <span class="shade__code">GK-108</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #8BC3E7;"
+                  data-shade="#8BC3E7"
+                  data-shade-name="Sky Blue"
+                  data-shade-code="GK-109"
+                  aria-label="Sky Blue — GK-109">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Sky Blue</span>
+            <span class="shade__code">GK-109</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #024AA3;"
+                  data-shade="#024AA3"
+                  data-shade-name="Ocean Blue"
+                  data-shade-code="GK-110"
+                  aria-label="Ocean Blue — GK-110">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Ocean Blue</span>
+            <span class="shade__code">GK-110</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #D14B1D;"
+                  data-shade="#D14B1D"
+                  data-shade-name="Terracotta Sunset"
+                  data-shade-code="GK-111"
+                  aria-label="Terracotta Sunset — GK-111">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Terracotta Sunset</span>
+            <span class="shade__code">GK-111</span>
+          </button>
+          <button type="button" class="shade" role="radio" aria-checked="false"
+                  style="--shade: #A3301E;"
+                  data-shade="#A3301E"
+                  data-shade-name="Brick Red"
+                  data-shade-code="GK-112"
+                  aria-label="Brick Red — GK-112">
+            <span class="shade__chip" aria-hidden="true"></span>
+            <span class="shade__name">Brick Red</span>
+            <span class="shade__code">GK-112</span>
+          </button>
+          </div>
+          <p class="wall-inline-chooser__more">
+            <a class="btn btn--outline" href="#premium">Premium collection GK-201&ndash;230 below</a>
           </p>
         </div>
       </div>

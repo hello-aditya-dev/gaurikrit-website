@@ -74,6 +74,31 @@ global $SHADE_SIGNATURE, $SHADE_PREMIUM_GROUPS;
   }
   .colour-readout__hint { font-size: 0.9375rem; color: var(--fg-muted); max-width: 26rem; }
 
+  /* ===== V81 client corrections (WhatsApp review, batch 1) =====
+     Client: "don't justify the alignment of this body text" — the wall
+     preview desc reads left-aligned. */
+  #wall-preview .section-heading__desc { text-align: left; hyphens: none; }
+  /* Client (Hindi): "wall color choose karne ka option samne hi hona chahiye,
+     otherwise interaction to site will be missed" — the shade chooser sits
+     INSIDE the wall-preview section, directly under the wall, so the
+     interaction is impossible to miss. Same [data-shade] buttons as the
+     collection grids; the colour-study JS binds every swatch in the
+     wrapper, so both choosers stay in sync. */
+  .wall-inline-chooser { margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+  .wall-inline-chooser__head {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem;
+    margin-bottom: 0.875rem;
+  }
+  .wall-inline-chooser__title {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(1.125rem, 2vw, 1.375rem); color: var(--charcoal);
+  }
+  .wall-inline-chooser__note { font-size: 0.8125rem; color: var(--fg-muted); }
+  .wall-inline-chooser .shade-grid {
+    grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr));
+  }
+  .wall-inline-chooser__more { margin-top: 0.875rem; }
+
   /* Collection segmented control (§12 / §44). */
   .colour-tabs {
     display: inline-flex; border: 1px solid var(--border); border-radius: var(--r-pill);
@@ -284,6 +309,33 @@ global $SHADE_SIGNATURE, $SHADE_PREMIUM_GROUPS;
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               <span class="copy-btn__label">Copy link to this shade</span>
             </button>
+          </p>
+        </div>
+
+        <!-- V81: shade chooser placed right in front (client instruction) —
+             the twelve Signature swatches render directly under the wall;
+             selecting here drives the same wall preview and readout. -->
+        <div class="wall-inline-chooser" role="group" aria-label="Choose a shade for the wall preview">
+          <div class="wall-inline-chooser__head">
+            <h3 class="wall-inline-chooser__title">Choose a shade</h3>
+            <span class="wall-inline-chooser__note">Tap a swatch — the wall changes instantly.</span>
+          </div>
+          <div class="shade-grid" role="radiogroup" aria-label="Signature Collection shades (inline chooser)">
+            <?php foreach ($SHADE_SIGNATURE as $shade): ?>
+              <button type="button" class="shade" role="radio" aria-checked="false"
+                      style="--shade: <?= e($shade['hex']) ?>;"
+                      data-shade="<?= e($shade['hex']) ?>"
+                      data-shade-name="<?= e($shade['name']) ?>"
+                      data-shade-code="<?= e($shade['code']) ?>"
+                      aria-label="<?= e($shade['name']) ?> — <?= e($shade['code']) ?>">
+                <span class="shade__chip" aria-hidden="true"></span>
+                <span class="shade__name"><?= e($shade['name']) ?></span>
+                <span class="shade__code"><?= e($shade['code']) ?></span>
+              </button>
+            <?php endforeach; ?>
+          </div>
+          <p class="wall-inline-chooser__more">
+            <a class="btn btn--outline" href="#premium">Premium collection GK-201&ndash;230 below</a>
           </p>
         </div>
       </div>

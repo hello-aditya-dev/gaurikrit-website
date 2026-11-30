@@ -263,6 +263,8 @@
     border: 1px solid var(--border); border-radius: var(--r-panel);
     overflow: hidden; background: var(--paper); margin: 0;
   }
+  /* V81: the cutout utility box floats on the page ground (limewash). */
+  .family-section__photo--cutout { background: var(--limewash); }
   .family-section__photo img {
     display: block; width: 100%; height: auto;
     transition: transform var(--dur) var(--ease);
@@ -716,8 +718,8 @@
         </div>
       </div>
       <figure class="family-section__photo" aria-label="Bio-Briquettes — official Gaurikrit product artwork">
-        <picture><source type="image/avif" srcset="../assets/images/ecosystem/bio-briquettes-clean-640.avif 640w, ../assets/images/ecosystem/bio-briquettes-clean-960.avif 960w, ../assets/images/ecosystem/bio-briquettes-clean-1024.avif 1024w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><source type="image/webp" srcset="../assets/images/ecosystem/bio-briquettes-clean-640.webp 640w, ../assets/images/ecosystem/bio-briquettes-clean-960.webp 960w, ../assets/images/ecosystem/bio-briquettes-clean-1024.webp 1024w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><img  src="../assets/images/ecosystem/bio-briquettes-clean-1024.jpg" alt="Gaurikrit Bio-Briquettes — actual briquette product on a neutral background. Futureline product, not yet in production." width="635" height="389" loading="lazy" decoding="async"></picture>
-        <figcaption>Bio-Briquettes — actual product photograph. Futureline, not yet in production.</figcaption>
+        <picture><source type="image/avif" srcset="../assets/images/ecosystem/bio-briquettes-full-640.avif 640w, ../assets/images/ecosystem/bio-briquettes-full-960.avif 960w, ../assets/images/ecosystem/bio-briquettes-full-1024.avif 1024w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><source type="image/webp" srcset="../assets/images/ecosystem/bio-briquettes-full-640.webp 640w, ../assets/images/ecosystem/bio-briquettes-full-960.webp 960w, ../assets/images/ecosystem/bio-briquettes-full-1024.webp 1024w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><img  src="../assets/images/ecosystem/bio-briquettes-full-1024.jpg" alt="Gaurikrit Bio-Briquettes — official client product artwork. Futureline product, not yet in production." width="1024" height="1024" loading="lazy" decoding="async"></picture>
+        <figcaption>Bio-Briquettes — official product artwork. Futureline, not yet in production; the artwork is the client&#39;s supplied visual, not a documented specification.</figcaption>
       </figure>
     </div>
   </div>
@@ -751,9 +753,9 @@
           <a class="btn btn--outline" href="../contact/?interest=utility-products">Enquire About Eco Utility Products</a>
         </div>
       </div>
-      <figure class="family-section__photo" aria-label="Eco Utility Products — official Gaurikrit product artwork">
-        <picture><source type="image/avif" srcset="../assets/images/ecosystem/eco-utility-box-640.avif 640w, ../assets/images/ecosystem/eco-utility-box-960.avif 960w, ../assets/images/ecosystem/eco-utility-box-1280.avif 1280w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><source type="image/webp" srcset="../assets/images/ecosystem/eco-utility-box-640.webp 640w, ../assets/images/ecosystem/eco-utility-box-960.webp 960w, ../assets/images/ecosystem/eco-utility-box-1280.webp 1280w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><img  src="../assets/images/ecosystem/eco-utility-box-1280.jpg" alt="Gaurikrit Eco Utility Products — kraft packaging on a natural background. Futureline product direction, not yet in production." width="1280" height="1024" loading="lazy" decoding="async"></picture>
-        <figcaption>Eco Utility Products — actual product photograph. Futureline, not yet in production.</figcaption>
+      <figure class="family-section__photo family-section__photo--cutout" aria-label="Eco Utility Products — official Gaurikrit product artwork">
+        <picture><source type="image/webp" srcset="../assets/images/ecosystem/utility-box-cut-640.webp 640w, ../assets/images/ecosystem/utility-box-cut-960.webp 960w, ../assets/images/ecosystem/utility-box-cut-1280.webp 1280w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><img src="../assets/images/ecosystem/utility-box-cut-1280.png" alt="Gaurikrit Eco Utility Products — kraft packaging. Futureline product direction, not yet in production." width="1280" height="1024" loading="lazy" decoding="async"></picture>
+        <figcaption>Eco Utility Products — product photograph. Futureline, not yet in production.</figcaption>
       </figure>
     </div>
   </div>

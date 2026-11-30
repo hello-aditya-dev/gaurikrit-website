@@ -81,6 +81,21 @@ $measurementItems = [
     border-top: 1px solid var(--border); letter-spacing: 0.02em;
     font-style: italic;
   }
+
+  /* ===== V81 client corrections (WhatsApp review, batch 1) =====
+     1. Marked headings must sit on ONE line on desktop (client:
+        "headline should be in single line" / "why heading is in two lines?").
+        width: max-content lets the h2 extend past the 48rem head cap while
+        the desc below keeps its readable measure. Mobile keeps wrapping. */
+  @media (min-width: 1024px) {
+    .section-heading__title--one-line { white-space: nowrap; width: max-content; max-width: none; }
+  }
+  /* 2. Client: "no need to justify this body text" / "Also no need to
+        justify the body text" / "same inputs on this image as on the
+        previous one" — the marked section descs read left-aligned. */
+  #replacing .section-heading__desc,
+  #measurement .section-heading__desc,
+  #campus-concept .section-heading__desc { text-align: left; hyphens: none; }
 </style>
 
 <!-- ============================================================
@@ -108,12 +123,12 @@ $measurementItems = [
       </div>
       <figure class="sustain-hero__plate">
         <picture>
-          <source type="image/avif" srcset="<?= eco_srcset('rawmat-cakes', [640, 960, 1280]) ?>"
+          <source type="image/avif" srcset="<?= eco_srcset('cow-dung-pile3', [640, 960, 1280, 1536]) ?>"
                   sizes="(min-width: 1024px) 44vw, calc(100vw - 2.5rem)">
-          <source type="image/webp" srcset="<?= eco_srcset_webp('rawmat-cakes', [640, 960, 1280]) ?>"
+          <source type="image/webp" srcset="<?= eco_srcset_webp('cow-dung-pile3', [640, 960, 1280, 1536]) ?>"
                   sizes="(min-width: 1024px) 44vw, calc(100vw - 2.5rem)">
-          <img src="<?= asset_url('/assets/images/ecosystem/rawmat-cakes-1280.jpg') ?>"
-               alt="Cow dung — the raw material at the start of the circular cycle"
+          <img src="<?= asset_url('/assets/images/ecosystem/cow-dung-pile3-1280.jpg') ?>"
+               alt="Cow dung piled at a rural shelter — the raw material at the start of the circular cycle"
                width="1280" height="720"
                loading="eager" fetchpriority="high" decoding="async">
         </picture>
@@ -129,7 +144,8 @@ $measurementItems = [
   <div class="container">
     <div class="sustain-section__head section-heading section-heading--left" data-reveal>
       <span class="section-heading__eyebrow">Section 01 — Circular Economy</span>
-      <h2 class="section-heading__title" id="circ-title">The cycle is the product system</h2>
+      <!-- V81: client-supplied headline (verbatim) — replaced "The cycle is the product system" -->
+      <h2 class="section-heading__title" id="circ-title">Nothing Goes to Waste</h2>
       <p class="section-heading__desc">
         Gaurikrit's circular model describes how the resource enters, is
         developed, becomes useful products — and how the material cycle
@@ -163,7 +179,7 @@ $measurementItems = [
   <div class="container">
     <div class="section-heading section-heading--left" data-reveal style="max-width: 48rem; margin-bottom: 2rem;">
       <span class="section-heading__eyebrow">Material Journey</span>
-      <h2 class="section-heading__title" id="journey-infographic-title">From Cow Dung to a Greener Future</h2>
+      <h2 class="section-heading__title section-heading__title--one-line" id="journey-infographic-title">From Cow Dung to a Greener Future</h2>
     </div>
     <figure class="journey-infographic" data-reveal>
       <picture>
@@ -194,57 +210,78 @@ $measurementItems = [
         not extraction.
       </p>
     </div>
-    <!-- V18 §26: three REAL outcomes — wall coatings (real paint), fuel /
-         log application (cow-dung logs), wider material
-         directions. The log imagery appears ONCE on this page (never at
-         the same large scale elsewhere). -->
+    <!-- V81: client — "on sustainability page, use all four product line images -
+         only product, like (Eco-Paints, Cow-Dung Logs, Bio-Briquettes, Utility
+         Products)". Four product-line cards, product photography only. -->
     <div class="resource-steps" data-reveal-stagger>
       <article class="resource-step">
         <figure class="resource-step__figure resource-step__figure--plate">
           <picture>
             <source type="image/avif" srcset="<?= eco_srcset('prakritik-distemper', [640, 960, 1280]) ?>"
-                    sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)">
+                    sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
             <source type="image/webp" srcset="<?= eco_srcset_webp('prakritik-distemper', [640, 960, 1280]) ?>"
-                    sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)">
+                    sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
             <img src="<?= asset_url('/assets/images/ecosystem/prakritik-distemper-960.jpg') ?>"
-                 alt="Prakritik Distemper paint pack — the documented wall-coating outcome"
-                 width="960" height="1173" loading="lazy" decoding="async">
+                 alt="Prakritik Distemper paint pack — the Eco-Paints product"
+                 width="960" height="720" loading="lazy" decoding="async">
           </picture>
         </figure>
         <div class="resource-step__caption">
           <span class="resource-step__kicker">Outcome — Wall Coatings</span>
-          <h3 class="resource-step__title">Prakritik Paint</h3>
+          <h3 class="resource-step__title">Eco-Paints</h3>
           <p class="resource-step__desc">The documented family — real wall coatings in Distemper and Emulsion formats.</p>
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure">
+        <figure class="resource-step__figure resource-step__figure--plate">
           <picture>
             <source type="image/avif" srcset="<?= eco_srcset('gocast-material', [640, 960, 1280]) ?>"
-                    sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)">
+                    sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
             <source type="image/webp" srcset="<?= eco_srcset_webp('gocast-material', [640, 960, 1280]) ?>"
-                    sizes="(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)">
+                    sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
             <img src="<?= asset_url('/assets/images/ecosystem/gocast-material-960.jpg') ?>"
-                 alt="Cow-dung log material — the fuel and log application direction"
+                 alt="Cow-Dung Logs — the fuel and log application direction"
                  width="960" height="640" loading="lazy" decoding="async">
           </picture>
         </figure>
         <div class="resource-step__caption">
-          <span class="resource-step__kicker">Outcome — Fuel &amp; Log Application</span>
-          <h3 class="resource-step__title">Cow-dung log material</h3>
+          <span class="resource-step__kicker">Direction — Fuel &amp; Log Application</span>
+          <h3 class="resource-step__title">Cow-Dung Logs</h3>
           <p class="resource-step__desc">Log material for fuel and traditional applications, in development.</p>
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure">
-          <img src="<?= asset_url('/assets/editorial/courtyard-study.jpg') ?>"
-               alt="Lime-plastered courtyard — wider material directions"
-               width="1344" height="768" loading="lazy" decoding="async">
+        <figure class="resource-step__figure resource-step__figure--plate">
+          <picture>
+            <source type="image/avif" srcset="<?= eco_srcset('bio-briquettes-clean', [640, 960, 1024]) ?>"
+                    sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
+            <source type="image/webp" srcset="<?= eco_srcset_webp('bio-briquettes-clean', [640, 960, 1024]) ?>"
+                    sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
+            <img src="<?= asset_url('/assets/images/ecosystem/bio-briquettes-clean-960.jpg') ?>"
+                 alt="Bio-Briquettes — biomass fuel briquettes. Futureline product, not yet in production."
+                 width="635" height="389" loading="lazy" decoding="async">
+          </picture>
         </figure>
         <div class="resource-step__caption">
-          <span class="resource-step__kicker">Outcome — Wider Directions</span>
-          <h3 class="resource-step__title">Everyday material directions</h3>
-          <p class="resource-step__desc">Utility and everyday-use directions from the same material base.</p>
+          <span class="resource-step__kicker">Futureline — Fuel Briquettes</span>
+          <h3 class="resource-step__title">Bio-Briquettes</h3>
+          <p class="resource-step__desc">Biomass fuel briquettes — a Futureline product, not yet in production.</p>
+        </div>
+      </article>
+      <article class="resource-step">
+        <figure class="resource-step__figure resource-step__figure--plate">
+          <picture>
+            <source type="image/webp" srcset="<?= asset_url('/assets/images/ecosystem/utility-box-cut-640.webp') ?> 640w, <?= asset_url('/assets/images/ecosystem/utility-box-cut-960.webp') ?> 960w, <?= asset_url('/assets/images/ecosystem/utility-box-cut-1280.webp') ?> 1280w"
+                    sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
+            <img src="<?= asset_url('/assets/images/ecosystem/utility-box-cut-960.png') ?>"
+                 alt="Gaurikrit Eco Utility Products — kraft packaging. Futureline product, not yet in production."
+                 width="960" height="768" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+        <div class="resource-step__caption">
+          <span class="resource-step__kicker">Futureline — Everyday Utility</span>
+          <h3 class="resource-step__title">Eco Utility Products</h3>
+          <p class="resource-step__desc">Practical daily-use products from naturally derived materials — not yet in production.</p>
         </div>
       </article>
     </div>
@@ -353,7 +390,7 @@ $measurementItems = [
   <div class="container">
     <div class="sustain-section__head section-heading section-heading--left" data-reveal>
       <span class="section-heading__eyebrow">Section 06 — Measurement Framework</span>
-      <h2 class="section-heading__title" id="meas-title">How progress can be measured</h2>
+      <h2 class="section-heading__title section-heading__title--one-line" id="meas-title">How progress can be measured</h2>
       <p class="section-heading__desc">
         Quantified impact is published only when verified project data exists.
         Nothing on this page is a projected, estimated or aspirational number.
@@ -377,11 +414,11 @@ $measurementItems = [
 <!-- ============================================================
      CLIENT CAMPUS CONCEPT — illustrative visual
      ============================================================ -->
-<section class="section section--paper" aria-labelledby="campus-concept-title">
+<section class="section section--paper" id="campus-concept" aria-labelledby="campus-concept-title">
   <div class="container">
     <div class="section-heading section-heading--left" data-reveal style="max-width: 48rem; margin-bottom: 2rem;">
       <span class="section-heading__eyebrow">Future Vision</span>
-      <h2 class="section-heading__title" id="campus-concept-title">A Direction for a Circular Campus</h2>
+      <h2 class="section-heading__title section-heading__title--one-line" id="campus-concept-title">A Direction for a Circular Campus</h2>
       <p class="section-heading__desc">
         A future Gaurikrit campus could integrate
         cattle care, resource recovery and sustainable production.

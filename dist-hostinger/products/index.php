@@ -83,6 +83,9 @@ $emulsion    = get_product('prakritik-emulsion');
     border: 1px solid var(--border); border-radius: var(--r-panel);
     overflow: hidden; background: var(--paper); margin: 0;
   }
+  /* V81: the cutout utility box floats on the page ground (limewash),
+     matching the client's "only product" reference. */
+  .family-section__photo--cutout { background: var(--limewash); }
   .family-section__photo img {
     display: block; width: 100%; height: auto;
     transition: transform var(--dur) var(--ease);
@@ -708,22 +711,27 @@ $emulsion    = get_product('prakritik-emulsion');
           <a class="btn btn--outline" href="/contact/?interest=bio-coal-logs">Enquire About Bio-Briquettes</a>
         </div>
       </div>
-      <figure class="family-section__photo" aria-label="Bio-Briquettes — actual product photograph">
+      <figure class="family-section__photo" aria-label="Bio-Briquettes — official product artwork">
         <picture>
-          <source type="image/avif" srcset="<?= eco_srcset('bio-briquettes-clean', [640, 960, 1024]) ?>"
+          <!-- V81: client — "why one image is full and another one is zoomed in?
+               it has to be same for both. Either Zoomed in or full image":
+               Bio-Briquettes now shows the FULL official artwork, matching
+               the Cow-Dung Logs presentation above. -->
+          <source type="image/avif" srcset="<?= eco_srcset('bio-briquettes-full', [640, 960, 1024]) ?>"
                   sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)">
-          <source type="image/webp" srcset="<?= eco_srcset_webp('bio-briquettes-clean', [640, 960, 1024]) ?>"
+          <source type="image/webp" srcset="<?= eco_srcset_webp('bio-briquettes-full', [640, 960, 1024]) ?>"
                   sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)">
-          <img src="<?= asset_url('/assets/images/ecosystem/bio-briquettes-clean-1024.jpg') ?>"
-               alt="Gaurikrit Bio-Briquettes — actual briquette product on a neutral background. Futureline product, not yet in production."
-               width="635" height="389" loading="lazy" decoding="async">
+          <img src="<?= asset_url('/assets/images/ecosystem/bio-briquettes-full-1024.jpg') ?>"
+               alt="Gaurikrit Bio-Briquettes — official client product artwork. Futureline product, not yet in production."
+               width="1024" height="1024" loading="lazy" decoding="async">
         </picture>
-        <figcaption>Bio-Briquettes — actual product photograph. Futureline, not yet in production.</figcaption>
+        <figcaption>Bio-Briquettes — official product artwork. Futureline, not yet in production; the artwork is the client's supplied visual, not a documented specification.</figcaption>
       </figure>
     </div>
-    <!-- V42: removed Bio-Briquettes promotional poster (gbp-bio-briquettes). The clean
-         briquette crop above (bio-briquettes-clean, actual briquettes on neutral background,
-         no marketing text/icons) is the sole visual. Futureline status is stated in the copy. -->
+    <!-- V42: removed Bio-Briquettes promotional poster (gbp-bio-briquettes).
+         V81: client asked for presentation parity with Cow-Dung Logs — the
+         full official artwork above is the sole visual, and Futureline
+         status stays stated in the copy and caption. -->
   </div>
 </section>
 
@@ -757,17 +765,18 @@ $emulsion    = get_product('prakritik-emulsion');
           <a class="btn btn--outline" href="/contact/?interest=utility-products">Enquire About Eco Utility Products</a>
         </div>
       </div>
-      <figure class="family-section__photo" aria-label="Eco Utility Products — actual product photograph">
+      <figure class="family-section__photo family-section__photo--cutout" aria-label="Eco Utility Products — product photograph">
         <picture>
-          <source type="image/avif" srcset="<?= eco_srcset('eco-utility-box', [640, 960, 1280]) ?>"
+          <!-- V81: client — "place image of eco utility products." (reference:
+               the kraft box on a clean ground). The box is presented WITHOUT
+               its tabletop background, matching the client's reference. -->
+          <source type="image/webp" srcset="<?= asset_url('/assets/images/ecosystem/utility-box-cut-640.webp') ?> 640w, <?= asset_url('/assets/images/ecosystem/utility-box-cut-960.webp') ?> 960w, <?= asset_url('/assets/images/ecosystem/utility-box-cut-1280.webp') ?> 1280w"
                   sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)">
-          <source type="image/webp" srcset="<?= eco_srcset_webp('eco-utility-box', [640, 960, 1280]) ?>"
-                  sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)">
-          <img src="<?= asset_url('/assets/images/ecosystem/eco-utility-box-1280.jpg') ?>"
-               alt="Gaurikrit Eco Utility Products — kraft packaging on a natural background. Futureline product direction, not yet in production."
+          <img src="<?= asset_url('/assets/images/ecosystem/utility-box-cut-1280.png') ?>"
+               alt="Gaurikrit Eco Utility Products — kraft packaging. Futureline product direction, not yet in production."
                width="1280" height="1024" loading="lazy" decoding="async">
         </picture>
-        <figcaption>Eco Utility Products — actual product photograph. Futureline, not yet in production.</figcaption>
+        <figcaption>Eco Utility Products — product photograph. Futureline, not yet in production.</figcaption>
       </figure>
     </div>
     <!-- V42: removed Eco Utility promotional poster (showcase-utility). The clean kraft-box
