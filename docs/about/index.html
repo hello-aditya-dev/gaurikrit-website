@@ -256,7 +256,8 @@
     /* V70: widen text column from 5fr to 7fr so hero title fits on 2 lines (PDF p9) */
     .story-hero { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2.5rem, 5vw, 5rem); }
   }
-  .story-hero__lockup { display: flex; flex-direction: column; gap: 1rem; }
+  .story-hero__lockup { display: flex; flex-direction: column; gap: 0.375rem; }
+  /* V81: client — "why too much space been left, marked as green": quote→title gap trimmed. */
   .story-hero__quote {
     font-family: var(--font-display); font-size: clamp(1rem, 2vw, 1.25rem);
     font-style: italic; color: var(--forest); line-height: 1.5;
@@ -277,7 +278,8 @@
     box-shadow: 0 4px 24px rgba(16, 47, 32, 0.12);
   }
   .story-hero__image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .story-section { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+  /* V81: client — "reduce space marked as green": section rhythm trimmed. */
+  .story-section { padding-block: clamp(1.75rem, 3.5vw, 3.25rem); }
   .story-section__inner { max-width: 48rem; margin: 0 auto; }
   /* V68: opening narrative — widen to fill page width */
   .story-section__inner--wide { max-width: 72rem; }
@@ -363,9 +365,14 @@
   }
   .story-section__body--forest > p.story-section__closing {
     color: var(--paper);
-    background: color-mix(in srgb, var(--haldi) 15%, transparent);
+    /* V81: client — "this is the closing statement to highlighted". */
+    background: color-mix(in srgb, var(--haldi) 28%, transparent);
     border-left-color: var(--haldi);
+    font-size: 1.0625em;
+    padding: 1rem 1.25rem;
   }
+  /* V81: client — "no need to justify this": the defining statement is centered. */
+  .story-closing__statement { text-align: center; hyphens: none; }
   /* Forest section scoped classes (V38: explicit contrast — no opacity dimming) */
   .story-section__inner--forest { color: var(--paper); max-width: 42rem; margin-inline: auto; }
   .story-section__num--forest { color: var(--haldi); }
@@ -539,7 +546,7 @@
         </div>
       </div>
       <figure class="story-section__image">
-        <picture><source type="image/avif" srcset="../assets/images/ecosystem/cow-dung-pile3-640.avif 640w, ../assets/images/ecosystem/cow-dung-pile3-960.avif 960w, ../assets/images/ecosystem/cow-dung-pile3-1280.avif 1280w, ../assets/images/ecosystem/cow-dung-pile3-1536.avif 1536w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)"><source type="image/webp" srcset="../assets/images/ecosystem/cow-dung-pile3-640.webp 640w, ../assets/images/ecosystem/cow-dung-pile3-960.webp 960w, ../assets/images/ecosystem/cow-dung-pile3-1280.webp 1280w, ../assets/images/ecosystem/cow-dung-pile3-1536.webp 1536w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)"><img loading="eager" src="../assets/images/ecosystem/cow-dung-pile3-960.jpg" alt="A cow-dung pile with straw at a rural setting — the natural material that becomes a resource instead of waste" width="1536" height="864" decoding="async"></picture>
+        <picture><source type="image/avif" srcset="../assets/images/ecosystem/rawmat-shed-640.avif 640w, ../assets/images/ecosystem/rawmat-shed-960.avif 960w, ../assets/images/ecosystem/rawmat-shed-1280.avif 1280w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)"><source type="image/webp" srcset="../assets/images/ecosystem/rawmat-shed-640.webp 640w, ../assets/images/ecosystem/rawmat-shed-960.webp 960w, ../assets/images/ecosystem/rawmat-shed-1280.webp 1280w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)"><img loading="eager" src="../assets/images/ecosystem/rawmat-shed-960.jpg" alt="A cow-dung pile at a rural cattle yard with cows resting near a feed shelter — the natural material that becomes a resource instead of waste" width="1280" height="853" decoding="async"></picture>
         <figcaption>Cow dung — once seen as waste, now a resource for sustainable products.</figcaption>
       </figure>
     </div>
@@ -553,14 +560,13 @@
       <h2 class="story-section__title story-section__title--forest">From India&rsquo;s Traditions to India&rsquo;s Tomorrow &mdash; Building a Circular Economy</h2>
       <div class="story-section__body story-section__body--forest">
         <p>India has always understood something that the modern world is rediscovering:</p>
-        <p>Nature operates in cycles, not in waste.</p>
-        <p>What comes from the earth can often return to the earth or be transformed into something useful.</p>
+        <p>Nature operates in cycles, not in waste. What comes from the earth can often return to the earth or be transformed into something useful.</p>
         <p>Through cow-dung-based products, renewable biomass fuels, eco-friendly paints, biodegradable utility products, and future sustainable technologies, we envision an ecosystem where natural resources are continuously reimagined for productive use.</p>
         <p>An ecosystem that connects:</p>
         <p class="story-section__sequence">
           Animal Welfare &rarr; Farmer Livelihoods &rarr; Resource Recovery &rarr; Sustainable Products &rarr; Environmental Responsibility &rarr; National Growth
         </p>
-        <p>This is the circular economy we want to help build.</p>
+        <p>This is the circular economy we want to help build...</p>
         <ul class="story-section__list">
           <li>One where farmers become stakeholders in sustainability.</li>
           <li>One where rural resource creates new economic opportunities.</li>

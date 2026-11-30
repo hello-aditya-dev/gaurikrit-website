@@ -39,7 +39,9 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
     /* V70: widen text column from 5fr to 7fr so hero title fits on 2 lines (PDF p9) */
     .story-hero { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2.5rem, 5vw, 5rem); }
   }
-  .story-hero__lockup { display: flex; flex-direction: column; gap: 1rem; }
+  .story-hero__lockup { display: flex; flex-direction: column; gap: 0.375rem; }
+  /* V81: client — "why too much space been left, marked as green": the gap
+     between the opening quote and the hero title is trimmed. */
   .story-hero__quote {
     font-family: var(--font-display); font-size: clamp(1rem, 2vw, 1.25rem);
     font-style: italic; color: var(--forest); line-height: 1.5;
@@ -64,9 +66,10 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
     width: 100%; height: 100%; object-fit: cover; display: block;
   }
 
-  /* ===== Story sections ===== */
+  /* ===== Story sections =====
+     V81: client — "reduce space marked as green": section rhythm trimmed. */
   .story-section {
-    padding-block: clamp(2.5rem, 5vw, 4.5rem);
+    padding-block: clamp(1.75rem, 3.5vw, 3.25rem);
   }
   .story-section__inner {
     max-width: 48rem; margin: 0 auto;
@@ -169,9 +172,18 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
   }
   .story-section__body--forest > p.story-section__closing {
     color: var(--paper);
-    background: color-mix(in srgb, var(--haldi) 15%, transparent);
+    /* V81: client — "this is the closing statement to highlighted": the
+       forest-ground closing must read as a clearly highlighted block. */
+    background: color-mix(in srgb, var(--haldi) 28%, transparent);
     border-left-color: var(--haldi);
+    font-size: 1.0625em;
+    padding: 1rem 1.25rem;
   }
+
+  /* V81: client — "no need to justify this": the defining statement is
+     centered, never justified (the global p rule was winning over the
+     container's center). */
+  .story-closing__statement { text-align: center; hyphens: none; }
 
   /* Forest section scoped classes (V38: explicit contrast — no opacity dimming) */
   .story-section__inner--forest { color: var(--paper); max-width: 42rem; margin-inline: auto; }
@@ -411,13 +423,13 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
       </div>
       <figure class="story-section__image">
         <picture>
-          <source type="image/avif" srcset="<?= eco_srcset('cow-dung-pile3', [640, 960, 1280, 1536]) ?>"
+          <source type="image/avif" srcset="<?= eco_srcset('rawmat-shed', [640, 960, 1280]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
-          <source type="image/webp" srcset="<?= eco_srcset_webp('cow-dung-pile3', [640, 960, 1280, 1536]) ?>"
+          <source type="image/webp" srcset="<?= eco_srcset_webp('rawmat-shed', [640, 960, 1280]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
-          <img src="<?= asset_url('/assets/images/ecosystem/cow-dung-pile3-960.jpg') ?>"
-               alt="A cow-dung pile with straw at a rural setting — the natural material that becomes a resource instead of waste"
-               width="1536" height="864" loading="eager" decoding="async">
+          <img src="<?= asset_url('/assets/images/ecosystem/rawmat-shed-960.jpg') ?>"
+               alt="A cow-dung pile at a rural cattle yard with cows resting near a feed shelter — the natural material that becomes a resource instead of waste"
+               width="1280" height="853" loading="eager" decoding="async">
         </picture>
         <figcaption>Cow dung — once seen as waste, now a resource for sustainable products.</figcaption>
       </figure>
@@ -436,14 +448,17 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
       <h2 class="story-section__title story-section__title--forest">From India&rsquo;s Traditions to India&rsquo;s Tomorrow &mdash; Building a Circular Economy</h2>
       <div class="story-section__body story-section__body--forest">
         <p>India has always understood something that the modern world is rediscovering:</p>
-        <p>Nature operates in cycles, not in waste.</p>
-        <p>What comes from the earth can often return to the earth or be transformed into something useful.</p>
+        <!-- V81: client — "should be a stanca, rather than two separate lines":
+             the two statements read as one stanza. -->
+        <p>Nature operates in cycles, not in waste. What comes from the earth can often return to the earth or be transformed into something useful.</p>
         <p>Through cow-dung-based products, renewable biomass fuels, eco-friendly paints, biodegradable utility products, and future sustainable technologies, we envision an ecosystem where natural resources are continuously reimagined for productive use.</p>
         <p>An ecosystem that connects:</p>
         <p class="story-section__sequence">
           Animal Welfare &rarr; Farmer Livelihoods &rarr; Resource Recovery &rarr; Sustainable Products &rarr; Environmental Responsibility &rarr; National Growth
         </p>
-        <p>This is the circular economy we want to help build.</p>
+        <!-- V81: client — "in place of fullstop, it has to be three dots - sign
+             of continuation" (period replaced with three dots). -->
+        <p>This is the circular economy we want to help build...</p>
         <ul class="story-section__list">
           <li>One where farmers become stakeholders in sustainability.</li>
           <li>One where rural resource creates new economic opportunities.</li>

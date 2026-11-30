@@ -1316,8 +1316,11 @@ ul, ol { list-style: none; }
   padding-block: clamp(4rem, 7vw, 6rem);
   overflow: hidden;
 }
-.product-chapter--distemper { background: var(--paper-cool); }
-.product-chapter--emulsion  { background: var(--paper-leaf); }
+/* V81: client — "this page has different background color. please make it
+   same as home page BG color" — the product chapters sit on the same
+   limewash ground as the home page (no cool/leaf tinted sections). */
+.product-chapter--distemper { background: var(--limewash); }
+.product-chapter--emulsion  { background: var(--limewash); }
 
 /* Large split layout: visual 7 / copy 5, reversed on emulsion. */
 .product-chapter__inner {
@@ -1349,13 +1352,13 @@ ul, ol { list-style: none; }
   position: relative;
   display: flex;
   flex-direction: column;
-  background: color-mix(in srgb, var(--paper-cool) 25%, var(--paper));
+  background: var(--limewash);
   border: 1px solid var(--border);
   border-radius: var(--r-panel);
   overflow: hidden;
 }
 .product-chapter--emulsion .product-chapter__visual {
-  background: color-mix(in srgb, var(--paper-leaf) 25%, var(--paper));
+  background: var(--limewash);
 }
 .product-chapter__stage {
   position: relative;
@@ -3475,9 +3478,9 @@ ul, ol { list-style: none; }
   padding-top: calc(var(--header-h) + 2rem);
 }
 .product-detail--cool,
-.distemper-detail { background: var(--paper-cool); }
+.distemper-detail { background: var(--limewash); }
 .product-detail--warm,
-.emulsion-detail  { background: var(--paper-leaf); }
+.emulsion-detail  { background: var(--limewash); }
 
 .product-detail__hero,
 .pd-hero,
@@ -3516,7 +3519,7 @@ ul, ol { list-style: none; }
 .emulsion-hero__media {
   position: relative;
   aspect-ratio: 1;
-  background: linear-gradient(160deg, var(--paper), var(--limewash));
+  background: var(--limewash);
   border: 1px solid var(--border);
   border-top: 3px solid var(--indigo);
   border-radius: var(--r-panel);

@@ -670,3 +670,21 @@ they are optimized derivatives, not original PNGs.
   no Story1.1 section references it; placement TBD
 - `GBP Futureline Products Showcase-2.webp` — retired from homepage Stage 03;
   still exists in repo for provenance
+
+---
+
+## V81 — client WhatsApp review corrections (batch 1)
+
+Client review screenshots (10 WhatsApp images, 2026-11-30 batch) requested
+image changes; every derivative below comes from client-supplied originals
+only. Script of record: `scripts/derive_v81_client_corrections.py`.
+
+| Stem / change | Source original | Notes |
+|---------------|-----------------|-------|
+| `story-product-showcase` (re-derived, 1254×1254 native ladder) | `2026-11-14-update/Biodegradable Product Showcase.webp` | Client: "this is not the updated image" (About S3). Updated grass/hut rendition replaces the older flat-ground one; same 1254×1254 native ladder (no upscaling). |
+| `bio-briquettes-full` (new, 1024×1024 ladder) | `2026-10-29-update/GBP Bio-Briquettes.jpeg` | Client: "why one image is full and another one is zoomed in?" — Bio-Briquettes now shows the FULL official artwork, matching Cow-Dung Logs. Futureline status stays in copy + caption. |
+| `utility-box-cut` (new, transparent webp+png) | cutout of `eco-utility-box-1280.jpg` (client 2026-11 ZIP photograph) | Client: "place image of eco utility products." + "only product" pattern. Kraft box cut out (hand-marked silhouette polygon, 2px feather) — no tabletop/plants background. Used on Products §9 and the Sustainability four-card row. |
+| Hero/Stage imagery rotation (no new pixels) | existing client-supplied stems | Client: "this image needs to be change" / "this one also" / "this one too" — the three dung-pile placements rotate distinct client photographs: Home Stage 01 → `rawmat-tree` (pile-1), About S4 → `rawmat-shed` (pile-2), Sustainability hero → `cow-dung-pile3` (pile-3). |
+| Product detail heroes | existing `assets/images/client/prakritik-distemper-single-cut.png` / `prakritik-emulsion-single-cut.png` | Client: "only bucket image without background" — transparent cutouts replace the flattened solo JPGs on both detail pages; panels sit on the limewash page ground (client: "make it same as home page BG color"). |
+
+No fabricated imagery. All masters remain untouched client originals.

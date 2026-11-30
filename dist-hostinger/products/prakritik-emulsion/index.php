@@ -76,7 +76,9 @@ $specRows = [
      no shadow. */
   .product-detail__media {
     display: flex; flex-direction: column;
-    background: color-mix(in srgb, var(--paper-leaf) 25%, var(--paper));
+    /* V81: limewash page ground — cutout bucket floats without a backdrop
+       box (client: bucket only, background same as home page). */
+    background: var(--limewash);
     border: 1px solid var(--border);
     border-radius: var(--r-panel); overflow: hidden;
   }
@@ -131,14 +133,13 @@ $specRows = [
       <figure class="product-detail__media">
         <div class="product-detail__panel">
           <picture>
-            <source type="image/avif" srcset="<?= eco_srcset('prakritik-emulsion-solo-v70', [640, 960]) ?>"
-                    sizes="(min-width: 1200px) 630px, (min-width: 1024px) 55vw, calc(100vw - 2.5rem)">
-            <source type="image/webp" srcset="<?= eco_srcset_webp('prakritik-emulsion-solo-v70', [640, 960]) ?>"
-                    sizes="(min-width: 1200px) 630px, (min-width: 1024px) 55vw, calc(100vw - 2.5rem)">
+            <!-- V81: transparent bucket cutout on the limewash ground
+                 (presentation parity with the Distemper detail hero). -->
+            <source type="image/webp" srcset="<?= asset_url('/assets/images/client/prakritik-emulsion-single-cut.webp') ?>">
             <img class="media-product"
-                 src="<?= asset_url('/assets/images/ecosystem/prakritik-emulsion-solo-v70-960.jpg') ?>"
+                 src="<?= asset_url('/assets/images/client/prakritik-emulsion-single-cut.png') ?>"
                  alt="Prakritik Emulsion paint pack — a clean single Emulsion bucket from the Prakritik Paint range"
-                 width="960" height="1199"
+                 width="1122" height="1402"
                  loading="eager" fetchpriority="high" decoding="async">
           </picture>
         </div>
