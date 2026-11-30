@@ -911,7 +911,9 @@ function homeBody(depth) {
     // flow-processing (1:1), flow-portfolio (2:3 portrait, poster frame)
     // and flow-impact (1:1).
     const STAGE_SIZES = '(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)';
-    const stageCowDung = ecoPic('cow-dung-pile3', [640, 960, 1280, 1536], STAGE_SIZES, 960, 1536, 864, 'A large mound of cow dung with cows near a rural shelter &mdash; the natural material starting point for every Gaurikrit direction', depth);
+    // V81: client — "this image needs to be change": Stage 01 now uses the
+    // client-supplied Cow-Dung pile-1 photograph (rawmat-tree stem).
+    const stageCowDung = ecoPic('rawmat-tree', [640, 960], STAGE_SIZES, 960, 960, 960, 'A cow-dung pile at a rural homestead with a Gir cow nearby &mdash; the natural material starting point for every Gaurikrit direction', depth);
     const stageProcessing = ecoPic('flow-processing', [640, 960], STAGE_SIZES, 960, 960, 960, 'Conceptual visual of natural-waste processing — biomass handling and material development', depth);
     const stageImpact = ecoPic('flow-impact', [640, 960], STAGE_SIZES, 960, 960, 960, 'Earth encircled by a leaf recycling symbol — a circular-economy direction', depth);
 
@@ -1561,12 +1563,16 @@ ${items}
         </div>`;
     }).join('\n');
 
-    const familySection = (num, id, aliasId, name, line, desc, themes, note, photoStem, photoWidths, photoFb, photoW, photoH, photoAlt, photoCaption, interest, reverse, hlevel, statusBadge, poster) => {
+    const familySection = (num, id, aliasId, name, line, desc, themes, note, photoStem, photoWidths, photoFb, photoW, photoH, photoAlt, photoCaption, interest, reverse, hlevel, statusBadge, poster, photoCutout) => {
         const themeList = themes.map((t) => `          <li>${e(t)}</li>`).join('\n');
         const rev = reverse ? ' family-section--reverse' : '';
         const aliasSpan = aliasId ? `\n<span id="${aliasId}" aria-hidden="true"></span>` : '';
         const badge = statusBadge ? `\n        <p class="family-section__status"><span class="status-badge status-badge--futureline" title="${e(statusBadge)}">${e(statusBadge)}</span></p>` : '';
         const posterBlock = poster ? `\n    <div class="family-section__poster" data-reveal>\n      <figure class="family-section__poster-figure">\n        ${ecoPic(poster.stem, poster.widths, '(min-width: 1024px) 30vw, calc(100vw - 2.5rem)', poster.fb, poster.w, poster.h, poster.alt, depth)}\n        <figcaption>${e(poster.caption)}</figcaption>\n      </figure>\n    </div>` : '';
+        // V81: cutout presentation — transparent webp source + png fallback.
+        const photoBlock = photoCutout
+            ? `<picture><source type="image/webp" srcset="${assetUrl('/assets/images/ecosystem/utility-box-cut-640.webp', depth)} 640w, ${assetUrl('/assets/images/ecosystem/utility-box-cut-960.webp', depth)} 960w, ${assetUrl('/assets/images/ecosystem/utility-box-cut-1280.webp', depth)} 1280w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><img src="${assetUrl('/assets/images/ecosystem/utility-box-cut-1280.png', depth)}" alt="${e(photoAlt)}" width="${photoW}" height="${photoH}" loading="lazy" decoding="async"></picture>`
+            : ecoPic(photoStem, photoWidths, '(min-width: 1024px) 42vw, calc(100vw - 2.5rem)', photoFb, photoW, photoH, photoAlt, depth);
         return `${aliasSpan}
 <!-- ============================================================
      ${num}. ${name.toUpperCase()} — development direction
@@ -1591,8 +1597,8 @@ ${themeList}
           <a class="btn btn--outline" href="${relUrl('/contact/', depth)}?interest=${interest}">Enquire About ${e(name.replace('Eco-Friendly ', ''))}</a>
         </div>
       </div>
-      <figure class="family-section__photo" aria-label="${e(name)} — official Gaurikrit product artwork">
-        ${ecoPic(photoStem, photoWidths, '(min-width: 1024px) 42vw, calc(100vw - 2.5rem)', photoFb, photoW, photoH, photoAlt, depth)}
+      <figure class="family-section__photo${photoCutout ? ' family-section__photo--cutout' : ''}" aria-label="${e(name)} — official Gaurikrit product artwork">
+        ${photoBlock}
         <figcaption>${e(photoCaption)}</figcaption>
       </figure>
     </div>${posterBlock}
@@ -1648,9 +1654,10 @@ ${themeList}
         'Biomass-based fuel briquettes — a Futureline product direction exploring how natural material streams could serve fuel applications. Not yet in production.',
         ['Bio-based fuel material', 'Biomass applications', 'Fuel-material direction', 'Circular material use'],
         'Bio-Briquettes is a Futureline product — not yet in production. Composition, calorific value and test data will be published when the client supplies verified information.',
-        'bio-briquettes-clean', [640, 960, 1024], 1024, 635, 389,
-        'Gaurikrit Bio-Briquettes — actual briquette product on a neutral background. Futureline product, not yet in production.',
-        'Bio-Briquettes — actual product photograph. Futureline, not yet in production.',
+        // V81: client — full official artwork (parity with Cow-Dung Logs presentation).
+        'bio-briquettes-full', [640, 960, 1024], 1024, 1024, 1024,
+        'Gaurikrit Bio-Briquettes — official client product artwork. Futureline product, not yet in production.',
+        'Bio-Briquettes — official product artwork. Futureline, not yet in production; the artwork is the client\'s supplied visual, not a documented specification.',
         'bio-coal-logs', true, '2', 'Futureline · Not yet in production',
         null);
 
@@ -1659,11 +1666,11 @@ ${themeList}
         'Practical daily-use products from naturally derived materials — a Futureline product direction for homes, gardens and everyday routines. Not yet in production.',
         ['Natural-material utility direction', 'Moulded material forms', 'Home / garden / lifestyle direction', 'Circular-economy direction'],
         'Eco Utility Products is a Futureline product — not yet in production. A confirmed product list will be published when the client supplies verified information.',
-        'eco-utility-box', [640, 960, 1280], 1280, 1280, 1024,
-        'Gaurikrit Eco Utility Products — kraft packaging on a natural background. Futureline product direction, not yet in production.',
-        'Eco Utility Products — actual product photograph. Futureline, not yet in production.',
+        'utility-box-cut', [640, 960, 1280], null, 1280, 1024,
+        'Gaurikrit Eco Utility Products — kraft packaging. Futureline product direction, not yet in production.',
+        'Eco Utility Products — product photograph. Futureline, not yet in production.',
         'utility-products', false, '2', 'Futureline · Not yet in production',
-        null);
+        null, true);
 
     const ashtaItems = ASHTA_LAABH.map((benefit, i) => `        <li class="benefits-grid__item">
           <span class="benefits-grid__num" aria-hidden="true">${pad2(i + 1)}</span>
@@ -1726,6 +1733,8 @@ ${themeList}
     border: 1px solid var(--border); border-radius: var(--r-panel);
     overflow: hidden; background: var(--paper); margin: 0;
   }
+  /* V81: the cutout utility box floats on the page ground (limewash). */
+  .family-section__photo--cutout { background: var(--limewash); }
   .family-section__photo img {
     display: block; width: 100%; height: auto;
     transition: transform var(--dur) var(--ease);
@@ -2178,7 +2187,9 @@ function distemperBody(depth) {
      no shadow. */
   .product-detail__media {
     display: flex; flex-direction: column;
-    background: color-mix(in srgb, var(--paper-cool) 25%, var(--paper));
+    /* V81: client — "only bucket image without background" + "make it same
+       as home page BG color": the panel shares the limewash page ground. */
+    background: var(--limewash);
     border: 1px solid var(--border);
     border-radius: var(--r-panel); overflow: hidden;
   }
@@ -2248,7 +2259,9 @@ function distemperBody(depth) {
 
       <figure class="product-detail__media">
         <div class="product-detail__panel">
-          ${ecoPic('prakritik-distemper-solo-v79', [640, 960], '(min-width: 1200px) 630px, (min-width: 1024px) 55vw, calc(100vw - 2.5rem)', 960, 960, 941, 'Prakritik Distemper paint pack — single Distemper bucket, complete label and pack photograph', depth, 'class="media-product" loading="eager" fetchpriority="high" ')}
+          <!-- V81: client — "only bucket image without background": transparent
+               bucket cutout on the limewash ground. -->
+          <picture><source type="image/webp" srcset="${assetUrl('/assets/images/client/prakritik-distemper-single-cut.webp', depth)}"><img class="media-product" src="${assetUrl('/assets/images/client/prakritik-distemper-single-cut.png', depth)}" alt="Prakritik Distemper paint pack — single Distemper bucket, complete label and pack photograph" width="1269" height="1240" loading="eager" fetchpriority="high" decoding="async"></picture>
         </div>
         <div class="product-detail__strip" aria-hidden="true">
           ${interiorFinishStripPic}
@@ -2415,7 +2428,8 @@ function emulsionBody(depth) {
      no shadow. */
   .product-detail__media {
     display: flex; flex-direction: column;
-    background: color-mix(in srgb, var(--paper-leaf) 25%, var(--paper));
+    /* V81: limewash page ground — cutout bucket floats without a backdrop box. */
+    background: var(--limewash);
     border: 1px solid var(--border);
     border-radius: var(--r-panel); overflow: hidden;
   }
@@ -2467,7 +2481,8 @@ function emulsionBody(depth) {
     <div class="product-detail__hero" data-reveal>
       <figure class="product-detail__media">
         <div class="product-detail__panel">
-          ${ecoPic('prakritik-emulsion-solo-v70', [640, 960], '(min-width: 1200px) 630px, (min-width: 1024px) 55vw, calc(100vw - 2.5rem)', 960, 960, 1199, 'Prakritik Emulsion paint pack — a clean single Emulsion bucket from the Prakritik Paint range', depth, 'class="media-product" loading="eager" fetchpriority="high" ')}
+          <!-- V81: transparent bucket cutout on the limewash ground. -->
+          <picture><source type="image/webp" srcset="${assetUrl('/assets/images/client/prakritik-emulsion-single-cut.webp', depth)}"><img class="media-product" src="${assetUrl('/assets/images/client/prakritik-emulsion-single-cut.png', depth)}" alt="Prakritik Emulsion paint pack — a clean single Emulsion bucket from the Prakritik Paint range" width="1122" height="1402" loading="eager" fetchpriority="high" decoding="async"></picture>
         </div>
         <div class="product-detail__strip" aria-hidden="true">
           ${exteriorFinishStripPic}
@@ -3094,7 +3109,8 @@ function aboutBody(depth) {
     /* V70: widen text column from 5fr to 7fr so hero title fits on 2 lines (PDF p9) */
     .story-hero { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2.5rem, 5vw, 5rem); }
   }
-  .story-hero__lockup { display: flex; flex-direction: column; gap: 1rem; }
+  .story-hero__lockup { display: flex; flex-direction: column; gap: 0.375rem; }
+  /* V81: client — "why too much space been left, marked as green": quote→title gap trimmed. */
   .story-hero__quote {
     font-family: var(--font-display); font-size: clamp(1rem, 2vw, 1.25rem);
     font-style: italic; color: var(--forest); line-height: 1.5;
@@ -3115,7 +3131,8 @@ function aboutBody(depth) {
     box-shadow: 0 4px 24px rgba(16, 47, 32, 0.12);
   }
   .story-hero__image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .story-section { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+  /* V81: client — "reduce space marked as green": section rhythm trimmed. */
+  .story-section { padding-block: clamp(1.75rem, 3.5vw, 3.25rem); }
   .story-section__inner { max-width: 48rem; margin: 0 auto; }
   /* V68: opening narrative — widen to fill page width */
   .story-section__inner--wide { max-width: 72rem; }
@@ -3201,9 +3218,14 @@ function aboutBody(depth) {
   }
   .story-section__body--forest > p.story-section__closing {
     color: var(--paper);
-    background: color-mix(in srgb, var(--haldi) 15%, transparent);
+    /* V81: client — "this is the closing statement to highlighted". */
+    background: color-mix(in srgb, var(--haldi) 28%, transparent);
     border-left-color: var(--haldi);
+    font-size: 1.0625em;
+    padding: 1rem 1.25rem;
   }
+  /* V81: client — "no need to justify this": the defining statement is centered. */
+  .story-closing__statement { text-align: center; hyphens: none; }
   /* Forest section scoped classes (V38: explicit contrast — no opacity dimming) */
   .story-section__inner--forest { color: var(--paper); max-width: 42rem; margin-inline: auto; }
   .story-section__num--forest { color: var(--haldi); }
@@ -3377,7 +3399,7 @@ function aboutBody(depth) {
         </div>
       </div>
       <figure class="story-section__image">
-        ${ecoPic('cow-dung-pile3', [640, 960, 1280, 1536], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 960, 1536, 864, 'A cow-dung pile with straw at a rural setting — the natural material that becomes a resource instead of waste', depth, 'loading="eager"')}
+        ${ecoPic('rawmat-shed', [640, 960, 1280], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 960, 1280, 853, 'A cow-dung pile at a rural cattle yard with cows resting near a feed shelter — the natural material that becomes a resource instead of waste', depth, 'loading="eager"')}
         <figcaption>Cow dung — once seen as waste, now a resource for sustainable products.</figcaption>
       </figure>
     </div>
@@ -3391,14 +3413,13 @@ function aboutBody(depth) {
       <h2 class="story-section__title story-section__title--forest">From India&rsquo;s Traditions to India&rsquo;s Tomorrow &mdash; Building a Circular Economy</h2>
       <div class="story-section__body story-section__body--forest">
         <p>India has always understood something that the modern world is rediscovering:</p>
-        <p>Nature operates in cycles, not in waste.</p>
-        <p>What comes from the earth can often return to the earth or be transformed into something useful.</p>
+        <p>Nature operates in cycles, not in waste. What comes from the earth can often return to the earth or be transformed into something useful.</p>
         <p>Through cow-dung-based products, renewable biomass fuels, eco-friendly paints, biodegradable utility products, and future sustainable technologies, we envision an ecosystem where natural resources are continuously reimagined for productive use.</p>
         <p>An ecosystem that connects:</p>
         <p class="story-section__sequence">
           Animal Welfare &rarr; Farmer Livelihoods &rarr; Resource Recovery &rarr; Sustainable Products &rarr; Environmental Responsibility &rarr; National Growth
         </p>
-        <p>This is the circular economy we want to help build.</p>
+        <p>This is the circular economy we want to help build...</p>
         <ul class="story-section__list">
           <li>One where farmers become stakeholders in sustainability.</li>
           <li>One where rural resource creates new economic opportunities.</li>
@@ -4785,6 +4806,13 @@ ${items}
     padding: 0.75rem 1.25rem; font-size: 0.75rem; color: var(--fg-muted);
     border-top: 1px solid var(--border); letter-spacing: 0.02em; font-style: italic;
   }
+  /* ===== V81 client corrections (WhatsApp review, batch 1) ===== */
+  @media (min-width: 1024px) {
+    .section-heading__title--one-line { white-space: nowrap; width: max-content; max-width: none; }
+  }
+  #replacing .section-heading__desc,
+  #measurement .section-heading__desc,
+  #campus-concept .section-heading__desc { text-align: left; hyphens: none; }
 </style>
 
 <!-- ============================================================
@@ -4811,7 +4839,7 @@ ${items}
         </div>
       </div>
       <figure class="sustain-hero__plate">
-        ${ecoPic('rawmat-cakes', [640, 960, 1280], '(min-width: 1024px) 44vw, calc(100vw - 2.5rem)', 1280, 1280, 720, 'Cow dung — the raw material at the start of the circular cycle', depth, 'loading="eager" fetchpriority="high" ')}
+        ${ecoPic('cow-dung-pile3', [640, 960, 1280, 1536], '(min-width: 1024px) 44vw, calc(100vw - 2.5rem)', 1280, 1280, 720, 'Cow dung piled at a rural shelter — the raw material at the start of the circular cycle', depth, 'loading="eager" fetchpriority="high" ')}
       </figure>
     </div>
   </div>
@@ -4824,7 +4852,7 @@ ${items}
   <div class="container">
     <div class="sustain-section__head section-heading section-heading--left" data-reveal>
       <span class="section-heading__eyebrow">Section 01 — Circular Economy</span>
-      <h2 class="section-heading__title" id="circ-title">The cycle is the product system</h2>
+      <h2 class="section-heading__title" id="circ-title">Nothing Goes to Waste</h2>
       <p class="section-heading__desc">
         Gaurikrit's circular model describes how the resource enters, is
         developed, becomes useful products &mdash; and how the material cycle
@@ -4851,7 +4879,7 @@ ${circularStages}
   <div class="container">
     <div class="section-heading section-heading--left" data-reveal style="max-width: 48rem; margin-bottom: 2rem;">
       <span class="section-heading__eyebrow">Material Journey</span>
-      <h2 class="section-heading__title" id="journey-infographic-title">From Cow Dung to a Greener Future</h2>
+      <h2 class="section-heading__title section-heading__title--one-line" id="journey-infographic-title">From Cow Dung to a Greener Future</h2>
     </div>
     <figure class="journey-infographic" data-reveal>
       ${ecoPic('journey-greener', [640, 960, 1280, 1672], '(min-width: 1024px) 80vw, calc(100vw - 2.5rem)', 1280, 1672, 941, 'Infographic: From Cow Dung to a Greener Future — the material journey from raw cow dung to eco-friendly products. Illustrative direction, not a verified production process.', depth)}
@@ -4874,39 +4902,46 @@ ${circularStages}
         not extraction.
       </p>
     </div>
-    <!-- V18 §26: three REAL outcomes — wall coatings (real paint), fuel /
-         log application (cow-dung logs), wider material
-         directions. The log imagery appears ONCE on this page (never at
-         the same large scale elsewhere). -->
+    <!-- V81: client — four product-line cards, product photography only. -->
     <div class="resource-steps" data-reveal-stagger>
       <article class="resource-step">
         <figure class="resource-step__figure resource-step__figure--plate">
-          ${ecoPic('prakritik-distemper', [640, 960, 1280], '(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)', 960, 960, 1173, 'Prakritik Paint — Distemper and Emulsion — the documented wall-coating outcome', depth)}
+          ${ecoPic('prakritik-distemper', [640, 960, 1280], '(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)', 960, 960, 720, 'Prakritik Distemper paint pack — the Eco-Paints product', depth)}
         </figure>
         <div class="resource-step__caption">
           <span class="resource-step__kicker">Outcome — Wall Coatings</span>
-          <h3 class="resource-step__title">Prakritik Paint</h3>
+          <h3 class="resource-step__title">Eco-Paints</h3>
           <p class="resource-step__desc">The documented family — real wall coatings in Distemper and Emulsion formats.</p>
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure">
-          ${ecoPic('gocast-material', [640, 960, 1280], '(min-width: 1024px) 30vw, (min-width: 640px) 45vw, calc(100vw - 2.5rem)', 960, 960, 640, 'Cow-dung log material — the fuel and log application direction', depth)}
+        <figure class="resource-step__figure resource-step__figure--plate">
+          ${ecoPic('gocast-material', [640, 960, 1280], '(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)', 960, 960, 640, 'Cow-Dung Logs — the fuel and log application direction', depth)}
         </figure>
         <div class="resource-step__caption">
-          <span class="resource-step__kicker">Outcome — Fuel &amp; Log Application</span>
-          <h3 class="resource-step__title">Cow-dung log material</h3>
+          <span class="resource-step__kicker">Direction — Fuel &amp; Log Application</span>
+          <h3 class="resource-step__title">Cow-Dung Logs</h3>
           <p class="resource-step__desc">Log material for fuel and traditional applications, in development.</p>
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure">
-          ${pic('/assets/editorial/courtyard-study.webp', '/assets/editorial/courtyard-study.jpg', 'Lime-plastered courtyard — wider material directions', 1344, 768, depth)}
+        <figure class="resource-step__figure resource-step__figure--plate">
+          ${ecoPic('bio-briquettes-clean', [640, 960, 1024], '(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)', 960, 635, 389, 'Bio-Briquettes — biomass fuel briquettes. Futureline product, not yet in production.', depth)}
         </figure>
         <div class="resource-step__caption">
-          <span class="resource-step__kicker">Outcome — Wider Directions</span>
-          <h3 class="resource-step__title">Everyday material directions</h3>
-          <p class="resource-step__desc">Utility and everyday-use directions from the same material base.</p>
+          <span class="resource-step__kicker">Futureline — Fuel Briquettes</span>
+          <h3 class="resource-step__title">Bio-Briquettes</h3>
+          <p class="resource-step__desc">Biomass fuel briquettes — a Futureline product, not yet in production.</p>
+        </div>
+      </article>
+      <article class="resource-step">
+        <figure class="resource-step__figure resource-step__figure--plate">
+          <picture><source type="image/webp" srcset="${assetUrl('/assets/images/ecosystem/utility-box-cut-640.webp', depth)} 640w, ${assetUrl('/assets/images/ecosystem/utility-box-cut-960.webp', depth)} 960w, ${assetUrl('/assets/images/ecosystem/utility-box-cut-1280.webp', depth)} 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)"><img src="${assetUrl('/assets/images/ecosystem/utility-box-cut-960.png', depth)}" alt="Gaurikrit Eco Utility Products — kraft packaging. Futureline product, not yet in production." width="960" height="768" loading="lazy" decoding="async"></picture>
+        </figure>
+        <div class="resource-step__caption">
+          <span class="resource-step__kicker">Futureline — Everyday Utility</span>
+          <h3 class="resource-step__title">Eco Utility Products</h3>
+          <p class="resource-step__desc">Practical daily-use products from naturally derived materials — not yet in production.</p>
         </div>
       </article>
     </div>
@@ -4993,7 +5028,7 @@ ${appGroups}
   <div class="container">
     <div class="sustain-section__head section-heading section-heading--left" data-reveal>
       <span class="section-heading__eyebrow">Section 06 — Measurement Framework</span>
-      <h2 class="section-heading__title" id="meas-title">How progress can be measured</h2>
+      <h2 class="section-heading__title section-heading__title--one-line" id="meas-title">How progress can be measured</h2>
       <p class="section-heading__desc">
         Quantified impact is published only when verified project data exists.
         Nothing on this page is a projected, estimated or aspirational number.
@@ -5012,11 +5047,11 @@ ${measurementItems}
 <!-- ============================================================
      CLIENT CAMPUS CONCEPT — illustrative visual
      ============================================================ -->
-<section class="section section--paper" aria-labelledby="campus-concept-title">
+<section class="section section--paper" id="campus-concept" aria-labelledby="campus-concept-title">
   <div class="container">
     <div class="section-heading section-heading--left" data-reveal style="max-width: 48rem; margin-bottom: 2rem;">
       <span class="section-heading__eyebrow">Future Vision</span>
-      <h2 class="section-heading__title" id="campus-concept-title">A Direction for a Circular Campus</h2>
+      <h2 class="section-heading__title section-heading__title--one-line" id="campus-concept-title">A Direction for a Circular Campus</h2>
       <p class="section-heading__desc">
         An illustrative concept of how a future Gaurikrit campus could integrate
         cattle care, resource recovery and sustainable production.
@@ -5368,6 +5403,24 @@ ${group.shades.map(shadeBtn).join('\n')}
   }
   .colour-readout__hint { font-size: 0.9375rem; color: var(--fg-muted); max-width: 26rem; }
 
+  /* ===== V81 client corrections (WhatsApp review, batch 1) ===== */
+  #wall-preview .section-heading__desc { text-align: left; hyphens: none; }
+  /* Client (Hindi): "wall color choose karne ka option samne hi hona chahiye,
+     otherwise interaction to site will be missed" — inline chooser under
+     the wall, inside the wall-preview section. */
+  .wall-inline-chooser { margin-top: clamp(1.5rem, 3vw, 2.5rem); }
+  .wall-inline-chooser__head {
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem;
+    margin-bottom: 0.875rem;
+  }
+  .wall-inline-chooser__title {
+    font-family: var(--font-display); font-weight: 700;
+    font-size: clamp(1.125rem, 2vw, 1.375rem); color: var(--charcoal);
+  }
+  .wall-inline-chooser__note { font-size: 0.8125rem; color: var(--fg-muted); }
+  .wall-inline-chooser .shade-grid { grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); }
+  .wall-inline-chooser__more { margin-top: 0.875rem; }
+
   .colour-tabs {
     display: inline-flex; border: 1px solid var(--border); border-radius: var(--r-pill);
     overflow: hidden; background: var(--paper);
@@ -5552,6 +5605,22 @@ ${heroStrokes}
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
               <span class="copy-btn__label">Copy link to this shade</span>
             </button>
+          </p>
+        </div>
+
+        <!-- V81: shade chooser placed right in front (client instruction) —
+             the twelve Signature swatches render directly under the wall;
+             selecting here drives the same wall preview and readout. -->
+        <div class="wall-inline-chooser" role="group" aria-label="Choose a shade for the wall preview">
+          <div class="wall-inline-chooser__head">
+            <h3 class="wall-inline-chooser__title">Choose a shade</h3>
+            <span class="wall-inline-chooser__note">Tap a swatch — the wall changes instantly.</span>
+          </div>
+          <div class="shade-grid" role="radiogroup" aria-label="Signature Collection shades (inline chooser)">
+${signatureShades}
+          </div>
+          <p class="wall-inline-chooser__more">
+            <a class="btn btn--outline" href="#premium">Premium collection GK-201&ndash;230 below</a>
           </p>
         </div>
       </div>

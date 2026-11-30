@@ -1,0 +1,91 @@
+{
+  "v81": [
+    {
+      "stem": "bio-briquettes-full",
+      "w": 640,
+      "h": 640,
+      "files": [
+        "bio-briquettes-full-640.avif",
+        "bio-briquettes-full-640.webp",
+        "bio-briquettes-full-640.jpg"
+      ]
+    },
+    {
+      "stem": "bio-briquettes-full",
+      "w": 960,
+      "h": 960,
+      "files": [
+        "bio-briquettes-full-960.avif",
+        "bio-briquettes-full-960.webp",
+        "bio-briquettes-full-960.jpg"
+      ]
+    },
+    {
+      "stem": "bio-briquettes-full",
+      "w": 1024,
+      "h": 1024,
+      "files": [
+        "bio-briquettes-full-1024.avif",
+        "bio-briquettes-full-1024.webp",
+        "bio-briquettes-full-1024.jpg"
+      ]
+    },
+    {
+      "stem": "story-product-showcase",
+      "w": 640,
+      "h": 640,
+      "files": [
+        "story-product-showcase-640.avif",
+        "story-product-showcase-640.webp",
+        "story-product-showcase-640.jpg"
+      ]
+    },
+    {
+      "stem": "story-product-showcase",
+      "w": 960,
+      "h": 960,
+      "files": [
+        "story-product-showcase-960.avif",
+        "story-product-showcase-960.webp",
+        "story-product-showcase-960.jpg"
+      ]
+    },
+    {
+      "stem": "story-product-showcase",
+      "w": 1254,
+      "h": 1254,
+      "files": [
+        "story-product-showcase-1254.avif",
+        "story-product-showcase-1254.webp",
+        "story-product-showcase-1254.jpg"
+      ]
+    },
+    {
+      "stem": "utility-box-cut",
+      "w": 640,
+      "h": 512,
+      "files": [
+        "utility-box-cut-640.webp",
+        "utility-box-cut-640.png"
+      ]
+    },
+    {
+      "stem": "utility-box-cut",
+      "w": 960,
+      "h": 768,
+      "files": [
+        "utility-box-cut-960.webp",
+        "utility-box-cut-960.png"
+      ]
+    },
+    {
+      "stem": "utility-box-cut",
+      "w": 1280,
+      "h": 1024,
+      "files": [
+        "utility-box-cut-1280.webp",
+        "utility-box-cut-1280.png"
+      ]
+    }
+  ]
+}

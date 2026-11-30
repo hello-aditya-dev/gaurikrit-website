@@ -513,13 +513,15 @@ $HERO_SIZES = '(min-width: 1200px) 58vw, (min-width: 900px) 50vw, calc(100vw - 2
       <article class="resource-step">
         <figure class="resource-step__figure">
           <picture>
-            <source type="image/avif" srcset="<?= eco_srcset('cow-dung-pile3', [640, 960, 1280, 1536]) ?>"
+            <!-- V81: client — "this image needs to be change": Stage 01 now uses
+                 the client-supplied Cow-Dung pile-1 photograph (rawmat-tree). -->
+            <source type="image/avif" srcset="<?= eco_srcset('rawmat-tree', [640, 960]) ?>"
                     sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
-            <source type="image/webp" srcset="<?= eco_srcset_webp('cow-dung-pile3', [640, 960, 1280, 1536]) ?>"
+            <source type="image/webp" srcset="<?= eco_srcset_webp('rawmat-tree', [640, 960]) ?>"
                     sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
-            <img src="<?= asset_url('/assets/images/ecosystem/cow-dung-pile3-960.jpg') ?>"
-                 alt="A large mound of cow dung with cows near a rural shelter &mdash; the natural material starting point for every Gaurikrit direction"
-                 width="1536" height="864" loading="lazy" decoding="async">
+            <img src="<?= asset_url('/assets/images/ecosystem/rawmat-tree-960.jpg') ?>"
+                 alt="A cow-dung pile at a rural homestead with a Gir cow nearby &mdash; the natural material starting point for every Gaurikrit direction"
+                 width="960" height="960" loading="lazy" decoding="async">
           </picture>
         </figure>
         <div class="resource-step__caption">

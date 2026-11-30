@@ -72,7 +72,10 @@ $specRows = [
      no shadow. */
   .product-detail__media {
     display: flex; flex-direction: column;
-    background: color-mix(in srgb, var(--paper-cool) 25%, var(--paper));
+    /* V81: client — "only bucket image without background" + "make it same
+       as home page BG color": the panel shares the limewash page ground so
+       the cutout bucket floats without its own backdrop box. */
+    background: var(--limewash);
     border: 1px solid var(--border);
     border-radius: var(--r-panel); overflow: hidden;
   }
@@ -145,14 +148,14 @@ $specRows = [
       <figure class="product-detail__media">
         <div class="product-detail__panel">
           <picture>
-            <source type="image/avif" srcset="<?= eco_srcset('prakritik-distemper-solo-v79', [640, 960]) ?>"
-                    sizes="(min-width: 1200px) 630px, (min-width: 1024px) 55vw, calc(100vw - 2.5rem)">
-            <source type="image/webp" srcset="<?= eco_srcset_webp('prakritik-distemper-solo-v79', [640, 960]) ?>"
-                    sizes="(min-width: 1200px) 630px, (min-width: 1024px) 55vw, calc(100vw - 2.5rem)">
+            <!-- V81: client — "only bucket image without background": the hero
+                 carries the transparent bucket cutout (same asset as the
+                 products-page catalogue stage). -->
+            <source type="image/webp" srcset="<?= asset_url('/assets/images/client/prakritik-distemper-single-cut.webp') ?>">
             <img class="media-product"
-                 src="<?= asset_url('/assets/images/ecosystem/prakritik-distemper-solo-v79-960.jpg') ?>"
+                 src="<?= asset_url('/assets/images/client/prakritik-distemper-single-cut.png') ?>"
                  alt="Prakritik Distemper paint pack — single Distemper bucket, complete label and pack photograph"
-                 width="960" height="941"
+                 width="1269" height="1240"
                  loading="eager" fetchpriority="high" decoding="async">
           </picture>
         </div>
