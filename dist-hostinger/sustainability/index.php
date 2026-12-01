@@ -103,6 +103,12 @@ $measurementItems = [
      briquette photograph with no zoom; the limewash ground fills the
      letterbox naturally. */
   .resource-step__figure--contain img { object-fit: contain; }
+  /* V85: client — "justify the content here" (Bio-Briquettes card desc):
+     the four resource-step card descriptions stay explicitly justified
+     (the global p rule already does this, but the instruction is now
+     scoped and documented for this section so it can't be accidentally
+     de-justified by future overrides). */
+  #resource-utilisation .resource-step__desc { text-align: justify; hyphens: auto; }
 </style>
 
 <!-- ============================================================
