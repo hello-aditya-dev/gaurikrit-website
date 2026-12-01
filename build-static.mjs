@@ -4815,6 +4815,8 @@ ${items}
   #campus-concept .section-heading__desc { text-align: left; hyphens: none; }
   /* V83: client — "don't zoom this image" (bio-briquettes-clean): contain shows the full briquette photo, no zoom. */
   .resource-step__figure--contain img { object-fit: contain; }
+  /* V85: client — "justify the content here": resource-step card descs explicitly justified. */
+  #resource-utilisation .resource-step__desc { text-align: justify; hyphens: auto; }
 </style>
 
 <!-- ============================================================
