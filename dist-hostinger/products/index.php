@@ -594,31 +594,37 @@ $emulsion    = get_product('prakritik-emulsion');
 </section>
 
 <!-- ============================================================
-     06. COLOUR COLLECTIONS — quiet callout after the format
-     comparison (V18 §20). TWO separate collections — never
-     "36 unique colours". Swatch strip shows pixel-sampled
-     indicative shades from the client card.
+     06. COLOUR COLLECTIONS — unmissable shade banner after the
+     format comparison (V18 §20; V88 promotion). TWO separate
+     collections — never "36 unique colours". V88: brush-stroke
+     chips (the /colours/ swatch device) each DEEP-LINK to their
+     shade on the wall preview (#shade=GK-xxx), so the collection
+     is impossible to miss and one tap lands on a painted wall.
      ============================================================ -->
 <section class="section section--haldi-wash colour-cta-section" aria-labelledby="colour-cta-title">
   <div class="container">
     <div class="colour-cta" data-reveal>
-      <div>
+      <div class="colour-cta__intro">
         <span class="colour-cta__eyebrow">Colour Collections</span>
         <h3 class="colour-cta__title" id="colour-cta-title">Two Shade Collections, Inspired by Nature</h3>
         <p class="colour-cta__body">
           <strong>12 Signature shades</strong> and a <strong>Premium
           collection in five groups</strong> — names and codes exactly as
-          supplied on the client shade card, previewed live on the wall.
+          printed on the Gaurikrit shade card, previewed live on the wall.
         </p>
       </div>
-      <div class="colour-cta__swatch-strip" aria-hidden="true">
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[0]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[3]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[4]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[6]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[8]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[10]['hex']) ?>"></span>
-        <a class="btn btn--primary" href="/colours/">Explore Colours</a>
+      <div class="colour-cta__panel">
+        <div class="colour-cta__swatch-strip" role="group" aria-label="Preview a Signature shade on the wall">
+          <?php foreach ([0, 2, 3, 4, 6, 8, 10, 11] as $cta_si):
+            $cta_shade = $SHADE_SIGNATURE[$cta_si]; ?>
+          <a class="colour-cta__swatch" style="--shade: <?= e($cta_shade['hex']) ?>"
+             href="/colours/#shade=<?= e($cta_shade['code']) ?>"
+             aria-label="Preview <?= e($cta_shade['name']) ?> (<?= e($cta_shade['code']) ?>) on the wall"
+             title="<?= e($cta_shade['name']) ?> · <?= e($cta_shade['code']) ?>"></a>
+          <?php endforeach; ?>
+        </div>
+        <a class="btn btn--primary colour-cta__btn" href="/colours/">Explore Colours</a>
+        <span class="colour-cta__hint">Tap a shade — see it painted on the wall instantly.</span>
       </div>
     </div>
   </div>
@@ -765,23 +771,30 @@ $emulsion    = get_product('prakritik-emulsion');
           <a class="btn btn--outline" href="/contact/?interest=utility-products">Enquire About Eco Utility Products</a>
         </div>
       </div>
-      <figure class="family-section__photo family-section__photo--cutout" aria-label="Eco Utility Products — product photograph">
+      <figure class="family-section__photo" aria-label="Eco Utility Products — official product artwork">
         <picture>
-          <!-- V81: client — "place image of eco utility products." (reference:
-               the kraft box on a clean ground). The box is presented WITHOUT
-               its tabletop background, matching the client's reference. -->
-          <source type="image/webp" srcset="<?= asset_url('/assets/images/ecosystem/utility-box-cut-640.webp') ?> 640w, <?= asset_url('/assets/images/ecosystem/utility-box-cut-960.webp') ?> 960w, <?= asset_url('/assets/images/ecosystem/utility-box-cut-1280.webp') ?> 1280w"
+          <!-- V88: client — "use this image ... Gaurikrit_Eco_Utility_Products_1920x1080 (1)".
+               The official four-product artwork (client original:
+               source-assets/client-originals/2026-10-29-update/
+               Gaurikrit_Final_4_Carousel_Images/Gaurikrit_Eco_Utility_Products_1920x1080.webp,
+               deployed as the carousel-eco-utility-products derivative stem)
+               replaces the V81 kraft-box cutout. The full 16:9 artwork renders
+               at its natural ratio in the paper plate — no crop, no zoom. -->
+          <source type="image/avif" srcset="<?= eco_srcset('carousel-eco-utility-products', [640, 960, 1280]) ?>"
                   sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)">
-          <img src="<?= asset_url('/assets/images/ecosystem/utility-box-cut-1280.png') ?>"
-               alt="Gaurikrit Eco Utility Products — kraft packaging. Futureline product direction, not yet in production."
-               width="1280" height="1024" loading="lazy" decoding="async">
+          <source type="image/webp" srcset="<?= eco_srcset_webp('carousel-eco-utility-products', [640, 960, 1280]) ?>"
+                  sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)">
+          <img src="<?= asset_url('/assets/images/ecosystem/carousel-eco-utility-products-1280.jpg') ?>"
+               alt="Gaurikrit Eco Utility Products — official client product artwork. Futureline product direction, not yet in production."
+               width="1280" height="720" loading="lazy" decoding="async">
         </picture>
-        <figcaption>Eco Utility Products — product photograph. Futureline, not yet in production.</figcaption>
+        <figcaption>Eco Utility Products — official product artwork. Futureline, not yet in production.</figcaption>
       </figure>
     </div>
-    <!-- V42: removed Eco Utility promotional poster (showcase-utility). The clean kraft-box
-         photograph above (eco-utility-box, actual packaging on natural background) is the
-         sole visual. Futureline status is stated in the copy. No invented dhoop/diya scenes. -->
+    <!-- V42: removed Eco Utility promotional poster (showcase-utility).
+         V88: the sole visual is now the official four-product artwork above
+         (carousel-eco-utility-products stem), per the client's instruction.
+         Futureline status is stated in the copy and caption. -->
   </div>
 </section>
 

@@ -318,13 +318,17 @@
     padding: 0.75rem 1.25rem; font-size: 0.75rem; color: var(--fg-muted);
     border-top: 1px solid var(--border); letter-spacing: 0.02em; font-style: italic;
   }
+  /* Alternating layouts — V88: client "too much empty space in sections":
+     text takes the wide 7fr track, image the 5fr track (image side still
+     alternates); copy centres vertically against the image so no column
+     shows a dead zone below it. */
   .story-section--alt .story-section__inner {
-    max-width: none; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start;
+    max-width: none; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center;
     grid-template-columns: minmax(0, 1fr);
   }
   @media (min-width: 1024px) {
-    .story-section--alt .story-section__inner { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-    .story-section--alt-reverse .story-section__inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .story-section--alt .story-section__inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .story-section--alt-reverse .story-section__inner { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
   }
   .story-section--alt .story-section__copy { order: 1; }
   .story-section--alt .story-section__image { order: 2; margin-top: 0; }
@@ -391,7 +395,7 @@
     .story-section__sequence { font-size: 0.875em; line-height: 1.8; }
   }
 
-  .story-closing { padding-block: clamp(3rem, 6vw, 5rem); text-align: center; }
+  .story-closing { padding-block: clamp(2rem, 4vw, 3rem); text-align: center; }
   .story-closing__intro {
     text-align: center; font-size: clamp(0.875rem, 1.5vw, 1rem);
     color: var(--fg-muted); letter-spacing: 0.1em; text-transform: uppercase;
@@ -406,7 +410,10 @@
     border-left: 3px solid var(--haldi);
     border-radius: var(--r-card);
   }
-  .story-closing__divider { width: 3rem; height: 2px; background: var(--haldi); margin: 2rem auto; }
+  .story-closing__divider { width: 3rem; height: 2px; background: var(--haldi); margin: 1.5rem auto; }
+  /* V88: company ledger trimmed from the full global section rhythm to
+     match the tightened story-section rhythm. Scoped to this page. */
+  .company-plate-section { padding-block: clamp(2rem, 4vw, 3rem); }
   .concept-qualifier {
     display: inline-block; font-size: 0.6875rem; font-weight: 600;
     letter-spacing: 0.1em; text-transform: uppercase; color: var(--fg-muted);

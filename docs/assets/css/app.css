@@ -5717,15 +5717,21 @@ p, li, dd, blockquote { text-wrap: pretty; }
   text-decoration-thickness: 2px;
 }
 
-/* 48.5 Colour-collection callout (products §20) — a quiet ruled strip
-       after the format comparison. Two collections, never "36 colours". */
+/* 48.5 Colour-collection callout (products §06 / why-prakritik §05) —
+       V88: promoted from a quiet ruled strip to an unmissable shade banner
+       (client: "explore colours needs to be shown so the user does not miss
+       it — it is one of our best ways of showing our products"). Brush-stroke
+       chips reuse the /colours/ shade-chip SVG mask device; every chip is a
+       deep link to its shade on the wall preview (#shade=GK-xxx), so one
+       tap lands on /colours/ with that shade already painted. */
 .colour-cta {
   border: 1px solid var(--border); border-left: 3px solid var(--haldi);
   border-radius: var(--r-card); background: var(--paper);
-  padding: clamp(1.25rem, 2.5vw, 1.75rem);
-  display: flex; flex-wrap: wrap; gap: 1rem 2rem; align-items: center;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  display: flex; flex-wrap: wrap; gap: 1.25rem 2.5rem; align-items: center;
   justify-content: space-between;
 }
+.colour-cta__intro { flex: 1 1 24rem; min-width: 0; }
 .colour-cta__eyebrow {
   font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.18em;
   text-transform: uppercase; color: var(--fg-muted); display: block;
@@ -5733,16 +5739,36 @@ p, li, dd, blockquote { text-wrap: pretty; }
 }
 .colour-cta__title {
   font-family: var(--font-display); font-weight: 700;
-  font-size: clamp(1.125rem, 1.75vw, 1.375rem); color: var(--charcoal);
+  font-size: clamp(1.375rem, 2.25vw, 1.75rem); color: var(--charcoal);
   margin: 0;
 }
-.colour-cta__swatch-strip { display: flex; gap: 0.375rem; align-items: center; }
-.colour-cta__swatch {
-  width: 1.5rem; height: 2.25rem; border-radius: 3px;
-  border: 1px solid rgba(23, 63, 43, 0.12);
-}
-.colour-cta__body { font-size: 0.9375rem; color: var(--fg-muted); margin: 0; }
+.colour-cta__body { font-size: 1rem; color: var(--fg-muted); margin: 0.625rem 0 0; max-width: 40rem; }
 .colour-cta__body strong { color: var(--charcoal); font-weight: 600; }
+.colour-cta__panel {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 1rem;
+  flex: 0 1 auto;
+}
+.colour-cta__swatch-strip { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.colour-cta__swatch {
+  display: block; width: 3.25rem; height: 2.5rem; flex: 0 0 auto;
+  background: var(--shade, var(--kraft));
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90'%3E%3Cpath d='M8,11 C30,6.5 90,5.5 112,9.5 C116,26 115,63 113,81.5 C88,85.5 31,86.5 10.5,81.5 C5.5,60 5,30 8,11 Z' fill='%23000'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90'%3E%3Cpath d='M8,11 C30,6.5 90,5.5 112,9.5 C116,26 115,63 113,81.5 C88,85.5 31,86.5 10.5,81.5 C5.5,60 5,30 8,11 Z' fill='%23000'/%3E%3C/svg%3E");
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transition: transform 0.2s var(--ease);
+}
+.colour-cta__swatch:nth-child(odd) { transform: rotate(-1.5deg); }
+.colour-cta__swatch:nth-child(even) { transform: translateY(2px) rotate(1.5deg); }
+.colour-cta__swatch:hover { transform: translateY(-3px) rotate(0deg); }
+.colour-cta__swatch:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
+.colour-cta__btn { min-width: 13rem; }
+.colour-cta__hint { font-size: 0.8125rem; color: var(--fg-muted); }
+@media (prefers-reduced-motion: reduce) {
+  .colour-cta__swatch { transition: none; }
+  .colour-cta__swatch:hover { transform: none; }
+}
 
 /* 48.6 GoCast editorial composition (products §16) — real log imagery at
        natural ratio in a quiet plate; copy-led, never a "product card". */

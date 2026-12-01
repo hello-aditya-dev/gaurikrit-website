@@ -125,17 +125,23 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
     font-style: italic;
   }
 
-  /* Alternating layouts for visual rhythm — V37: explicit grid order, no direction:rtl */
+  /* Alternating layouts for visual rhythm — V37: explicit grid order, no direction:rtl
+     V88: client — "too much empty space in sections": the tall square images
+     (1254x1254) in the wide 7fr column towered over the short 5fr text column
+     (e.g. Section 2: image 707px vs text 426px = ~281px dead zone). The text
+     column now takes the wide 7fr track and the image the 5fr track
+     (image side still alternates), and the copy centres vertically against
+     the image so no column shows a dead zone below it. */
   .story-section--alt .story-section__inner {
-    max-width: none; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start;
+    max-width: none; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center;
     grid-template-columns: minmax(0, 1fr);
   }
   @media (min-width: 1024px) {
     .story-section--alt .story-section__inner {
-      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
     }
     .story-section--alt-reverse .story-section__inner {
-      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     }
   }
   /* Mobile: copy first, image second for ALL sections (predictable reading order) */
@@ -210,9 +216,10 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
     .story-section__sequence { font-size: 0.875em; line-height: 1.8; }
   }
 
-  /* Closing statement */
+  /* Closing statement — V88: padding trimmed with the rest of the page
+     (client: "too much empty space in sections"). */
   .story-closing {
-    padding-block: clamp(3rem, 6vw, 5rem); text-align: center;
+    padding-block: clamp(2rem, 4vw, 3rem); text-align: center;
   }
   .story-closing__intro {
     text-align: center; font-size: clamp(0.875rem, 1.5vw, 1rem);
@@ -231,8 +238,13 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
   }
   .story-closing__divider {
     width: 3rem; height: 2px; background: var(--haldi);
-    margin: 2rem auto;
+    margin: 1.5rem auto;
   }
+
+  /* V88: the company ledger kept the full global section rhythm
+     (--section-y ≈ 112px at desktop) — trimmed to match the story
+     sections' tightened rhythm. Scoped to this page. */
+  .company-plate-section { padding-block: clamp(2rem, 4vw, 3rem); }
 
   /* Concept-visual qualifier */
   .concept-qualifier {
