@@ -4813,6 +4813,8 @@ ${items}
   #replacing .section-heading__desc,
   #measurement .section-heading__desc,
   #campus-concept .section-heading__desc { text-align: left; hyphens: none; }
+  /* V83: client — "don't zoom this image" (bio-briquettes-clean): contain shows the full briquette photo, no zoom. */
+  .resource-step__figure--contain img { object-fit: contain; }
 </style>
 
 <!-- ============================================================
@@ -4925,7 +4927,7 @@ ${circularStages}
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure resource-step__figure--plate">
+        <figure class="resource-step__figure resource-step__figure--plate resource-step__figure--contain">
           ${ecoPic('bio-briquettes-clean', [640, 960, 1024], '(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)', 960, 635, 389, 'Bio-Briquettes — biomass fuel briquettes. Futureline product, not yet in production.', depth)}
         </figure>
         <div class="resource-step__caption">
