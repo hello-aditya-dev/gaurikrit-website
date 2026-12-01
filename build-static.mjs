@@ -4841,7 +4841,7 @@ ${items}
         </div>
       </div>
       <figure class="sustain-hero__plate">
-        ${ecoPic('cow-dung-pile2', [640, 960, 1280, 1536], '(min-width: 1024px) 44vw, calc(100vw - 2.5rem)', 1280, 1280, 853, 'Cow dung piled at a rural shelter — the raw material at the start of the circular cycle', depth, 'loading="eager" fetchpriority="high" ')}
+        ${ecoPic('cow-dung-pile1', [640, 960, 1254], '(min-width: 1024px) 44vw, calc(100vw - 2.5rem)', 1254, 1254, 1254, 'Cow dung piled at a rural farmyard — the raw material at the start of the circular cycle', depth, 'loading="eager" fetchpriority="high" ')}
       </figure>
     </div>
   </div>
