@@ -96,6 +96,13 @@ $measurementItems = [
   #replacing .section-heading__desc,
   #measurement .section-heading__desc,
   #campus-concept .section-heading__desc { text-align: left; hyphens: none; }
+  /* V83: client — "don't zoom this image" (bio-briquettes-clean on the
+     Bio-Briquettes card): the 635x389 / 1.63:1 photo is the widest of the
+     four resource-step cards and was being cropped hardest by the 4:3
+     figure box + object-fit:cover. Switching to contain shows the full
+     briquette photograph with no zoom; the limewash ground fills the
+     letterbox naturally. */
+  .resource-step__figure--contain img { object-fit: contain; }
 </style>
 
 <!-- ============================================================
@@ -259,7 +266,8 @@ $measurementItems = [
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure resource-step__figure--plate">
+        <!-- V83: --contain added per client "don't zoom this image" -->
+        <figure class="resource-step__figure resource-step__figure--plate resource-step__figure--contain">
           <picture>
             <source type="image/avif" srcset="<?= eco_srcset('bio-briquettes-clean', [640, 960, 1024]) ?>"
                     sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
