@@ -4079,33 +4079,43 @@ ul, ol { list-style: none; }
 .site-footer__contact-line a:hover { color: var(--haldi); }
 
 /* V80: social/contact icon row — verified channels only (email + phone).
-   No invented social-platform links (per CLIENT_VERIFICATION_REQUIRED.md). */
+   No invented social-platform links (per CLIENT_VERIFICATION_REQUIRED.md).
+   V91: crisper definition on the deep-forest ground — brighter border and
+   fill, 20px icons balanced in the 44px target, a real hover lift with a
+   soft forest shadow. The two call buttons are disambiguated by title
+   tooltips (see footer.php / build-static.mjs).
+   V91 cascade fix: these rules are scoped under .site-footer__social so
+   they outrank `.site-footer__col a` (0,1,1) — which was silently forcing
+   72%-alpha paper color + display:block onto the icon buttons, washing
+   them out and breaking flex centring. */
 .site-footer__social {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1rem;
+  gap: 0.625rem;
+  margin-top: 1.25rem;
 }
-.site-footer__social-link {
+.site-footer__social .site-footer__social-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 2.75rem;
   height: 2.75rem;
   border-radius: 999px;
-  border: 1px solid color-mix(in srgb, var(--paper) 35%, transparent);
+  border: 1px solid color-mix(in srgb, var(--paper) 50%, transparent);
   color: var(--paper);
-  background: color-mix(in srgb, var(--paper) 10%, transparent);
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  background: color-mix(in srgb, var(--paper) 14%, transparent);
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+    transform 0.15s ease, box-shadow 0.2s ease;
 }
-.site-footer__social-link svg { width: 22px; height: 22px; }
-.site-footer__social-link:hover {
+.site-footer__social .site-footer__social-link svg { width: 20px; height: 20px; }
+.site-footer__social .site-footer__social-link:hover {
   color: var(--charcoal);
   background: var(--haldi);
   border-color: var(--haldi);
-  transform: translateY(-1px);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px color-mix(in srgb, var(--forest) 40%, transparent);
 }
-.site-footer__social-link:focus-visible {
+.site-footer__social .site-footer__social-link:focus-visible {
   outline: 2px solid var(--haldi);
   outline-offset: 2px;
 }
