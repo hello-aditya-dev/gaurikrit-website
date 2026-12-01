@@ -3101,6 +3101,8 @@ function aboutBody(depth) {
 
     return `<style>
   .story-page { padding-top: calc(var(--header-h) + 1.5rem); padding-bottom: 1rem; }
+  /* V87: client — "too much space": remove redundant .story-hero padding-top (~116px dead space). */
+  .story-page .story-hero { padding-top: 0; padding-bottom: 0.75rem; align-items: start; }
   .story-hero {
     display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: center;
     grid-template-columns: minmax(0, 1fr);
@@ -3131,8 +3133,8 @@ function aboutBody(depth) {
     box-shadow: 0 4px 24px rgba(16, 47, 32, 0.12);
   }
   .story-hero__image img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  /* V81: client — "reduce space marked as green": section rhythm trimmed. */
-  .story-section { padding-block: clamp(1.75rem, 3.5vw, 3.25rem); }
+  /* V81 trimmed. V87: client — "too much space": further trim. */
+  .story-section { padding-block: clamp(1.25rem, 2.5vw, 2rem); }
   .story-section__inner { max-width: 48rem; margin: 0 auto; }
   /* V68: opening narrative — widen to fill page width */
   .story-section__inner--wide { max-width: 72rem; }
@@ -3158,7 +3160,7 @@ function aboutBody(depth) {
   .story-section__list li::before { content: ''; position: absolute; left: 0; top: 0.55em; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--haldi); }
   .story-section__body p:last-child { margin-bottom: 0; }
   .story-section__image {
-    margin-top: 2rem; position: relative; overflow: hidden;
+    margin-top: 1.25rem; position: relative; overflow: hidden;
     border-radius: var(--r-panel); background: var(--paper-warm);
     box-shadow: 0 2px 16px rgba(16, 47, 32, 0.08);
   }
@@ -3170,7 +3172,7 @@ function aboutBody(depth) {
     border-top: 1px solid var(--border); letter-spacing: 0.02em; font-style: italic;
   }
   .story-section--alt .story-section__inner {
-    max-width: none; display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: start;
+    max-width: none; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start;
     grid-template-columns: minmax(0, 1fr);
   }
   @media (min-width: 1024px) {
