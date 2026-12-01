@@ -286,6 +286,8 @@
   #replacing .section-heading__desc,
   #measurement .section-heading__desc,
   #campus-concept .section-heading__desc { text-align: left; hyphens: none; }
+  /* V83: client — "don't zoom this image" (bio-briquettes-clean): contain shows the full briquette photo, no zoom. */
+  .resource-step__figure--contain img { object-fit: contain; }
 </style>
 
 <!-- ============================================================
@@ -432,7 +434,7 @@
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure resource-step__figure--plate">
+        <figure class="resource-step__figure resource-step__figure--plate resource-step__figure--contain">
           <picture><source type="image/avif" srcset="../assets/images/ecosystem/bio-briquettes-clean-640.avif 640w, ../assets/images/ecosystem/bio-briquettes-clean-960.avif 960w, ../assets/images/ecosystem/bio-briquettes-clean-1024.avif 1024w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)"><source type="image/webp" srcset="../assets/images/ecosystem/bio-briquettes-clean-640.webp 640w, ../assets/images/ecosystem/bio-briquettes-clean-960.webp 960w, ../assets/images/ecosystem/bio-briquettes-clean-1024.webp 1024w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)"><img  src="../assets/images/ecosystem/bio-briquettes-clean-960.jpg" alt="Bio-Briquettes — biomass fuel briquettes. Futureline product, not yet in production." width="635" height="389" loading="lazy" decoding="async"></picture>
         </figure>
         <div class="resource-step__caption">
