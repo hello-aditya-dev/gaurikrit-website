@@ -363,12 +363,17 @@ const PARTNER_AUDIENCES = [
     'Sustainability Partners',
 ];
 
+// V90: footer hrefs aligned to includes/data.php $FOOTER_PRODUCTS — the
+// semantic section anchors (#cow-dung-logs / #bio-briquettes) that footer.php
+// already uses. The legacy alias spans (#gocast-logs / #bio-coal-logs) remain
+// on the products page for old external links, but our own chrome now links
+// to the real sections in BOTH builds.
 const FOOTER_PRODUCTS = [
     { label: 'Eco-Paints', href: '/products/#eco-paints' },
     { label: 'Prakritik Distemper', href: '/products/prakritik-distemper/' },
     { label: 'Prakritik Emulsion', href: '/products/prakritik-emulsion/' },
-    { label: 'Cow-Dung Logs', href: '/products/#gocast-logs' },
-    { label: 'Bio-Briquettes', href: '/products/#bio-coal-logs' },
+    { label: 'Cow-Dung Logs', href: '/products/#cow-dung-logs' },
+    { label: 'Bio-Briquettes', href: '/products/#bio-briquettes' },
     { label: 'Eco Utility Products', href: '/products/#utility-products' },
 ];
 
@@ -379,8 +384,8 @@ const PRODUCTS_MENU = [
     { label: 'Prakritik Distemper', href: '/products/prakritik-distemper/' },
     { label: 'Prakritik Emulsion', href: '/products/prakritik-emulsion/' },
     { label: 'Colours', href: '/colours/' },
-    { label: 'Cow-Dung Logs', href: '/products/#gocast-logs' },
-    { label: 'Bio-Briquettes', href: '/products/#bio-coal-logs' },
+    { label: 'Cow-Dung Logs', href: '/products/#cow-dung-logs' },
+    { label: 'Bio-Briquettes', href: '/products/#bio-briquettes' },
     { label: 'Eco Utility Products', href: '/products/#utility-products' },
 ];
 
