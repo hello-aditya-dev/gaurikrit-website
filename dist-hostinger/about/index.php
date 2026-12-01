@@ -423,13 +423,18 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
       </div>
       <figure class="story-section__image">
         <picture>
-          <source type="image/avif" srcset="<?= eco_srcset('rawmat-shed', [640, 960, 1280]) ?>"
+          <!-- V86: client instructed "replace this image to cow-dung-pile1"
+               (rawmat-shed → cow-dung-pile1). pile-1 is the client-original
+               1254x1254 square photograph also deployed on the sustainability
+               hero (V84) and home Stage 01 (as rawmat-tree). Now used here
+               on about Section 4 per the client's explicit instruction. -->
+          <source type="image/avif" srcset="<?= eco_srcset('cow-dung-pile1', [640, 960, 1254]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
-          <source type="image/webp" srcset="<?= eco_srcset_webp('rawmat-shed', [640, 960, 1280]) ?>"
+          <source type="image/webp" srcset="<?= eco_srcset_webp('cow-dung-pile1', [640, 960, 1254]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
-          <img src="<?= asset_url('/assets/images/ecosystem/rawmat-shed-960.jpg') ?>"
-               alt="A cow-dung pile at a rural cattle yard with cows resting near a feed shelter — the natural material that becomes a resource instead of waste"
-               width="1280" height="853" loading="eager" decoding="async">
+          <img src="<?= asset_url('/assets/images/ecosystem/cow-dung-pile1-1254.jpg') ?>"
+               alt="A cow-dung pile at a rural farmyard with a cow nearby — the natural material that becomes a resource instead of waste"
+               width="1254" height="1254" loading="eager" decoding="async">
         </picture>
         <figcaption>Cow dung — once seen as waste, now a resource for sustainable products.</figcaption>
       </figure>
