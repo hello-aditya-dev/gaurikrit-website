@@ -130,21 +130,20 @@ $measurementItems = [
       </div>
       <figure class="sustain-hero__plate">
         <picture>
-          <!-- V82 fix: V81 batch 1 incorrectly rotated the client-flagged
-               cow-dung-pile3 photo INTO this hero (it had been rawmat-cakes
-               before). The client's 8:05–8:07 am WhatsApp instructions said
-               "this image needs to be change" / "this one also" / "this one
-               too" — i.e. replace cow-dung-pile3 everywhere. Home Stage 01
-               (→rawmat-tree) and about S4 (→rawmat-shed) were swapped in
-               batch 1; this hero was swapped to a DIFFERENT unseen pile photo
-               (cow-dung-pile2) instead, never the flagged asset again. -->
-          <source type="image/avif" srcset="<?= eco_srcset('cow-dung-pile2', [640, 960, 1280, 1536]) ?>"
+          <!-- V84: client explicitly instructed "in this place use this
+               Cow-Dung pile-1.png" — pointing at the sustainability hero.
+               pile-1 is the client-original 1254x1254 square photograph
+               (same photo as rawmat-tree on home Stage 01, now also deployed
+               here as cow-dung-pile1 stem). V82 had used cow-dung-pile2
+               (3:2) as an interim fix; the client reviewed and chose pile-1
+               as the definitive hero image. -->
+          <source type="image/avif" srcset="<?= eco_srcset('cow-dung-pile1', [640, 960, 1254]) ?>"
                   sizes="(min-width: 1024px) 44vw, calc(100vw - 2.5rem)">
-          <source type="image/webp" srcset="<?= eco_srcset_webp('cow-dung-pile2', [640, 960, 1280, 1536]) ?>"
+          <source type="image/webp" srcset="<?= eco_srcset_webp('cow-dung-pile1', [640, 960, 1254]) ?>"
                   sizes="(min-width: 1024px) 44vw, calc(100vw - 2.5rem)">
-          <img src="<?= asset_url('/assets/images/ecosystem/cow-dung-pile2-1280.jpg') ?>"
-               alt="Cow dung piled at a rural shelter — the raw material at the start of the circular cycle"
-               width="1280" height="853"
+          <img src="<?= asset_url('/assets/images/ecosystem/cow-dung-pile1-1254.jpg') ?>"
+               alt="Cow dung piled at a rural farmyard — the raw material at the start of the circular cycle"
+               width="1254" height="1254"
                loading="eager" fetchpriority="high" decoding="async">
         </picture>
       </figure>
