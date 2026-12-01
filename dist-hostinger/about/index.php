@@ -30,6 +30,13 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
 <style>
   /* ===== STORY PAGE — premium editorial long-form ===== */
   .story-page { padding-top: calc(var(--header-h) + 1.5rem); padding-bottom: 1rem; }
+  /* V87: client — "too much space in this section, make it better": the global
+     .story-hero rule adds padding-top: header-h + 2.25rem on desktop, but
+     .story-page already offsets for the fixed header — creating ~116px of
+     dead space between the breadcrumb and hero content. Override to 0
+     (scoped to .story-page .story-hero so sustainability, which uses
+     .story-hero as the section, is unaffected). */
+  .story-page .story-hero { padding-top: 0; padding-bottom: 0.75rem; align-items: start; }
 
   .story-hero {
     display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: center;
@@ -67,9 +74,10 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
   }
 
   /* ===== Story sections =====
-     V81: client — "reduce space marked as green": section rhythm trimmed. */
+     V81 trimmed. V87: client — "too much space in this section": further
+     trim from clamp(1.75rem, 3.5vw, 3.25rem) to clamp(1.25rem, 2.5vw, 2rem). */
   .story-section {
-    padding-block: clamp(1.75rem, 3.5vw, 3.25rem);
+    padding-block: clamp(1.25rem, 2.5vw, 2rem);
   }
   .story-section__inner {
     max-width: 48rem; margin: 0 auto;
@@ -99,8 +107,7 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
   .story-section__body--forest .story-section__list li::before { background: var(--haldi); }
   .story-section__body p:last-child { margin-bottom: 0; }
   .story-section__image {
-  min-height: 400px;
-    margin-top: 2rem; position: relative; overflow: hidden;
+    margin-top: 1.25rem; position: relative; overflow: hidden;
     border-radius: var(--r-panel); background: var(--paper-warm);
     box-shadow: 0 2px 16px rgba(16, 47, 32, 0.08);
   }
@@ -120,7 +127,7 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
 
   /* Alternating layouts for visual rhythm — V37: explicit grid order, no direction:rtl */
   .story-section--alt .story-section__inner {
-    max-width: none; display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: start;
+    max-width: none; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start;
     grid-template-columns: minmax(0, 1fr);
   }
   @media (min-width: 1024px) {
