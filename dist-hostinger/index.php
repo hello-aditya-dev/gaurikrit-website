@@ -37,7 +37,6 @@ $pageCanonical   = '/';
 $pageClass       = 'home';
 
 require_once __DIR__ . '/includes/bootstrap.php';
-require ROOT_PATH . '/includes/header.php';
 
 global $COMPANY, $FAMILIES, $CIRCULAR_STAGES, $PRODUCTS,
        $INNOVATION_AREAS, $PARTNER_AUDIENCES;
@@ -65,6 +64,19 @@ $HERO_SLIDES = [
    'alt'=>'Gaurikrit Eco Utility Products — dhoop cups, cow-dung diyas, biodegradable plates and eco glasses shown in official Gaurikrit artwork; a Futureline product not yet in production'],
 ];
 $HERO_SIZES = '(min-width: 1200px) 58vw, (min-width: 900px) 50vw, calc(100vw - 2.5rem)';
+
+// V92 loading — the first hero slide is the homepage LCP image. The
+// preload data is set BEFORE header.php is included so the <link
+// rel="preload"> lands in <head>: the AVIF ladder starts downloading in
+// parallel with app.css instead of after the stylesheet is parsed.
+// imagesrcset/imagesizes must mirror the first slide's <picture> source
+// below exactly, and the first <img> also carries fetchpriority="high".
+$pagePreloadImage = [
+    'imagesrcset' => eco_srcset($HERO_SLIDES[0]['stem'], $HERO_SLIDES[0]['widths']),
+    'imagesizes'  => $HERO_SIZES,
+];
+
+require ROOT_PATH . '/includes/header.php';
 ?>
 <style>
   /* ===== 01. HERO — story lockup 5 / one composed photograph 7 ===== */

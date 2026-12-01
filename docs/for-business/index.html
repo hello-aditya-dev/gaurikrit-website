@@ -72,7 +72,13 @@
 }
     </script>
 
-    <!-- Fonts are served locally from assets/fonts. -->
+    <!-- V92 loading: fonts and (on the homepage) the LCP hero image start
+         downloading immediately, in parallel with app.css, instead of
+         being discovered only after the CSS is parsed. Font URLs match
+         the unversioned url() inside app.css exactly (no ?v=) so the
+         preloads are reused, never downloaded twice. -->
+    <link rel="preload" href="../assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../assets/css/app.css?v=static">
 </head>
 <body class="page-for-business">
@@ -773,14 +779,18 @@
       Module scripts. Order matters: each module registers
       window.GaurikritApp.<Name> = { init: fn, ... } and app.js
       (loaded last) calls .init() on each.
+
+      V92 loading: every script carries defer — downloads start earlier,
+      execution keeps the same order and only happens after the DOM is
+      fully parsed (mirrors the PHP footer).
     -->
-    <script src="../assets/js/navigation.js?v=static"></script>
-    <script src="../assets/js/animations.js?v=static"></script>
-    <script src="../assets/js/hero-carousel.js?v=static"></script>
-    <script src="../assets/js/colour-study.js?v=static"></script>
-    <script src="../assets/js/forms.js?v=static"></script>
-    <script src="../assets/js/calculator.js?v=static"></script>
-    <script src="../assets/js/story.js?v=static"></script>
-    <script src="../assets/js/app.js?v=static"></script>
+    <script src="../assets/js/navigation.js?v=static" defer></script>
+    <script src="../assets/js/animations.js?v=static" defer></script>
+    <script src="../assets/js/hero-carousel.js?v=static" defer></script>
+    <script src="../assets/js/colour-study.js?v=static" defer></script>
+    <script src="../assets/js/forms.js?v=static" defer></script>
+    <script src="../assets/js/calculator.js?v=static" defer></script>
+    <script src="../assets/js/story.js?v=static" defer></script>
+    <script src="../assets/js/app.js?v=static" defer></script>
 </body>
 </html>

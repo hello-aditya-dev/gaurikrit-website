@@ -13,6 +13,11 @@ $pageDescription = $pageDescription ?? 'Gaurikrit Bio Products offers cow dung-b
 $pageCanonical   = $pageCanonical   ?? '/';
 $pageClass       = $pageClass       ?? 'home';
 $pageOgImage     = $pageOgImage     ?? null;
+// V92 loading: pages with a big above-the-fold image may set
+// $pagePreloadImage = ['imagesrcset' => ..., 'imagesizes' => ...]
+// before including this file; the LCP image then starts downloading
+// alongside app.css instead of after the CSS is parsed.
+$pagePreloadImage = $pagePreloadImage ?? null;
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -31,7 +36,23 @@ $pageOgImage     = $pageOgImage     ?? null;
         'ogImage'     => $pageOgImage,
     ], $COMPANY); ?>
 
-    <!-- Fonts are served locally from assets/fonts for reliable Hindi rendering. -->
+    <!-- Fonts are served locally from assets/fonts for reliable Hindi rendering.
+         V92 loading: the two first-paint fonts are preloaded here because
+         without a preload the browser only finds them AFTER downloading and
+         parsing app.css, adding a full request round-trip to the text paint.
+         URLs intentionally match the unversioned url() inside app.css exactly
+         (no ?v=) so the preload is reused, never downloaded twice.
+         Noto Serif Devanagari is not preloaded — it is a 127 KB file used
+         only for Hindi accents below the fold; font-display: swap covers it. -->
+    <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<?php if (is_array($pagePreloadImage) && !empty($pagePreloadImage['imagesrcset'])): ?>
+    <!-- V92 loading: per-page LCP image preload (imagesrcset/imagesizes
+         must mirror the page's <picture> AVIF source exactly). -->
+    <link rel="preload" as="image" fetchpriority="high"
+          imagesrcset="<?= e($pagePreloadImage['imagesrcset']) ?>"
+          imagesizes="<?= e($pagePreloadImage['imagesizes'] ?? '100vw') ?>">
+<?php endif; ?>
     <link rel="stylesheet" href="<?= asset_url('/assets/css/app.css') ?>">
 </head>
 <body class="page-<?= e($pageClass) ?>">

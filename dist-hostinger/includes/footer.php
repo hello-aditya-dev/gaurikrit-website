@@ -92,14 +92,21 @@ $addr = $COMPANY['address'] ?? [];
       after forms.js so it can reuse the toast helper if needed, and
       before app.js so app.js can include 'Calculator' in its boot
       sequence.
+
+      V92 loading: every script carries defer. Classic end-of-body
+      scripts execute as soon as the parser reaches them; deferred
+      scripts download earlier, in parallel, and execute in the SAME
+      order but only after the DOM is fully parsed — so nothing here
+      blocks first paint, and the guarded boot() in app.js still sees
+      every module (defer preserves execution order).
     -->
-    <script src="<?= asset_url('/assets/js/navigation.js') ?>"></script>
-    <script src="<?= asset_url('/assets/js/animations.js') ?>"></script>
-    <script src="<?= asset_url('/assets/js/hero-carousel.js') ?>"></script>
-    <script src="<?= asset_url('/assets/js/colour-study.js') ?>"></script>
-    <script src="<?= asset_url('/assets/js/forms.js') ?>"></script>
-    <script src="<?= asset_url('/assets/js/calculator.js') ?>"></script>
-    <script src="<?= asset_url('/assets/js/story.js') ?>"></script>
-    <script src="<?= asset_url('/assets/js/app.js') ?>"></script>
+    <script src="<?= asset_url('/assets/js/navigation.js') ?>" defer></script>
+    <script src="<?= asset_url('/assets/js/animations.js') ?>" defer></script>
+    <script src="<?= asset_url('/assets/js/hero-carousel.js') ?>" defer></script>
+    <script src="<?= asset_url('/assets/js/colour-study.js') ?>" defer></script>
+    <script src="<?= asset_url('/assets/js/forms.js') ?>" defer></script>
+    <script src="<?= asset_url('/assets/js/calculator.js') ?>" defer></script>
+    <script src="<?= asset_url('/assets/js/story.js') ?>" defer></script>
+    <script src="<?= asset_url('/assets/js/app.js') ?>" defer></script>
 </body>
 </html>
