@@ -35,8 +35,11 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
      .story-page already offsets for the fixed header — creating ~116px of
      dead space between the breadcrumb and hero content. Override to 0
      (scoped to .story-page .story-hero so sustainability, which uses
-     .story-hero as the section, is unaffected). */
-  .story-page .story-hero { padding-top: 0; padding-bottom: 0.75rem; align-items: start; }
+     .story-hero as the section, is unaffected).
+     V89: client — hero layout improvement: the text lockup sat top-aligned
+     against the taller hero image (~145px dead zone under the subtitle).
+     Centre the lockup against the image; the V87 padding trims stay. */
+  .story-page .story-hero { padding-top: 0; padding-bottom: 0.75rem; align-items: center; }
 
   .story-hero {
     display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: center;
@@ -64,6 +67,9 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
     font-size: clamp(1rem, 2vw, 1.25rem); color: var(--fg-muted);
     line-height: 1.4; max-width: 36rem;
   }
+  /* V89: hero CTAs — same device as the colours/sustainability heroes;
+     the lockup column ends with actions instead of dead space. */
+  .story-hero__ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
   .story-hero__image {
     position: relative; aspect-ratio: 5 / 4; overflow: hidden;
     border-radius: var(--r-panel); background: var(--paper-warm);
@@ -280,6 +286,10 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
         </p>
         <h1 class="story-hero__title" id="story-hero-title">When Reverence<br>Becomes Responsibility</h1>
         <p class="story-hero__subtitle">A Story of Compassion, Circularity &amp; a Sustainable India</p>
+        <div class="story-hero__ctas">
+          <a class="btn btn--primary" href="/products/">Explore the Ecosystem</a>
+          <a class="btn btn--secondary" href="/contact/">Talk to Us</a>
+        </div>
       </div>
       <figure class="story-hero__image">
         <picture>

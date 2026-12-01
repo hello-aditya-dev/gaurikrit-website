@@ -3112,8 +3112,10 @@ function aboutBody(depth) {
 
     return `<style>
   .story-page { padding-top: calc(var(--header-h) + 1.5rem); padding-bottom: 1rem; }
-  /* V87: client — "too much space": remove redundant .story-hero padding-top (~116px dead space). */
-  .story-page .story-hero { padding-top: 0; padding-bottom: 0.75rem; align-items: start; }
+  /* V87: client — "too much space": remove redundant .story-hero padding-top (~116px dead space).
+     V89: client — hero layout improvement: centre the lockup against the taller
+     hero image (was top-aligned with ~145px dead zone under the subtitle). */
+  .story-page .story-hero { padding-top: 0; padding-bottom: 0.75rem; align-items: center; }
   .story-hero {
     display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: center;
     grid-template-columns: minmax(0, 1fr);
@@ -3138,6 +3140,8 @@ function aboutBody(depth) {
     font-size: clamp(1rem, 2vw, 1.25rem); color: var(--fg-muted);
     line-height: 1.4; max-width: 36rem;
   }
+  /* V89: hero CTAs — same device as the colours/sustainability heroes. */
+  .story-hero__ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
   .story-hero__image {
     position: relative; aspect-ratio: 5 / 4; overflow: hidden;
     border-radius: var(--r-panel); background: var(--paper-warm);
@@ -3305,6 +3309,10 @@ function aboutBody(depth) {
         </p>
         <h1 class="story-hero__title" id="story-hero-title">When Reverence<br>Becomes Responsibility</h1>
         <p class="story-hero__subtitle">A Story of Compassion, Circularity &amp; a Sustainable India</p>
+        <div class="story-hero__ctas">
+          <a class="btn btn--primary" href="${relUrl('/products/', depth)}">Explore the Ecosystem</a>
+          <a class="btn btn--secondary" href="${relUrl('/contact/', depth)}">Talk to Us</a>
+        </div>
       </div>
       <figure class="story-hero__image">
         ${ecoPic('story-gir-cow-calf', [640, 960, 1254], '(min-width: 1024px) 50vw, calc(100vw - 2.5rem)', 960, 1254, 1254, 'A Gir cow and calf at golden hour — the opening image of the Gaurikrit story', depth, 'fetchpriority="high" ')}
