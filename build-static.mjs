@@ -389,6 +389,27 @@ const PRODUCTS_MENU = [
     { label: 'Eco Utility Products', href: '/products/#utility-products' },
 ];
 
+// V92 loading — homepage hero slides hoisted to module level so that BOTH
+// the homepage body and renderHeader()'s <head> template read the same
+// data: the first slide is the homepage LCP image and is preloaded with
+// imagesrcset/imagesizes that mirror its <picture> AVIF source exactly.
+// Mirrors the $HERO_SLIDES / $HERO_SIZES definitions in index.php.
+const HOME_HERO_SLIDES = [
+  {stem:'carousel-eco-paints',           widths:[640,960,1280,1920], w:1920, h:1080,
+   label:'Eco-Paints',          sub:'Prakritik Paint family',
+   alt:'Gaurikrit Prakritik Paint — eco-friendly cow dung paint, Distemper and Emulsion buckets with natural backdrop'},
+  {stem:'carousel-bio-briquettes',       widths:[640,960,1280,1920], w:1920, h:1080,
+   label:'Bio-Briquettes',      sub:'Futureline · Not yet in production',
+   alt:'Gaurikrit Bio-Briquettes — a Futureline product direction shown in official Gaurikrit artwork; not yet in production'},
+  {stem:'carousel-cow-dung-logs',        widths:[640,960,1280],      w:1672, h:941,
+   label:'Cow-Dung Logs',       sub:'Development direction',
+   alt:'Gaurikrit Cow-Dung Logs — a development direction shown in official Gaurikrit artwork'},
+  {stem:'carousel-eco-utility-products', widths:[640,960,1280,1920], w:1920, h:1080,
+   label:'Eco Utility Products', sub:'Futureline · Not yet in production',
+   alt:'Gaurikrit Eco Utility Products — dhoop cups, cow-dung diyas, biodegradable plates and eco glasses shown in official Gaurikrit artwork; a Futureline product not yet in production'},
+];
+const HOME_HERO_SIZES = '(min-width: 1200px) 58vw, (min-width: 900px) 50vw, calc(100vw - 2.5rem)';
+
 // V18 — Prakritik Paint shade catalogue (client-supplied, 2026-09-27
 // batch). Names + codes EXACTLY as printed on the client shade cards;
 // hex values are pixel-sampled approximations (ASSET_PROVENANCE.md).
@@ -731,7 +752,16 @@ ${subLinks}
 ${JSON.stringify(ld, null, 2)}
     </script>${ldExtra}
 
-    <!-- Fonts are served locally from assets/fonts. -->
+    <!-- V92 loading: fonts and (on the homepage) the LCP hero image start
+         downloading immediately, in parallel with app.css, instead of
+         being discovered only after the CSS is parsed. Font URLs match
+         the unversioned url() inside app.css exactly (no ?v=) so the
+         preloads are reused, never downloaded twice. -->
+    <link rel="preload" href="${assetUrl('/assets/fonts/manrope-latin.woff2', depth)}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="${assetUrl('/assets/fonts/newsreader-latin.woff2', depth)}" as="font" type="font/woff2" crossorigin>${pageMeta.canonical === '/' ? `
+    <link rel="preload" as="image" fetchpriority="high"
+          imagesrcset="${ecoSrcset(HOME_HERO_SLIDES[0].stem, HOME_HERO_SLIDES[0].widths, depth)}"
+          imagesizes="${HOME_HERO_SIZES}">` : ''}
     <link rel="stylesheet" href="${cssHref}">
 </head>
 <body class="page-${e(pageMeta.pageClass)}">
@@ -885,15 +915,19 @@ ${socialRow}
       Module scripts. Order matters: each module registers
       window.GaurikritApp.<Name> = { init: fn, ... } and app.js
       (loaded last) calls .init() on each.
+
+      V92 loading: every script carries defer — downloads start earlier,
+      execution keeps the same order and only happens after the DOM is
+      fully parsed (mirrors the PHP footer).
     -->
-    <script src="${jsBase}navigation.js?v=static"></script>
-    <script src="${jsBase}animations.js?v=static"></script>
-    <script src="${jsBase}hero-carousel.js?v=static"></script>
-    <script src="${jsBase}colour-study.js?v=static"></script>
-    <script src="${jsBase}forms.js?v=static"></script>
-    <script src="${jsBase}calculator.js?v=static"></script>
-    <script src="${jsBase}story.js?v=static"></script>
-    <script src="${jsBase}app.js?v=static"></script>
+    <script src="${jsBase}navigation.js?v=static" defer></script>
+    <script src="${jsBase}animations.js?v=static" defer></script>
+    <script src="${jsBase}hero-carousel.js?v=static" defer></script>
+    <script src="${jsBase}colour-study.js?v=static" defer></script>
+    <script src="${jsBase}forms.js?v=static" defer></script>
+    <script src="${jsBase}calculator.js?v=static" defer></script>
+    <script src="${jsBase}story.js?v=static" defer></script>
+    <script src="${jsBase}app.js?v=static" defer></script>
 </body>
 </html>
 `;
@@ -1022,21 +1056,11 @@ ${items}
     // rest of the V19 image system. Widths are the ACTUAL pixel widths
     // (truthful srcset w-descriptors). Slide order: Eco-Paints,
     // Bio-Briquettes, Cow-Dung Logs, Eco Utility Products.
-    const HERO_SLIDES = [
-      {stem:'carousel-eco-paints',           widths:[640,960,1280,1920], w:1920, h:1080,
-       label:'Eco-Paints',          sub:'Prakritik Paint family',
-       alt:'Gaurikrit Prakritik Paint — eco-friendly cow dung paint, Distemper and Emulsion buckets with natural backdrop'},
-      {stem:'carousel-bio-briquettes',       widths:[640,960,1280,1920], w:1920, h:1080,
-       label:'Bio-Briquettes',      sub:'Futureline · Not yet in production',
-       alt:'Gaurikrit Bio-Briquettes — a Futureline product direction shown in official Gaurikrit artwork; not yet in production'},
-      {stem:'carousel-cow-dung-logs',        widths:[640,960,1280],      w:1672, h:941,
-       label:'Cow-Dung Logs',       sub:'Development direction',
-       alt:'Gaurikrit Cow-Dung Logs — a development direction shown in official Gaurikrit artwork'},
-      {stem:'carousel-eco-utility-products', widths:[640,960,1280,1920], w:1920, h:1080,
-       label:'Eco Utility Products', sub:'Futureline · Not yet in production',
-       alt:'Gaurikrit Eco Utility Products — dhoop cups, cow-dung diyas, biodegradable plates and eco glasses shown in official Gaurikrit artwork; a Futureline product not yet in production'},
-    ];
-    const HERO_SIZES = '(min-width: 1200px) 58vw, (min-width: 900px) 50vw, calc(100vw - 2.5rem)';
+    // V92 loading: the slide data itself lives in the module-level
+    // HOME_HERO_SLIDES / HOME_HERO_SIZES constants so renderHeader() can
+    // build the matching LCP <link rel="preload"> from the same source.
+    const HERO_SLIDES = HOME_HERO_SLIDES;
+    const HERO_SIZES = HOME_HERO_SIZES;
     const heroSlides = HERO_SLIDES.map((s, i) => {
       const isActive = i === 0;
       const largest = s.widths[s.widths.length - 1];
