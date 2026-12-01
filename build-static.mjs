@@ -3399,7 +3399,7 @@ function aboutBody(depth) {
         </div>
       </div>
       <figure class="story-section__image">
-        ${ecoPic('rawmat-shed', [640, 960, 1280], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 960, 1280, 853, 'A cow-dung pile at a rural cattle yard with cows resting near a feed shelter — the natural material that becomes a resource instead of waste', depth, 'loading="eager"')}
+        ${ecoPic('cow-dung-pile1', [640, 960, 1254], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 1254, 1254, 1254, 'A cow-dung pile at a rural farmyard with a cow nearby — the natural material that becomes a resource instead of waste', depth, 'loading="eager"')}
         <figcaption>Cow dung — once seen as waste, now a resource for sustainable products.</figcaption>
       </figure>
     </div>
