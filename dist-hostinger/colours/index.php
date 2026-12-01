@@ -16,8 +16,11 @@
  * references (V20: softened per §43; count discrepancy logged in
  * CLIENT_VERIFICATION_REQUIRED.md).
  * Hex values are pixel-sampled approximations (see ASSET_PROVENANCE.md).
- * Selected colour tints ONLY the wall plane — door, window, trim, ground
- * and plants stay untouched (SVG evenodd mask over the elevation photo).
+ * V88: the selected colour paints the FULL wall plane of the base photo —
+ * only the floor strip stays untouched. The old evenodd door/window mask
+ * was left over from a retired elevation photo and left unpainted margins
+ * plus a stray notch on the current wall + floor photo (client: "when the
+ * colour is chosen let it be shown fully").
  */
 declare(strict_types=1);
 
@@ -254,8 +257,8 @@ global $SHADE_SIGNATURE, $SHADE_PREMIUM_GROUPS;
         <span class="section-heading__eyebrow">Wall Preview</span>
         <h2 class="section-heading__title" id="wall-preview-title">See a shade on the wall</h2>
         <p class="section-heading__desc">
-          Select any shade below — only the wall plane changes. The door,
-          window and surroundings stay exactly as they are.
+          Select any shade below — the whole wall repaints instantly. The
+          floor and surroundings stay exactly as they are.
         </p>
       </div>
 
@@ -272,11 +275,16 @@ global $SHADE_SIGNATURE, $SHADE_PREMIUM_GROUPS;
                  width="1280" height="720"
                  loading="eager" decoding="async">
           </picture>
+          <!-- V88: full-bleed wall plane. The base photo (1280x720, wall +
+               floor strip) maps into this 1344x768 viewBox via object-fit:
+               cover (uniform scale 768/720 ≈ 1.0667); the floor's top edge
+               sits at photo y≈691 → viewBox y≈737, so the paint rect ends
+               at y=740 right on the wall/floor junction. Multiply blending
+               keeps the plaster texture visible through the colour. -->
           <svg class="colours-wall__tint" viewBox="0 0 1344 768"
                preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-            <path class="colours-wall__paint" fill-rule="evenodd"
-                  d="M101,115 H1236 V645 H101 Z
-                     M1042,578 H1236 V645 H1042 Z" />
+            <path class="colours-wall__paint"
+                  d="M0,0 H1344 V740 H0 Z" />
           </svg>
           <span class="colours-wall__label">
             <span data-colour-label>Natural limewash</span>

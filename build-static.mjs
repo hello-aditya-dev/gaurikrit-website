@@ -1540,6 +1540,26 @@ ${audienceItems}
 `;
 }
 
+// V88: brush-chip shade panel for the colour-collection callouts
+// (products §06 + why-prakritik §05). Mirrors the PHP foreach over
+// SHADE_SIGNATURE indexes [0, 2, 3, 4, 6, 8, 10, 11]; every chip
+// deep-links to its shade on the /colours/ wall preview (#shade=GK-xxx),
+// which colour-study.js applies on load.
+const COLOUR_CTA_SHADE_INDEXES = [0, 2, 3, 4, 6, 8, 10, 11];
+function colourCtaPanel(depth) {
+    const chips = COLOUR_CTA_SHADE_INDEXES.map((i) => {
+        const s = SHADE_SIGNATURE[i];
+        return `<a class="colour-cta__swatch" style="--shade: ${s.hex}" href="${relUrl('/colours/', depth)}#shade=${s.code}" aria-label="Preview ${e(s.name)} (${s.code}) on the wall" title="${e(s.name)} · ${s.code}"></a>`;
+    }).join('\n          ');
+    return `      <div class="colour-cta__panel">
+        <div class="colour-cta__swatch-strip" role="group" aria-label="Preview a Signature shade on the wall">
+          ${chips}
+        </div>
+        <a class="btn btn--primary colour-cta__btn" href="${relUrl('/colours/', depth)}">Explore Colours</a>
+        <span class="colour-cta__hint">Tap a shade — see it painted on the wall instantly.</span>
+      </div>`;
+}
+
 function productsBody(depth) {
     const distemper = getProduct('prakritik-distemper');
     const emulsion = getProduct('prakritik-emulsion');
@@ -1563,16 +1583,17 @@ ${items}
         </div>`;
     }).join('\n');
 
-    const familySection = (num, id, aliasId, name, line, desc, themes, note, photoStem, photoWidths, photoFb, photoW, photoH, photoAlt, photoCaption, interest, reverse, hlevel, statusBadge, poster, photoCutout) => {
+    const familySection = (num, id, aliasId, name, line, desc, themes, note, photoStem, photoWidths, photoFb, photoW, photoH, photoAlt, photoCaption, interest, reverse, hlevel, statusBadge, poster) => {
         const themeList = themes.map((t) => `          <li>${e(t)}</li>`).join('\n');
         const rev = reverse ? ' family-section--reverse' : '';
         const aliasSpan = aliasId ? `\n<span id="${aliasId}" aria-hidden="true"></span>` : '';
         const badge = statusBadge ? `\n        <p class="family-section__status"><span class="status-badge status-badge--futureline" title="${e(statusBadge)}">${e(statusBadge)}</span></p>` : '';
         const posterBlock = poster ? `\n    <div class="family-section__poster" data-reveal>\n      <figure class="family-section__poster-figure">\n        ${ecoPic(poster.stem, poster.widths, '(min-width: 1024px) 30vw, calc(100vw - 2.5rem)', poster.fb, poster.w, poster.h, poster.alt, depth)}\n        <figcaption>${e(poster.caption)}</figcaption>\n      </figure>\n    </div>` : '';
-        // V81: cutout presentation — transparent webp source + png fallback.
-        const photoBlock = photoCutout
-            ? `<picture><source type="image/webp" srcset="${assetUrl('/assets/images/ecosystem/utility-box-cut-640.webp', depth)} 640w, ${assetUrl('/assets/images/ecosystem/utility-box-cut-960.webp', depth)} 960w, ${assetUrl('/assets/images/ecosystem/utility-box-cut-1280.webp', depth)} 1280w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)"><img src="${assetUrl('/assets/images/ecosystem/utility-box-cut-1280.png', depth)}" alt="${e(photoAlt)}" width="${photoW}" height="${photoH}" loading="lazy" decoding="async"></picture>`
-            : ecoPic(photoStem, photoWidths, '(min-width: 1024px) 42vw, calc(100vw - 2.5rem)', photoFb, photoW, photoH, photoAlt, depth);
+        // V88: the photoCutout branch (utility-box-cut webp+png) is retired —
+        // the utility section now uses the standard ecoPic ladder like every
+        // other family section (client instruction: use the official
+        // Gaurikrit_Eco_Utility_Products_1920x1080 artwork).
+        const photoBlock = ecoPic(photoStem, photoWidths, '(min-width: 1024px) 42vw, calc(100vw - 2.5rem)', photoFb, photoW, photoH, photoAlt, depth);
         return `${aliasSpan}
 <!-- ============================================================
      ${num}. ${name.toUpperCase()} — development direction
@@ -1597,7 +1618,7 @@ ${themeList}
           <a class="btn btn--outline" href="${relUrl('/contact/', depth)}?interest=${interest}">Enquire About ${e(name.replace('Eco-Friendly ', ''))}</a>
         </div>
       </div>
-      <figure class="family-section__photo${photoCutout ? ' family-section__photo--cutout' : ''}" aria-label="${e(name)} — official Gaurikrit product artwork">
+      <figure class="family-section__photo" aria-label="${e(name)} — official product artwork">
         ${photoBlock}
         <figcaption>${e(photoCaption)}</figcaption>
       </figure>
@@ -1661,16 +1682,19 @@ ${themeList}
         'bio-coal-logs', true, '2', 'Futureline · Not yet in production',
         null);
 
+    // V88: client — the official Gaurikrit_Eco_Utility_Products_1920x1080
+    // artwork (carousel-eco-utility-products stem) replaces the V81
+    // kraft-box cutout; full 16:9 artwork at natural ratio, no crop.
     const utilitySection = familySection('04', 'utility-products', null, 'Eco Utility Products',
         'A natural-material utility direction.',
         'Practical daily-use products from naturally derived materials — a Futureline product direction for homes, gardens and everyday routines. Not yet in production.',
         ['Natural-material utility direction', 'Moulded material forms', 'Home / garden / lifestyle direction', 'Circular-economy direction'],
         'Eco Utility Products is a Futureline product — not yet in production. A confirmed product list will be published when the client supplies verified information.',
-        'utility-box-cut', [640, 960, 1280], null, 1280, 1024,
-        'Gaurikrit Eco Utility Products — kraft packaging. Futureline product direction, not yet in production.',
-        'Eco Utility Products — product photograph. Futureline, not yet in production.',
+        'carousel-eco-utility-products', [640, 960, 1280], 1280, 1280, 720,
+        'Gaurikrit Eco Utility Products — official client product artwork. Futureline product direction, not yet in production.',
+        'Eco Utility Products — official product artwork. Futureline, not yet in production.',
         'utility-products', false, '2', 'Futureline · Not yet in production',
-        null, true);
+        null);
 
     const ashtaItems = ASHTA_LAABH.map((benefit, i) => `        <li class="benefits-grid__item">
           <span class="benefits-grid__num" aria-hidden="true">${pad2(i + 1)}</span>
@@ -2044,30 +2068,24 @@ ${specMobile(emulsion)}
 </section>
 
 <!-- ============================================================
-     06. COLOUR COLLECTIONS — quiet callout after the format
-     comparison (V18 §20). TWO separate collections.
+     06. COLOUR COLLECTIONS — unmissable shade banner after the
+     format comparison (V18 §20; V88 promotion). TWO separate
+     collections — never "36 unique colours". V88: brush-stroke
+     chips each DEEP-LINK to their shade on the wall preview.
      ============================================================ -->
 <section class="section section--haldi-wash colour-cta-section" aria-labelledby="colour-cta-title">
   <div class="container">
     <div class="colour-cta" data-reveal>
-      <div>
+      <div class="colour-cta__intro">
         <span class="colour-cta__eyebrow">Colour Collections</span>
         <h3 class="colour-cta__title" id="colour-cta-title">Two Shade Collections, Inspired by Nature</h3>
         <p class="colour-cta__body">
           <strong>12 Signature shades</strong> and a <strong>Premium
           collection in five groups</strong> — names and codes exactly as
-          supplied on the client shade card, previewed live on the wall.
+          printed on the Gaurikrit shade card, previewed live on the wall.
         </p>
       </div>
-      <div class="colour-cta__swatch-strip" aria-hidden="true">
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[0].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[3].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[4].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[6].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[8].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[10].hex}"></span>
-        <a class="btn btn--primary" href="${relUrl('/colours/', depth)}">Explore Colours</a>
-      </div>
+${colourCtaPanel(depth)}
     </div>
   </div>
 </section>
@@ -3024,9 +3042,10 @@ ${ashtaItems}
       </div>
     </div>
 
-    <!-- V18 §21: Explore Colours — the end of the paint/formats story. -->
+    <!-- V18 §21: Explore Colours — the end of the paint/formats story.
+         V88: promoted to the unmissable shade banner (deep-linking chips). -->
     <div class="colour-cta" data-reveal style="margin-top: 2rem;">
-      <div>
+      <div class="colour-cta__intro">
         <span class="colour-cta__eyebrow">Colour Collections</span>
         <h3 class="colour-cta__title">Colours Inspired by Nature</h3>
         <p class="colour-cta__body">
@@ -3035,15 +3054,7 @@ ${ashtaItems}
           live on the wall.
         </p>
       </div>
-      <div class="colour-cta__swatch-strip" aria-hidden="true">
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[0].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[3].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[4].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[6].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[8].hex}"></span>
-        <span class="colour-cta__swatch" style="background: ${SHADE_SIGNATURE[10].hex}"></span>
-        <a class="btn btn--primary" href="${relUrl('/colours/', depth)}">Explore Colours</a>
-      </div>
+${colourCtaPanel(depth)}
     </div>
   </div>
 </section>
@@ -3171,13 +3182,17 @@ function aboutBody(depth) {
     padding: 0.75rem 1.25rem; font-size: 0.75rem; color: var(--fg-muted);
     border-top: 1px solid var(--border); letter-spacing: 0.02em; font-style: italic;
   }
+  /* Alternating layouts — V88: client "too much empty space in sections":
+     text takes the wide 7fr track, image the 5fr track (image side still
+     alternates); copy centres vertically against the image so no column
+     shows a dead zone below it. */
   .story-section--alt .story-section__inner {
-    max-width: none; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start;
+    max-width: none; display: grid; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center;
     grid-template-columns: minmax(0, 1fr);
   }
   @media (min-width: 1024px) {
-    .story-section--alt .story-section__inner { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
-    .story-section--alt-reverse .story-section__inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .story-section--alt .story-section__inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+    .story-section--alt-reverse .story-section__inner { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
   }
   .story-section--alt .story-section__copy { order: 1; }
   .story-section--alt .story-section__image { order: 2; margin-top: 0; }
@@ -3244,7 +3259,7 @@ function aboutBody(depth) {
     .story-section__sequence { font-size: 0.875em; line-height: 1.8; }
   }
 
-  .story-closing { padding-block: clamp(3rem, 6vw, 5rem); text-align: center; }
+  .story-closing { padding-block: clamp(2rem, 4vw, 3rem); text-align: center; }
   .story-closing__intro {
     text-align: center; font-size: clamp(0.875rem, 1.5vw, 1rem);
     color: var(--fg-muted); letter-spacing: 0.1em; text-transform: uppercase;
@@ -3259,7 +3274,10 @@ function aboutBody(depth) {
     border-left: 3px solid var(--haldi);
     border-radius: var(--r-card);
   }
-  .story-closing__divider { width: 3rem; height: 2px; background: var(--haldi); margin: 2rem auto; }
+  .story-closing__divider { width: 3rem; height: 2px; background: var(--haldi); margin: 1.5rem auto; }
+  /* V88: company ledger trimmed from the full global section rhythm to
+     match the tightened story-section rhythm. Scoped to this page. */
+  .company-plate-section { padding-block: clamp(2rem, 4vw, 3rem); }
   .concept-qualifier {
     display: inline-block; font-size: 0.6875rem; font-weight: 600;
     letter-spacing: 0.1em; text-transform: uppercase; color: var(--fg-muted);
@@ -4941,8 +4959,11 @@ ${circularStages}
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure resource-step__figure--plate">
-          <picture><source type="image/webp" srcset="${assetUrl('/assets/images/ecosystem/utility-box-cut-640.webp', depth)} 640w, ${assetUrl('/assets/images/ecosystem/utility-box-cut-960.webp', depth)} 960w, ${assetUrl('/assets/images/ecosystem/utility-box-cut-1280.webp', depth)} 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)"><img src="${assetUrl('/assets/images/ecosystem/utility-box-cut-960.png', depth)}" alt="Gaurikrit Eco Utility Products — kraft packaging. Futureline product, not yet in production." width="960" height="768" loading="lazy" decoding="async"></picture>
+        <!-- V88: client — use the official Eco Utility Products artwork
+             (carousel-eco-utility-products stem); contained in the 4/3
+             plate, no zoom/crop (same treatment as Bio-Briquettes, V83). -->
+        <figure class="resource-step__figure resource-step__figure--plate resource-step__figure--contain">
+          ${ecoPic('carousel-eco-utility-products', [640, 960, 1280], '(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)', 960, 1280, 720, 'Gaurikrit Eco Utility Products — official product artwork. Futureline product, not yet in production.', depth)}
         </figure>
         <div class="resource-step__caption">
           <span class="resource-step__kicker">Futureline — Everyday Utility</span>
@@ -5566,19 +5587,20 @@ ${heroStrokes}
         <span class="section-heading__eyebrow">Wall Preview</span>
         <h2 class="section-heading__title" id="wall-preview-title">See a shade on the wall</h2>
         <p class="section-heading__desc">
-          Select any shade below — only the wall plane changes. The door,
-          window and surroundings stay exactly as they are.
+          Select any shade below — the whole wall repaints instantly. The
+          floor and surroundings stay exactly as they are.
         </p>
       </div>
 
       <div class="colour-unit" data-reveal>
         <div class="colours-wall" data-colour-wall>
           ${wallPic}
+          <!-- V88: full-bleed wall plane — paint rect ends at viewBox y=740,
+               right on the wall/floor junction of the base photo. -->
           <svg class="colours-wall__tint" viewBox="0 0 1344 768"
                preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-            <path class="colours-wall__paint" fill-rule="evenodd"
-                  d="M101,115 H1236 V645 H101 Z
-                     M1042,578 H1236 V645 H1042 Z" />
+            <path class="colours-wall__paint"
+                  d="M0,0 H1344 V740 H0 Z" />
           </svg>
           <span class="colours-wall__label">
             <span data-colour-label>Natural limewash</span>

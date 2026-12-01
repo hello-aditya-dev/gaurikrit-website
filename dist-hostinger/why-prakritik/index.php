@@ -501,9 +501,10 @@ $emulsion  = get_product('prakritik-emulsion');
     </div>
 
     <!-- V18 §21: Explore Colours — the end of the paint/formats story.
-         The real client shade catalogue now lives on /colours/. -->
+         V88: promoted to the unmissable shade banner — brush-stroke chips
+         deep-link to their shade on the /colours/ wall preview. -->
     <div class="colour-cta" data-reveal style="margin-top: 2rem;">
-      <div>
+      <div class="colour-cta__intro">
         <span class="colour-cta__eyebrow">Colour Collections</span>
         <h3 class="colour-cta__title">Colours Inspired by Nature</h3>
         <p class="colour-cta__body">
@@ -512,14 +513,18 @@ $emulsion  = get_product('prakritik-emulsion');
           live on the wall.
         </p>
       </div>
-      <div class="colour-cta__swatch-strip" aria-hidden="true">
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[0]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[3]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[4]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[6]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[8]['hex']) ?>"></span>
-        <span class="colour-cta__swatch" style="background: <?= e($SHADE_SIGNATURE[10]['hex']) ?>"></span>
-        <a class="btn btn--primary" href="/colours/">Explore Colours</a>
+      <div class="colour-cta__panel">
+        <div class="colour-cta__swatch-strip" role="group" aria-label="Preview a Signature shade on the wall">
+          <?php foreach ([0, 2, 3, 4, 6, 8, 10, 11] as $cta_si):
+            $cta_shade = $SHADE_SIGNATURE[$cta_si]; ?>
+          <a class="colour-cta__swatch" style="--shade: <?= e($cta_shade['hex']) ?>"
+             href="/colours/#shade=<?= e($cta_shade['code']) ?>"
+             aria-label="Preview <?= e($cta_shade['name']) ?> (<?= e($cta_shade['code']) ?>) on the wall"
+             title="<?= e($cta_shade['name']) ?> · <?= e($cta_shade['code']) ?>"></a>
+          <?php endforeach; ?>
+        </div>
+        <a class="btn btn--primary colour-cta__btn" href="/colours/">Explore Colours</a>
+        <span class="colour-cta__hint">Tap a shade — see it painted on the wall instantly.</span>
       </div>
     </div>
   </div>

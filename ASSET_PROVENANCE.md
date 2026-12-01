@@ -683,8 +683,32 @@ only. Script of record: `scripts/derive_v81_client_corrections.py`.
 |---------------|-----------------|-------|
 | `story-product-showcase` (re-derived, 1254×1254 native ladder) | `2026-11-14-update/Biodegradable Product Showcase.webp` | Client: "this is not the updated image" (About S3). Updated grass/hut rendition replaces the older flat-ground one; same 1254×1254 native ladder (no upscaling). |
 | `bio-briquettes-full` (new, 1024×1024 ladder) | `2026-10-29-update/GBP Bio-Briquettes.jpeg` | Client: "why one image is full and another one is zoomed in?" — Bio-Briquettes now shows the FULL official artwork, matching Cow-Dung Logs. Futureline status stays in copy + caption. |
-| `utility-box-cut` (new, transparent webp+png) | cutout of `eco-utility-box-1280.jpg` (client 2026-11 ZIP photograph) | Client: "place image of eco utility products." + "only product" pattern. Kraft box cut out (hand-marked silhouette polygon, 2px feather) — no tabletop/plants background. Used on Products §9 and the Sustainability four-card row. |
-| Hero/Stage imagery rotation (no new pixels) | existing client-supplied stems | Client: "this image needs to be change" / "this one also" / "this one too" — the three dung-pile placements rotate distinct client photographs: Home Stage 01 → `rawmat-tree` (pile-1), About S4 → `rawmat-shed` (pile-2), Sustainability hero → `cow-dung-pile3` (pile-3). |
+| `utility-box-cut` (new, transparent webp+png) | cutout of `eco-utility-box-1280.jpg` (client 2026-11 ZIP photograph) | Client: "place image of eco utility products." + "only product" pattern. Kraft box cut out (hand-marked silhouette polygon, 2px feather) — no tabletop/plants background. **V88: retired from both placements** (see V88 note below); the files remain in `assets/images/ecosystem/` unused. |
+| Hero/Stage imagery rotation (no new pixels) | existing client-supplied stems | Client: "this image needs to be change" / "this one also" / "this one too" — the three dung-pile placements rotate distinct client photographs: Home Stage 01 → `rawmat-tree` (pile-1), About S4 → `rawmat-shed` (pile-2), Sustainability hero → `cow-dung-pile3` (pile-3). *(Superseded by V82–V86: all three placements now use pile-1 per explicit client corrections.)* |
 | Product detail heroes | existing `assets/images/client/prakritik-distemper-single-cut.png` / `prakritik-emulsion-single-cut.png` | Client: "only bucket image without background" — transparent cutouts replace the flattened solo JPGs on both detail pages; panels sit on the limewash page ground (client: "make it same as home page BG color"). |
+
+## V88 — Eco Utility Products artwork placement (supersedes the V81 `utility-box-cut` mapping)
+
+Client instruction (December 2026): use the official
+`Gaurikrit_Eco_Utility_Products_1920x1080 (1)` artwork in place of the
+kraft-box cutout (`utility-box-cut-*.webp`), keeping the viewing layout
+intact.
+
+- **Source original (immutable):**
+  `source-assets/client-originals/2026-10-29-update/Gaurikrit_Final_4_Carousel_Images/Gaurikrit_Eco_Utility_Products_1920x1080.webp`
+- **Deployed derivatives (no new derivation needed):** the existing
+  `carousel-eco-utility-products-{640,960,1280,1920}` avif/webp/jpg ladder in
+  `dist-hostinger/assets/images/ecosystem/` — the 2026-10-29 derivative set of
+  that exact original (verified visually identical artwork; 1280×720 at the
+  1280 step).
+- **Placements changed (PHP + build-static.mjs mirrors together):**
+  - Products page §9 (Eco Utility Products family section) — full 16:9
+    artwork at natural ratio on the standard paper plate; `--cutout`
+    modifier removed.
+  - Sustainability page §2 resource-utilisation, Eco Utility Products card —
+    `resource-step__figure--contain` added (same treatment as Bio-Briquettes,
+    V83 "don't zoom this image"): the 16:9 poster shows in full inside the
+    4/3 plate on the limewash ground, no crop.
+- The V81 `utility-box-cut` files are no longer referenced by any page.
 
 No fabricated imagery. All masters remain untouched client originals.

@@ -290,13 +290,21 @@ $measurementItems = [
         </div>
       </article>
       <article class="resource-step">
-        <figure class="resource-step__figure resource-step__figure--plate">
+        <!-- V88: client — use the official Eco Utility Products artwork
+             (Gaurikrit_Eco_Utility_Products_1920x1080, deployed as the
+             carousel-eco-utility-products stem), replacing the V81
+             kraft-box cutout. The 16:9 poster is shown CONTAINED in the
+             4/3 plate — full artwork, no zoom/crop (same treatment as
+             the Bio-Briquettes card, V83 "don't zoom this image"). -->
+        <figure class="resource-step__figure resource-step__figure--plate resource-step__figure--contain">
           <picture>
-            <source type="image/webp" srcset="<?= asset_url('/assets/images/ecosystem/utility-box-cut-640.webp') ?> 640w, <?= asset_url('/assets/images/ecosystem/utility-box-cut-960.webp') ?> 960w, <?= asset_url('/assets/images/ecosystem/utility-box-cut-1280.webp') ?> 1280w"
+            <source type="image/avif" srcset="<?= eco_srcset('carousel-eco-utility-products', [640, 960, 1280]) ?>"
                     sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
-            <img src="<?= asset_url('/assets/images/ecosystem/utility-box-cut-960.png') ?>"
-                 alt="Gaurikrit Eco Utility Products — kraft packaging. Futureline product, not yet in production."
-                 width="960" height="768" loading="lazy" decoding="async">
+            <source type="image/webp" srcset="<?= eco_srcset_webp('carousel-eco-utility-products', [640, 960, 1280]) ?>"
+                    sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)">
+            <img src="<?= asset_url('/assets/images/ecosystem/carousel-eco-utility-products-960.jpg') ?>"
+                 alt="Gaurikrit Eco Utility Products — official product artwork. Futureline product, not yet in production."
+                 width="1280" height="720" loading="lazy" decoding="async">
           </picture>
         </figure>
         <div class="resource-step__caption">
