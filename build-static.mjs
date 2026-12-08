@@ -3428,8 +3428,8 @@ function aboutBody(depth) {
         </div>
       </div>
       <figure class="story-section__image">
-        ${ecoPic('story-product-showcase', [640, 960, 1254], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 960, 1254, 1254, 'Gaurikrit product range — Prakritik Paint, cow-dung logs, bio-briquettes and eco utility products', depth, 'loading="eager"')}
-        <figcaption>The Gaurikrit product range — alternatives to conventional firewood and materials.</figcaption>
+        ${ecoPic('story-product-showcase', [640, 960, 1024], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 960, 960, 1440, 'Gaurikrit Eco Utility Products poster — Dhoop Cups, Cow-Dung Diyas, Biodegradable Disposable Plates and Eco Glasses made from natural materials', depth, 'loading="eager"')}
+        <figcaption>Gaurikrit Eco Utility Products — natural, biodegradable alternatives for everyday use.</figcaption>
       </figure>
     </div>
   </div>

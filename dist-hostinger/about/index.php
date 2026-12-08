@@ -412,16 +412,21 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
         </div>
       </div>
       <figure class="story-section__image">
+        <!-- V93: client — "use this image": About S3 now carries the Eco Utility
+             Products poster (client originals 2026-10-29, GBP Futureline Products
+             Showcase-2.png, 1024x1536 portrait). The poster's header/footer banners
+             must not be cropped, so the ladder keeps the native 2:3 aspect and
+             stays <= native width: 640/960/1024 (no upscaling, old 1254 rung removed). -->
         <picture>
-          <source type="image/avif" srcset="<?= eco_srcset('story-product-showcase', [640, 960, 1254]) ?>"
+          <source type="image/avif" srcset="<?= eco_srcset('story-product-showcase', [640, 960, 1024]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
-          <source type="image/webp" srcset="<?= eco_srcset_webp('story-product-showcase', [640, 960, 1254]) ?>"
+          <source type="image/webp" srcset="<?= eco_srcset_webp('story-product-showcase', [640, 960, 1024]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <img src="<?= asset_url('/assets/images/ecosystem/story-product-showcase-960.jpg') ?>"
-               alt="Gaurikrit product range — Prakritik Paint, cow-dung logs, bio-briquettes and eco utility products"
-               width="1254" height="1254" loading="eager" decoding="async">
+               alt="Gaurikrit Eco Utility Products poster — Dhoop Cups, Cow-Dung Diyas, Biodegradable Disposable Plates and Eco Glasses made from natural materials"
+               width="960" height="1440" loading="eager" decoding="async">
         </picture>
-        <figcaption>The Gaurikrit product range — alternatives to conventional firewood and materials.</figcaption>
+        <figcaption>Gaurikrit Eco Utility Products — natural, biodegradable alternatives for everyday use.</figcaption>
       </figure>
     </div>
   </div>

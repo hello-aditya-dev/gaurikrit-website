@@ -712,3 +712,33 @@ intact.
 - The V81 `utility-box-cut` files are no longer referenced by any page.
 
 No fabricated imagery. All masters remain untouched client originals.
+
+## V93 — About S3 story-product-showcase → client Eco Utility Products poster (2026-12-08)
+
+- **Client instruction:** "use this image" — replace the About S3
+  (`/about/`, Section 3 "Saving Trees by Rethinking Fuel") figure with the
+  Eco Utility Products poster.
+- **Source original (immutable, already archived):**
+  `source-assets/client-originals/2026-10-29-update/GBP Futureline Products Showcase-2.png`
+  — SHA-256 `2539773079f6a8f42b33b1ea7ff7342e442f8f3c7c7024d4de86856df0569917`,
+  1024×1536 (portrait 2:3), 2,275,653 bytes. The file supplied by the client
+  on 2026-12-08 was verified byte-identical to this archived copy, so no new
+  client-original entry is needed.
+- **Derivation:** `scripts/derive_story_showcase_v93.py` (Lanczos, no crop,
+  no upscaling — the poster's header/footer banners must stay intact):
+  `story-product-showcase-{640,960,1024}.{avif,webp,jpg}` deployed to
+  `dist-hostinger/assets/images/ecosystem/` and mirrored in
+  `docs/assets/images/ecosystem/` (Vercel serves docs/). Intermediates
+  archived under `source-assets/client-derived/2026-12-08-showcase2-story-showcase/`.
+- **Ladder change:** the square 1254 rung (from the 2026-11-14 Biodegradable
+  Product Showcase, byte-identical to Showcase-3) is removed; the PHP srcset,
+  the docs mirror and `build-static.mjs` now request widths [640, 960, 1024]
+  with img dimensions 960×1440 (2:3).
+- **Alt/figcaption updated** to describe the utility-products poster.
+- **Open flag for client confirmation:** corrections(3) p7 had pasted a
+  Khadi India co-branded lifestyle scene for this slot; Showcase-2 is the
+  Eco Utility Products poster instead. Committed per the developer's
+  explicit 2026-12-08 instruction; revert or re-derive if the client
+  confirms a different target image.
+
+No fabricated imagery. All masters remain untouched client originals.
