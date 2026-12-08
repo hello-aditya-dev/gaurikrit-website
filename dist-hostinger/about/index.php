@@ -350,20 +350,22 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
         </div>
       </div>
       <figure class="story-section__image">
-        <!-- V94: client — "use this image": this figure now carries the
-             client original "Golden Morning Cattle Yard.png" (1672x941,
-             16:9 landscape). Ladder re-derived at the native aspect
-             (640x360 / 864x486, no crop, no upscaling); img dims updated. -->
+        <!-- V95: client (2026-12-08) — "use this image": this figure now
+             carries the client original "Golden-Hour Gir Cow and Calf"
+             (1122x1402, 4:5 portrait; archived in the 2026-11-14 pack,
+             byte-identical per ASSET_MANIFEST.csv). Ladder re-derived at
+             the native aspect (640x800 / 864x1080, no crop, no upscaling);
+             img dims updated. Replaces the V94 cattle-yard photo. -->
         <picture>
           <source type="image/avif" srcset="<?= eco_srcset('story-farmer-cow-14', [640, 864]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <source type="image/webp" srcset="<?= eco_srcset_webp('story-farmer-cow-14', [640, 864]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <img src="<?= asset_url('/assets/images/ecosystem/story-farmer-cow-14-864.jpg') ?>"
-               alt="Cows resting and standing under large shade trees in a golden-morning cattle yard — the dignity and care central to Gau Mata welfare"
-               width="864" height="486" loading="eager" decoding="async">
+               alt="A Gir cow and her calf standing together in a village courtyard at golden hour — the bond at the heart of Gau Mata welfare"
+               width="864" height="1080" loading="eager" decoding="async">
         </picture>
-        <figcaption>Golden morning in the cattle yard — care and dignity for the herd.</figcaption>
+        <figcaption>Golden hour with a Gir cow and her calf — the bond at the heart of Gau Mata welfare.</figcaption>
       </figure>
     </div>
   </div>

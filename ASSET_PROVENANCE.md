@@ -781,3 +781,31 @@ No fabricated imagery. All masters remain untouched client originals.
   not deployed.
 
 No fabricated imagery. All masters remain untouched client originals.
+
+## V95 — About S2 figure re-pointed to Gir cow & calf portrait (2026-12-08)
+
+- **Client instruction:** "use this image" for
+  `https://gaurikrit-website.vercel.app/assets/images/ecosystem/story-farmer-cow-14-640.avif`
+  → Golden-Hour Gir Cow and Calf.png (supplied 2026-12-08).
+- **Source original (already archived):** the supplied PNG is byte-identical
+  to the original recorded in the 2026-11-14 pack's ASSET_MANIFEST.csv —
+  `Golden-Hour Gir Cow and Calf.png`, 1122×1402 (4:5 portrait), 2,676,997
+  bytes, SHA-256
+  `a06bb71103755e5df2371e677190f35fc01a687db89d126a6920cfec1c125a0e`.
+  The pack's archived q95 conversion
+  `source-assets/client-originals/2026-11-14-update/Golden-Hour Gir Cow and Calf.webp`
+  (SHA-256 `55484239360943e4f6728f1d70e255d9ae11d6cad9d4397084d0a5ef667da678`)
+  is the derivation source. No new client-original entry needed.
+- **Derivation:** `scripts/derive_v95_gir_cow.py` — the V94 ladder was 16:9
+  landscape (640×360 / 864×486, cattle-yard photo); this portrait re-derives
+  at the native 4:5 aspect: 640×800 / 864×1080 (avif/webp/jpg), no crop, no
+  upscaling. srcset widths [640, 864] unchanged; img dims updated to
+  864×1080 in php / docs mirror / build-static.mjs; alt + figcaption updated
+  ("Golden hour with a Gir cow and her calf…"). Replaces the V94 cattle-yard
+  photo on About S2.
+- Intermediates: `source-assets/client-derived/2026-12-08-v95-gir-cow/`.
+- Note: the sibling square image (Golden-Hour Gir Cow and Calf-2) remains the
+  S1 `story-gir-cow-calf` opening figure; this V95 change affects only the
+  S2 `story-farmer-cow-14` slot.
+
+No fabricated imagery. All masters remain untouched client originals.
