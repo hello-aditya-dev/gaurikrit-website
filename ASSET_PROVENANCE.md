@@ -742,3 +742,42 @@ No fabricated imagery. All masters remain untouched client originals.
   confirms a different target image.
 
 No fabricated imagery. All masters remain untouched client originals.
+
+## V94 — farmer-cow + pile1 replaced; About S5 highlight removed (2026-12-08)
+
+- **Client instruction (three edits in one message):**
+  1. "use this image" for `story-farmer-cow-14` → Golden Morning Cattle Yard.png
+  2. `cow-dung-pile1` → Natural waste processing.png
+  3. remove the highlight behind "Not merely by manufacturing products…" (About S5)
+
+- **story-farmer-cow-14 (About S2 figure "Golden morning in the cattle yard")**:
+  - Source original (new client file, archived byte-for-byte):
+    `source-assets/client-originals/2026-12-08-update/Golden Morning Cattle Yard.png`
+    — 1672×941 (16:9 landscape), 3,518,898 bytes,
+    SHA-256 `1948d4a0ab2969f007f343997edd9e8b7d7de52d118f144f7e00e0e4822b273d`.
+  - Ladder re-derived at the native aspect (no crop, no upscaling):
+    640×360 / 864×486 (avif/webp/jpg). The previous portrait-ish
+    640×700 / 864×945 rungs (derived from the earlier "man caring for a cow"
+    photo) are replaced; srcset widths [640, 864] unchanged; img dims
+    updated to 864×486 in the php / docs / build-static mirrors. Alt and
+    figcaption updated for the new subject.
+- **cow-dung-pile1 (sustainability hero + About S4)**:
+  - Source original (new client file, archived byte-for-byte):
+    `source-assets/client-originals/2026-12-08-update/Natural waste processing.png`
+    — 1254×1254 square, 2,715,406 bytes,
+    SHA-256 `56129614739ce62c7df4220654809ee3b88d349f350bbbe96d22cf7ad08ea5f2`.
+  - Same square aspect as the existing ladder → straight swap of the rungs
+    at 640/960/1254 (avif/webp/jpg) in dist-hostinger + docs; intermediates
+    archived under `source-assets/client-derived/2026-12-08-v94-updates/`.
+    Alts updated on both usage sites; About figcaption updated.
+  - Derivation: `scripts/derive_v94_updates.py`.
+- **About S5 highlight removal**: the `--forest` closing rule (V81) gained a
+  `--plain` modifier applied only to the "Not merely by manufacturing…"
+  paragraph (php + docs mirror + build-static.mjs): background none,
+  border none, no padding; closing weight and paper colour retained. All
+  other story closings keep their existing treatment.
+- The client also pasted a screenshot (`pasted_image_1796725495864.png`)
+  marking the highlighted line — used as the visual reference for edit 3,
+  not deployed.
+
+No fabricated imagery. All masters remain untouched client originals.

@@ -198,6 +198,14 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
     font-size: 1.0625em;
     padding: 1rem 1.25rem;
   }
+  /* V94: client (2026-12-08) — remove the highlight from the Section 5
+     closing line ("Not merely by manufacturing…"): keep the closing
+     weight and paper colour, drop the background box and the bar. */
+  .story-section__body--forest > p.story-section__closing--plain {
+    background: none;
+    border-left: 0;
+    padding: 0;
+  }
 
   /* V81: client — "no need to justify this": the defining statement is
      centered, never justified (the global p rule was winning over the
@@ -342,16 +350,20 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
         </div>
       </div>
       <figure class="story-section__image">
+        <!-- V94: client — "use this image": this figure now carries the
+             client original "Golden Morning Cattle Yard.png" (1672x941,
+             16:9 landscape). Ladder re-derived at the native aspect
+             (640x360 / 864x486, no crop, no upscaling); img dims updated. -->
         <picture>
           <source type="image/avif" srcset="<?= eco_srcset('story-farmer-cow-14', [640, 864]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <source type="image/webp" srcset="<?= eco_srcset_webp('story-farmer-cow-14', [640, 864]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <img src="<?= asset_url('/assets/images/ecosystem/story-farmer-cow-14-864.jpg') ?>"
-               alt="A man gently caring for a cow at golden hour beside a rural hut — representing the dignity and compassion central to Gau Mata welfare"
-               width="864" height="945" loading="eager" decoding="async">
+               alt="Cows resting and standing under large shade trees in a golden-morning cattle yard — the dignity and care central to Gau Mata welfare"
+               width="864" height="486" loading="eager" decoding="async">
         </picture>
-        <figcaption>A moment of compassion — caring for a cow at a rural farm.</figcaption>
+        <figcaption>Golden morning in the cattle yard — care and dignity for the herd.</figcaption>
       </figure>
     </div>
   </div>
@@ -461,16 +473,19 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
                (rawmat-shed → cow-dung-pile1). pile-1 is the client-original
                1254x1254 square photograph also deployed on the sustainability
                hero (V84) and home Stage 01 (as rawmat-tree). Now used here
-               on about Section 4 per the client's explicit instruction. -->
+               on about Section 4 per the client's explicit instruction.
+               V94 (2026-12-08): the cow-dung-pile1 stem now serves the client
+               "Natural waste processing.png" (1254x1254 square — straight
+               swap of the rungs; also updates the sustainability hero). -->
           <source type="image/avif" srcset="<?= eco_srcset('cow-dung-pile1', [640, 960, 1254]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <source type="image/webp" srcset="<?= eco_srcset_webp('cow-dung-pile1', [640, 960, 1254]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <img src="<?= asset_url('/assets/images/ecosystem/cow-dung-pile1-1254.jpg') ?>"
-               alt="A cow-dung pile at a rural farmyard with a cow nearby — the natural material that becomes a resource instead of waste"
+               alt="A cow-dung pile in front of a natural waste processing unit — raw material becoming a resource instead of waste"
                width="1254" height="1254" loading="eager" decoding="async">
         </picture>
-        <figcaption>Cow dung — once seen as waste, now a resource for sustainable products.</figcaption>
+        <figcaption>Natural waste processing — cow dung moves from overlooked waste to useful resource.</figcaption>
       </figure>
     </div>
   </div>
@@ -506,7 +521,7 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
           <li>And one where India&rsquo;s economic progress can advance alongside environmental stewardship.</li>
         </ul>
         <p>We aspire to contribute to a more self-reliant, resource-efficient, and environmentally responsible India.</p>
-        <p class="story-section__closing">Not merely by manufacturing products, but by helping create value from resources that society has overlooked.</p>
+        <p class="story-section__closing story-section__closing--plain">Not merely by manufacturing products, but by helping create value from resources that society has overlooked.</p>
       </div>
     </div>
   </div>

@@ -3274,6 +3274,14 @@ function aboutBody(depth) {
     font-size: 1.0625em;
     padding: 1rem 1.25rem;
   }
+  /* V94: client (2026-12-08) — remove the highlight from the Section 5
+     closing line ("Not merely by manufacturing…"): keep the closing
+     weight and paper colour, drop the background box and the bar. */
+  .story-section__body--forest > p.story-section__closing--plain {
+    background: none;
+    border-left: 0;
+    padding: 0;
+  }
   /* V81: client — "no need to justify this": the defining statement is centered. */
   .story-closing__statement { text-align: center; hyphens: none; }
   /* Forest section scoped classes (V38: explicit contrast — no opacity dimming) */
@@ -3380,7 +3388,7 @@ function aboutBody(depth) {
         </div>
       </div>
       <figure class="story-section__image">
-        ${ecoPic('story-farmer-cow-14', [640, 864], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 864, 864, 945, 'A man gently caring for a cow at golden hour beside a rural hut — representing the dignity and compassion central to Gau Mata welfare', depth, 'loading="eager"')}
+        ${ecoPic('story-farmer-cow-14', [640, 864], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 864, 864, 486, 'Cows resting and standing under large shade trees in a golden-morning cattle yard — the dignity and care central to Gau Mata welfare', depth, 'loading="eager"')}
         <figcaption>A moment of compassion — caring for a cow at a rural farm.</figcaption>
       </figure>
     </div>
@@ -3456,8 +3464,8 @@ function aboutBody(depth) {
         </div>
       </div>
       <figure class="story-section__image">
-        ${ecoPic('cow-dung-pile1', [640, 960, 1254], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 1254, 1254, 1254, 'A cow-dung pile at a rural farmyard with a cow nearby — the natural material that becomes a resource instead of waste', depth, 'loading="eager"')}
-        <figcaption>Cow dung — once seen as waste, now a resource for sustainable products.</figcaption>
+        ${ecoPic('cow-dung-pile1', [640, 960, 1254], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 1254, 1254, 1254, 'A cow-dung pile in front of a natural waste processing unit — raw material becoming a resource instead of waste', depth, 'loading="eager"')}
+        <figcaption>Natural waste processing — cow dung moves from overlooked waste to useful resource.</figcaption>
       </figure>
     </div>
   </div>
@@ -3485,7 +3493,7 @@ function aboutBody(depth) {
           <li>And one where India&rsquo;s economic progress can advance alongside environmental stewardship.</li>
         </ul>
         <p>We aspire to contribute to a more self-reliant, resource-efficient, and environmentally responsible India.</p>
-        <p class="story-section__closing">Not merely by manufacturing products, but by helping create value from resources that society has overlooked.</p>
+        <p class="story-section__closing story-section__closing--plain">Not merely by manufacturing products, but by helping create value from resources that society has overlooked.</p>
       </div>
     </div>
   </div>
@@ -4900,7 +4908,7 @@ ${items}
         </div>
       </div>
       <figure class="sustain-hero__plate">
-        ${ecoPic('cow-dung-pile1', [640, 960, 1254], '(min-width: 1024px) 44vw, calc(100vw - 2.5rem)', 1254, 1254, 1254, 'Cow dung piled at a rural farmyard — the raw material at the start of the circular cycle', depth, 'loading="eager" fetchpriority="high" ')}
+        ${ecoPic('cow-dung-pile1', [640, 960, 1254], '(min-width: 1024px) 44vw, calc(100vw - 2.5rem)', 1254, 1254, 1254, 'Cow dung piled before a natural waste processing unit — the raw material at the start of the circular cycle', depth, 'loading="eager" fetchpriority="high" ')}
       </figure>
     </div>
   </div>

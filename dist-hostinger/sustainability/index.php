@@ -148,7 +148,7 @@ $measurementItems = [
           <source type="image/webp" srcset="<?= eco_srcset_webp('cow-dung-pile1', [640, 960, 1254]) ?>"
                   sizes="(min-width: 1024px) 44vw, calc(100vw - 2.5rem)">
           <img src="<?= asset_url('/assets/images/ecosystem/cow-dung-pile1-1254.jpg') ?>"
-               alt="Cow dung piled at a rural farmyard — the raw material at the start of the circular cycle"
+               alt="Cow dung piled before a natural waste processing unit — the raw material at the start of the circular cycle"
                width="1254" height="1254"
                loading="eager" fetchpriority="high" decoding="async">
         </picture>
