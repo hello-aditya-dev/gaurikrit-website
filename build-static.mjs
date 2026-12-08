@@ -3389,7 +3389,7 @@ function aboutBody(depth) {
       </div>
       <figure class="story-section__image">
         ${ecoPic('story-farmer-cow-14', [640, 864], '(min-width: 1024px) 45vw, calc(100vw - 2.5rem)', 864, 864, 486, 'Cows resting and standing under large shade trees in a golden-morning cattle yard — the dignity and care central to Gau Mata welfare', depth, 'loading="eager"')}
-        <figcaption>A moment of compassion — caring for a cow at a rural farm.</figcaption>
+        <figcaption>Golden morning in the cattle yard — care and dignity for the herd.</figcaption>
       </figure>
     </div>
   </div>
