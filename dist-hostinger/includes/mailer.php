@@ -175,11 +175,6 @@ class SmtpMailer
         }
         return $response;
     }
-
-    public function getLog(): string
-    {
-        return $this->log;
-    }
 }
 
 /**
