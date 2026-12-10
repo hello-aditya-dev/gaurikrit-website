@@ -227,8 +227,8 @@ $SHADE_PREMIUM_GROUPS = [
 $PRODUCTS_MENU = [
     ['label' => 'Product Ecosystem',   'href' => '/products/', 'strong' => true],
     ['label' => 'Eco-Paints',          'href' => '/products/#eco-paints'],
-    ['label' => 'Prakritik Distemper', 'href' => '/products/prakritik-distemper/'],
-    ['label' => 'Prakritik Emulsion',  'href' => '/products/prakritik-emulsion/'],
+    ['label' => 'Distemper Paint', 'href' => '/products/prakritik-distemper/'],
+    ['label' => 'Emulsion Paint',  'href' => '/products/prakritik-emulsion/'],
     ['label' => 'Colours',             'href' => '/colours/'],
     ['label' => 'Cow-Dung Logs',       'href' => '/products/#cow-dung-logs'],
     ['label' => 'Bio-Briquettes',      'href' => '/products/#bio-briquettes'],
@@ -289,8 +289,8 @@ $PARTNER_AUDIENCES = [
 $INTEREST_OPTIONS = [
     'general'              => 'General enquiry',
     'eco-paints'           => 'Eco-Paints',
-    'prakritik-distemper'  => 'Prakritik Distemper',
-    'prakritik-emulsion'   => 'Prakritik Emulsion',
+    'prakritik-distemper'  => 'Distemper Paint',
+    'prakritik-emulsion'   => 'Emulsion Paint',
     'gocast-logs'          => 'Cow-Dung Logs',
     'bio-coal-logs'        => 'Bio-Briquettes',
     'utility-products'     => 'Eco Utility Products',
@@ -506,8 +506,8 @@ $NAV_UTILITIES = [
  */
 $FOOTER_PRODUCTS = [
     ['label' => 'Eco-Paints',       'href' => '/products/#eco-paints'],
-    ['label' => 'Prakritik Distemper', 'href' => '/products/prakritik-distemper/'],
-    ['label' => 'Prakritik Emulsion',  'href' => '/products/prakritik-emulsion/'],
+    ['label' => 'Distemper Paint', 'href' => '/products/prakritik-distemper/'],
+    ['label' => 'Emulsion Paint',  'href' => '/products/prakritik-emulsion/'],
     ['label' => 'Cow-Dung Logs',    'href' => '/products/#cow-dung-logs'],
     ['label' => 'Bio-Briquettes',   'href' => '/products/#bio-briquettes'],
     ['label' => 'Eco Utility Products', 'href' => '/products/#utility-products'],

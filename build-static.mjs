@@ -198,8 +198,8 @@ const PROJECT_PATHWAYS = [
 const INTEREST_OPTIONS = {
     general: 'General enquiry',
     'eco-paints': 'Eco-Paints',
-    'prakritik-distemper': 'Prakritik Distemper',
-    'prakritik-emulsion': 'Prakritik Emulsion',
+    'prakritik-distemper': 'Distemper Paint',
+    'prakritik-emulsion': 'Emulsion Paint',
     'gocast-logs': 'Cow-Dung Logs',
     'bio-coal-logs': 'Bio-Briquettes',
     'utility-products': 'Eco Utility Products',
@@ -370,8 +370,8 @@ const PARTNER_AUDIENCES = [
 // to the real sections in BOTH builds.
 const FOOTER_PRODUCTS = [
     { label: 'Eco-Paints', href: '/products/#eco-paints' },
-    { label: 'Prakritik Distemper', href: '/products/prakritik-distemper/' },
-    { label: 'Prakritik Emulsion', href: '/products/prakritik-emulsion/' },
+    { label: 'Distemper Paint', href: '/products/prakritik-distemper/' },
+    { label: 'Emulsion Paint', href: '/products/prakritik-emulsion/' },
     { label: 'Cow-Dung Logs', href: '/products/#cow-dung-logs' },
     { label: 'Bio-Briquettes', href: '/products/#bio-briquettes' },
     { label: 'Eco Utility Products', href: '/products/#utility-products' },
@@ -381,8 +381,8 @@ const FOOTER_PRODUCTS = [
 const PRODUCTS_MENU = [
     { label: 'Product Ecosystem', href: '/products/', strong: true },
     { label: 'Eco-Paints', href: '/products/#eco-paints' },
-    { label: 'Prakritik Distemper', href: '/products/prakritik-distemper/' },
-    { label: 'Prakritik Emulsion', href: '/products/prakritik-emulsion/' },
+    { label: 'Distemper Paint', href: '/products/prakritik-distemper/' },
+    { label: 'Emulsion Paint', href: '/products/prakritik-emulsion/' },
     { label: 'Colours', href: '/colours/' },
     { label: 'Cow-Dung Logs', href: '/products/#cow-dung-logs' },
     { label: 'Bio-Briquettes', href: '/products/#bio-briquettes' },
@@ -472,8 +472,8 @@ const SHADE_PREMIUM_GROUPS = [
 ];
 
 const NAV_PRODUCTS = [
-    { label: 'Prakritik Distemper', href: '/products/prakritik-distemper/' },
-    { label: 'Prakritik Emulsion', href: '/products/prakritik-emulsion/' },
+    { label: 'Distemper Paint', href: '/products/prakritik-distemper/' },
+    { label: 'Emulsion Paint', href: '/products/prakritik-emulsion/' },
     { label: 'View All Products', href: '/products/' },
 ];
 
@@ -3892,8 +3892,8 @@ ${interestOptions}
             <label class="form-label" for="biz-paint-format">Paint format</label>
             <select class="form-select" id="biz-paint-format" name="paint_format">
               <option value="" selected>Not sure yet</option>
-              <option value="distemper">Prakritik Distemper</option>
-              <option value="emulsion">Prakritik Emulsion</option>
+              <option value="distemper">Distemper Paint</option>
+              <option value="emulsion">Emulsion Paint</option>
             </select>
           </div>
           <div class="form-field">
