@@ -1,0 +1,160 @@
+/**
+ * Gaurikrit Bio Products — SEO metadata component.
+ * Ported from includes/seo.php (render_meta). Accurate Organization
+ * JSON-LD using only supplied factual data.
+ *
+ * NOTE — quirks faithfully preserved from the PHP build:
+ *  - '/sustainability/' maps to og image "og-innovation.jpg" and breadcrumb
+ *    name "Innovation" (in the PHP array literals the later duplicate key
+ *    wins). The rendered reference HTML carries these values.
+ *  - Organization JSON-LD addressRegion uses address line 4
+ *    ("District Bulandshahr"), as in the PHP output.
+ */
+import { COMPANY, getProduct } from './data';
+
+export function siteUrl(): string {
+  return (process.env.SITE_URL || 'https://gaurikrit.com').replace(/\/$/, '');
+}
+
+export interface PageMeta {
+  title: string;
+  description: string;
+  canonical: string;
+  /** Optional explicit OG image URL (absolute). Falls back to og-<slug>.jpg. */
+  ogImage?: string | null;
+}
+
+/** OG image slug per canonical route — duplicate-key last-wins, as rendered. */
+const OG_NAMES: Record<string, string> = {
+  '/': 'home',
+  '/products/': 'products',
+  '/products/prakritik-distemper/': 'distemper',
+  '/products/prakritik-emulsion/': 'emulsion',
+  '/why-prakritik/': 'why-prakritik',
+  '/about/': 'about',
+  '/sustainability/': 'innovation',
+  '/contact/': 'contact',
+  '/paint-calculator/': 'calculator',
+  '/downloads/': 'downloads',
+  '/colours/': 'colours',
+};
+
+/** Breadcrumb name per canonical route — duplicate-key last-wins, as rendered. */
+const CRUMB_NAMES: Record<string, string> = {
+  '/products/': 'Products',
+  '/products/prakritik-distemper/': 'Prakritik Distemper Paint',
+  '/products/prakritik-emulsion/': 'Prakritik Emulsion Paint',
+  '/why-prakritik/': 'Why Prakritik',
+  '/about/': 'Our Story',
+  '/sustainability/': 'Innovation',
+  '/contact/': 'Contact',
+  '/paint-calculator/': 'Paint Calculator',
+  '/downloads/': 'Downloads',
+  '/colours/': 'Colours',
+};
+
+const PRODUCT_SLUGS: Record<string, string> = {
+  '/products/prakritik-distemper/': 'prakritik-distemper',
+  '/products/prakritik-emulsion/': 'prakritik-emulsion',
+};
+
+function pretty(obj: unknown): string {
+  // Matches PHP json_encode($x, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE)
+  return JSON.stringify(obj, null, 4);
+}
+
+function organizationLd(base: string): string {
+  const addr = [...COMPANY.address];
+  const streetAddress = addr.slice(0, 3).filter(Boolean).join(', ');
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: COMPANY.name,
+    legalName: COMPANY.legalName,
+    alternateName: COMPANY.devanagari,
+    url: base,
+    email: COMPANY.email,
+    telephone: [...COMPANY.phones],
+    vatID: COMPANY.gstin,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress,
+      addressLocality: addr[3] ?? 'Khurja',
+      addressRegion: addr[4] ?? 'Uttar Pradesh',
+      postalCode: '203131',
+      addressCountry: 'IN',
+    },
+  };
+  return pretty(ld);
+}
+
+function breadcrumbLd(base: string, canonical: string, fullCanonical: string): string | null {
+  if (canonical === '/' || !CRUMB_NAMES[canonical]) return null;
+  const items: object[] = [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${base}/` },
+  ];
+  if (canonical.startsWith('/products/prakritik-')) {
+    items.push({ '@type': 'ListItem', position: 2, name: 'Products', item: `${base}/products/` });
+    items.push({ '@type': 'ListItem', position: 3, name: CRUMB_NAMES[canonical], item: fullCanonical });
+  } else {
+    items.push({ '@type': 'ListItem', position: 2, name: CRUMB_NAMES[canonical], item: fullCanonical });
+  }
+  return pretty({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items });
+}
+
+function productLd(base: string, canonical: string, fullCanonical: string, description: string, ogSlug: string): string | null {
+  const slug = PRODUCT_SLUGS[canonical];
+  if (!slug) return null;
+  const p = getProduct(slug);
+  if (!p) return null;
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: p.name,
+    description,
+    brand: { '@type': 'Brand', name: 'Gaurikrit' },
+    category: p.name,
+    url: fullCanonical,
+    image: `${base}/assets/social/og-${ogSlug}.jpg`,
+  };
+  return pretty(ld);
+}
+
+/** Render the full per-page <head> meta set (hoisted to <head> by React 19). */
+export function Meta({ title, description, canonical, ogImage }: PageMeta) {
+  const base = siteUrl();
+  const ogSlug = OG_NAMES[canonical] ?? 'home';
+  const fullCanonical = base + canonical;
+  const og = ogImage || `${base}/assets/social/og-${ogSlug}.jpg`;
+  const ogAlt = `Gaurikrit — ${title}`;
+
+  const crumb = breadcrumbLd(base, canonical, fullCanonical);
+  const product = productLd(base, canonical, fullCanonical, description, ogSlug);
+
+  return (
+    <>
+      <title>{title}</title>
+      <meta name="description" content={description} />
+      <link rel="canonical" href={fullCanonical} />
+      <meta name="robots" content="index, follow" />
+      <meta property="og:title" content={title} />
+      <meta property="og:description" content={description} />
+      <meta property="og:url" content={fullCanonical} />
+      <meta property="og:type" content="website" />
+      <meta property="og:site_name" content="Gaurikrit Bio Products" />
+      <meta property="og:image" content={og} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta property="og:image:alt" content={ogAlt} />
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={title} />
+      <meta name="twitter:description" content={description} />
+      <meta name="twitter:image" content={og} />
+      <meta name="twitter:image:alt" content={ogAlt} />
+      <meta name="theme-color" content="#173F2B" />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: organizationLd(base) }} />
+      {crumb ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: crumb }} /> : null}
+      {product ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: product }} /> : null}
+    </>
+  );
+}

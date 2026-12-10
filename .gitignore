@@ -1,21 +1,10 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
-node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
-# testing
-/coverage
+/node_modules
 
 # next.js
 /.next/
 /out/
+next-env.d.ts
 
 # production
 /build
@@ -30,45 +19,16 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files — never commit real credentials
 .env*
 
 # vercel
 .vercel
 
-
 # typescript
 *.tsbuildinfo
-next-env.d.ts
-local-*
+
+# local tooling
 .claude
-.z-ai-config
-*.log
-dev.log
-dev.out.log
-test
-prompt
-
-server.log
-# Skills directory
-/skills/
-
-# database (SQLite)
-/db/
-*.db
-*.db-journal
-
-# agent-browser screenshots / working
-.zscripts/screenshots/
-.agent-browser/
-
-# worklog is intentionally tracked (shared handover doc)
-# tool results (ephemeral)
 /tool-results/
 agent-ctx/
-verify-*.png
-preview-server.log
-/verify-*.png
-vlm_pack/
-pdf_replacements/
-pdf_pages*/
