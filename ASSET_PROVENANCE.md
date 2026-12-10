@@ -809,3 +809,31 @@ No fabricated imagery. All masters remain untouched client originals.
   S2 `story-farmer-cow-14` slot.
 
 No fabricated imagery. All masters remain untouched client originals.
+
+## V96 — About S3 showcase poster re-pointed to Showcase-3 (2026-12-10)
+
+- **Client instruction:** "replace this image"
+  (`story-product-showcase-640.avif`, About S3) → GBP Futureline Products
+  Showcase-3.
+- **Source original (new client file, archived byte-for-byte):**
+  `source-assets/client-originals/2026-12-08-update/GBP Futureline Products Showcase-3.png`
+  — 1254×1254 square, 2,343,232 bytes, SHA-256
+  `4ae26176560eeb035f7d74812149470edae1ababa1424cad7c560bc34f0e6c62`.
+- **Derivation:** `scripts/derive_v96_showcase3.py` — the V93 ladder was
+  2:3 portrait (640×960 / 960×1440 / 1024×1536, Showcase-2 poster); this
+  square re-derives at the native 1:1 aspect at the same srcset widths:
+  640×640 / 960×960 / 1024×1024 (avif/webp/jpg), no crop, no upscaling.
+  img dims updated to 960×960 in php / docs mirror / build-static.mjs.
+- **Copy updated:** the new poster fronts Prakritik Paint (eco-friendly
+  cow-dung paint) alongside Dhoop Cups, cow-dung logs/diyas and
+  biodegradable cups — alt and figcaption rewritten to match
+  ("Gaurikrit natural products — from cow-dung paint to everyday
+  biodegradable alternatives.").
+- Replaces the V93 Showcase-2 poster in this slot (V93 poster remains in
+  git history; its original stays archived in the 2026-10-29 pack).
+- Intermediates: `source-assets/client-derived/2026-12-10-v96-showcase3/`.
+- Note: the sandbox recycle had wiped the local clone; this change was
+  made on a fresh clone at HEAD `21ce797` (all V93–V95 work intact on
+  origin).
+
+No fabricated imagery. All masters remain untouched client originals.

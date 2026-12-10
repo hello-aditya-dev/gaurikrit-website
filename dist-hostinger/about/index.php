@@ -426,21 +426,22 @@ $addressLine = implode("\n", array_slice($address, 0, 6));
         </div>
       </div>
       <figure class="story-section__image">
-        <!-- V93: client — "use this image": About S3 now carries the Eco Utility
-             Products poster (client originals 2026-10-29, GBP Futureline Products
-             Showcase-2.png, 1024x1536 portrait). The poster's header/footer banners
-             must not be cropped, so the ladder keeps the native 2:3 aspect and
-             stays <= native width: 640/960/1024 (no upscaling, old 1254 rung removed). -->
+        <!-- V96: client (2026-12-10) — "replace this image": About S3 now
+             carries the client "GBP Futureline Products Showcase-3.png"
+             (1254x1254 square: Prakritik Paint, Dhoop Cups, cow-dung
+             logs/diyas, biodegradable cups). Ladder re-derived at the
+             native 1:1 aspect 640/960/1024 (no crop, no upscaling);
+             img dims updated. Replaces the V93 Showcase-2 poster. -->
         <picture>
           <source type="image/avif" srcset="<?= eco_srcset('story-product-showcase', [640, 960, 1024]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <source type="image/webp" srcset="<?= eco_srcset_webp('story-product-showcase', [640, 960, 1024]) ?>"
                   sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)">
           <img src="<?= asset_url('/assets/images/ecosystem/story-product-showcase-960.jpg') ?>"
-               alt="Gaurikrit Eco Utility Products poster — Dhoop Cups, Cow-Dung Diyas, Biodegradable Disposable Plates and Eco Glasses made from natural materials"
-               width="960" height="1440" loading="eager" decoding="async">
+               alt="Gaurikrit showcase poster — Prakritik Paint (eco-friendly cow-dung paint), Dhoop Cups, cow-dung logs and diyas, and biodegradable cups made from natural materials"
+               width="960" height="960" loading="eager" decoding="async">
         </picture>
-        <figcaption>Gaurikrit Eco Utility Products — natural, biodegradable alternatives for everyday use.</figcaption>
+        <figcaption>Gaurikrit natural products — from cow-dung paint to everyday biodegradable alternatives.</figcaption>
       </figure>
     </div>
   </div>
