@@ -753,61 +753,6 @@ export default function Page() {
 </section>
 {"\n\n"}
 {/* ============================================================
-     S5. RURAL VALUE CREATION
-     ============================================================ */}
-{"\n"}
-<section className="section section--haldi-wash" id="rural-value" aria-labelledby="rural-title">
-  {"\n  "}
-  <div className="container">
-    {"\n    "}
-    <article className="story-chapter" data-reveal="">
-      {"\n      "}
-      <div>
-        {"\n        "}
-        <span className="story-chapter__num" aria-hidden="true">
-          05
-        </span>
-        {"\n        "}
-        <span className="story-chapter__kicker">
-          Rural Value Creation
-        </span>
-        {"\n      "}
-      </div>
-      {"\n      "}
-      <div>
-        {"\n        "}
-        <h2 className="story-chapter__title" id="rural-title">
-          Value created where the resource already is
-        </h2>
-        {"\n        "}
-        <div className="story-chapter__body">
-          {"\n          "}
-          <p>
-            {"\n            Cow dung is gathered in rural and agricultural ecosystems. Developing\n            it into products could create additional value around those\n            ecosystems —\n            for households, gaushalas and agricultural communities.\n          "}
-          </p>
-          {"\n          "}
-          <p className="muted">
-            {"\n            Gaurikrit works with Gaushalas and institutions exploring\n            cow-dung-based bio-products — see "}
-            <a href="/contact/">
-              Partners
-            </a>
-            {".\n          "}
-          </p>
-          {"\n        "}
-        </div>
-        {"\n        "}
-        {/* V20 §49: the generated rural-landscape illustration is retired —
-             no fake rural/project photography; the section is typographic. */}
-        {"\n      "}
-      </div>
-      {"\n    "}
-    </article>
-    {"\n  "}
-  </div>
-  {"\n"}
-</section>
-{"\n\n"}
-{/* ============================================================
      S6. MEASUREMENT FRAMEWORK — numbers only when verified (§38)
      ============================================================ */}
 {"\n"}

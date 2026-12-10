@@ -3938,21 +3938,14 @@ p, li, dd, blockquote { text-wrap: pretty; }
 }
 .family__cta:hover, .family__cta:focus-visible { gap: 0.75rem; color: var(--forest); }
 
-/* 42.4 CIRCULAR MODEL (§19–20) — one continuous loop, seven stages.
-       Desktop: stages on a continuous Forest line with a return path;
-       Mobile: vertical sequence on a left rule. Progressive highlight
-       (story.js adds data-active); all information visible without JS. */
+/* 42.4 CIRCULAR MODEL (§19–20) — vertical editorial stage list (v102 PHP look).
+       Stages stack full-width at every viewport; the return path draws as an
+       in-flow SVG with the label as plain body text beneath it. Progressive
+       highlight (story.js adds data-active); all information visible without JS. */
 .circular { position: relative; }
-.circular__track {
-  position: relative;
-  display: grid; gap: clamp(0.75rem, 1.5vw, 1.25rem);
-  grid-template-columns: minmax(0, 1fr);
-  padding-left: 1.75rem;
-}
-.circular__track::before {
-  content: ""; position: absolute; left: 0.375rem; top: 0.5rem; bottom: 0.5rem;
-  width: 1.5px; background: color-mix(in srgb, var(--forest) 45%, var(--paper));
-}
+.circular__track { display: block; padding-left: 0; }
+.circular__loop-path { display: block; width: 100%; height: auto; }
+.circular__loop-label { font-size: 1rem; font-weight: 400; color: var(--fg); }
 .stage {
   position: relative; min-width: 0;
   padding: 0.375rem 0 0.625rem;
@@ -3983,69 +3976,24 @@ p, li, dd, blockquote { text-wrap: pretty; }
 }
 .stage[data-active="true"] .stage__name { color: var(--forest); }
 .stage[data-active="true"] .stage__desc { color: var(--fg); }
-/* Desktop (V19 §31): the seven stages become a readable horizontal
-   sequence with generous type. Tablet recomposes to 4-up wrapping rows
-   and 2-up columns; mobile stays a vertical progression. */
+/* Tablet and desktop keep the stacked editorial list; typography scales up
+   (v102 PHP look). Circles move to the stage's left edge from 768px up. */
 @media (min-width: 768px) and (max-width: 1023px) {
-  .circular__track { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); padding-left: 0; gap: 1.25rem 2rem; }
-  .circular__track::before { display: none; }
   .stage { border-top: 1px solid var(--border); padding: 0.875rem 0 0 1.25rem; }
   .stage::before { left: 0; top: -0.3125rem; background: var(--forest); border-color: var(--paper); }
 }
 @media (min-width: 1024px) and (max-width: 1279px) {
-  .circular__track {
-    grid-template-columns: repeat(4, 1fr);
-    padding-left: 0; gap: 1.5rem 1.75rem; padding-bottom: 2.75rem;
-  }
-  .circular__track::before { display: none; }
   .stage { padding-top: 0.875rem; border-top: 1px solid var(--border); padding-bottom: 0; }
   .stage::before { left: 0; top: -0.3125rem; background: var(--forest); border-color: var(--paper); }
   .stage__name { font-size: 1.0625rem; line-height: 1.2; }
   .stage__desc { font-size: 0.8125rem; }
-  .circular__loop-path {
-    position: absolute; left: 0; right: 0; bottom: 0.75rem; height: 1.75rem;
-    pointer-events: none; display: block; width: 100%;
-  }
-  .circular__loop-path path {
-    fill: none; stroke: color-mix(in srgb, var(--forest) 55%, var(--paper));
-    stroke-width: 1.5;
-  }
 }
 @media (min-width: 1280px) {
-  .circular__track {
-    grid-template-columns: repeat(7, 1fr);
-    padding-left: 0; gap: clamp(1rem, 1.6vw, 2rem);
-    padding-bottom: 3rem;   /* room for the return path */
-  }
-  .circular__track::before {
-    left: 0; right: 0; top: 0.25rem; bottom: auto;
-    width: auto; height: 1.5px;
-  }
   .stage { padding-top: 1.25rem; padding-bottom: 0; }
-  .stage::before {
-    left: 0; top: -0.1875rem; width: 0.75rem; height: 0.75rem;
-  }
+  .stage::before { left: 0; top: -0.1875rem; width: 0.75rem; height: 0.75rem; }
   .stage__name { font-size: 1.125rem; line-height: 1.22; }
   .stage__desc { font-size: 0.875rem; }
-  /* The return path — one continuous loop, drawn thin and Forest. */
-  .circular__loop-path {
-    position: absolute; left: 0; right: 0; bottom: 0.75rem; height: 1.75rem;
-    pointer-events: none; display: block; width: 100%;
-  }
-  .circular__loop-path path {
-    fill: none; stroke: color-mix(in srgb, var(--forest) 55%, var(--paper));
-    stroke-width: 1.5;
-  }
-  .circular__loop-label {
-    position: absolute; left: 50%; transform: translateX(-50%);
-    bottom: 0.5rem; font-size: 0.5625rem; font-weight: 700;
-    letter-spacing: 0.18em; text-transform: uppercase;
-    color: var(--fg-muted); background: var(--paper);
-    padding-inline: 0.75rem;
-  }
-}
-@media (max-width: 1023px) {
-  .circular__loop-path, .circular__loop-label { display: none; }
+  .circular__loop-label { font-size: 1.125rem; }
 }
 
 /* 42.5 APPLICATIONS MATRIX (§21–22) — a materials company's application
