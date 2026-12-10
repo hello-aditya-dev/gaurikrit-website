@@ -11,7 +11,7 @@ export default function Page() {
       <Meta {...PAGE_META.sustainability} />
 
 {"\n"}
-<style  dangerouslySetInnerHTML={{ __html: "\n  /* ===== PAGE HERO — story-hero (shared §42.11) + material plate ===== */\n  .sustain-hero__grid {\n    display: grid; gap: clamp(2rem, 4vw, 4rem); align-items: center;\n    grid-template-columns: minmax(0, 1fr);\n  }\n  @media (min-width: 1024px) { .sustain-hero__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }\n  .sustain-hero__plate {\n    position: relative; aspect-ratio: 4 / 3;\n    border: 1px solid var(--border); border-radius: var(--r-panel);\n    overflow: hidden; background: var(--paper);\n  }\n  .sustain-hero__plate img {\n    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;\n  }\n  .sustain-hero__plate::after {\n    content: \"\"; position: absolute; left: 0; top: 0; width: 2.5rem; height: 0.25rem;\n    background: var(--haldi);\n  }\n\n  /* ===== Section rhythm (page-local wrappers only — grounds come from\n     the five families; structures are shared §42 blocks). ===== */\n  .sustain-section__head { max-width: 48rem; margin-bottom: 2.5rem; }\n  /* V18 §47B: white-ground client imagery in a deliberate catalogue plate. */\n  .resource-step__figure--plate {\n    background: #fff; display: flex; align-items: center; justify-content: center;\n    padding: clamp(0.5rem, 1vw, 0.75rem);\n  }\n  .resource-step__figure--plate img {\n    position: static; inset: auto; width: auto; max-width: 100%;\n    max-height: 100%; height: auto; object-fit: contain;\n  }\n  .journey-infographic {\n    margin: 0; border: 1px solid var(--border); border-radius: var(--r-panel);\n    overflow: hidden; background: var(--paper-warm);\n  }\n  .journey-infographic picture { display: block; }\n  .journey-infographic img {\n    width: 100%; height: auto; display: block;\n  }\n  .journey-infographic figcaption {\n    padding: 0.75rem 1.25rem; font-size: 0.75rem; color: var(--fg-muted);\n    border-top: 1px solid var(--border); letter-spacing: 0.02em;\n    font-style: italic;\n  }\n\n  /* ===== V81 client corrections (WhatsApp review, batch 1) =====\n     1. Marked headings must sit on ONE line on desktop (client:\n        \"headline should be in single line\" / \"why heading is in two lines?\").\n        width: max-content lets the h2 extend past the 48rem head cap while\n        the desc below keeps its readable measure. Mobile keeps wrapping. */\n  @media (min-width: 1024px) {\n    .section-heading__title--one-line { white-space: nowrap; width: max-content; max-width: none; }\n  }\n  /* 2. Client: \"no need to justify this body text\" / \"Also no need to\n        justify the body text\" / \"same inputs on this image as on the\n        previous one\" — the marked section descs read left-aligned. */\n  #replacing .section-heading__desc,\n  #measurement .section-heading__desc,\n  #campus-concept .section-heading__desc { text-align: left; hyphens: none; }\n  /* V83: client — \"don't zoom this image\" (bio-briquettes-clean on the\n     Bio-Briquettes card): the 635x389 / 1.63:1 photo is the widest of the\n     four resource-step cards and was being cropped hardest by the 4:3\n     figure box + object-fit:cover. Switching to contain shows the full\n     briquette photograph with no zoom; the limewash ground fills the\n     letterbox naturally. */\n  .resource-step__figure--contain img { object-fit: contain; }\n  /* V85: client — \"justify the content here\" (Bio-Briquettes card desc):\n     the four resource-step card descriptions stay explicitly justified\n     (the global p rule already does this, but the instruction is now\n     scoped and documented for this section so it can't be accidentally\n     de-justified by future overrides). */\n  #resource-utilisation .resource-step__desc { text-align: justify; hyphens: auto; }\n" }} />
+<style  dangerouslySetInnerHTML={{ __html: "\n  /* ===== PAGE HERO — story-hero (shared §42.11) + material plate ===== */\n  .sustain-hero__grid {\n    display: grid; gap: clamp(2rem, 4vw, 4rem); align-items: center;\n    grid-template-columns: minmax(0, 1fr);\n  }\n  @media (min-width: 1024px) { .sustain-hero__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }\n  .sustain-hero__plate {\n    position: relative; aspect-ratio: 4 / 3;\n    border: 1px solid var(--border); border-radius: var(--r-panel);\n    overflow: hidden; background: var(--paper);\n  }\n  .sustain-hero__plate img {\n    position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;\n  }\n  .sustain-hero__plate::after {\n    content: \"\"; position: absolute; left: 0; top: 0; width: 2.5rem; height: 0.25rem;\n    background: var(--haldi);\n  }\n  .sustain-section__head { max-width: 48rem; margin-bottom: 2.5rem; }\n  /* V18 §47B: white-ground client imagery in a deliberate plate. */\n  .resource-step__figure--plate { background: #fff; display: flex; align-items: center; justify-content: center; padding: clamp(0.5rem, 1vw, 0.75rem); }\n  .resource-step__figure--plate img { position: static; inset: auto; width: auto; max-width: 100%; max-height: 100%; height: auto; object-fit: contain; }\n  .journey-infographic {\n    margin: 0; border: 1px solid var(--border); border-radius: var(--r-panel);\n    overflow: hidden; background: var(--paper-warm);\n  }\n  .journey-infographic picture { display: block; }\n  .journey-infographic img { width: 100%; height: auto; display: block; }\n  .journey-infographic figcaption {\n    padding: 0.75rem 1.25rem; font-size: 0.75rem; color: var(--fg-muted);\n    border-top: 1px solid var(--border); letter-spacing: 0.02em; font-style: italic;\n  }\n  /* ===== V81 client corrections (WhatsApp review, batch 1) ===== */\n  @media (min-width: 1024px) {\n    .section-heading__title--one-line { white-space: nowrap; width: max-content; max-width: none; }\n  }\n  #replacing .section-heading__desc,\n  #measurement .section-heading__desc,\n  #campus-concept .section-heading__desc { text-align: left; hyphens: none; }\n  /* V83: client — \"don't zoom this image\" (bio-briquettes-clean): contain shows the full briquette photo, no zoom. */\n  .resource-step__figure--contain img { object-fit: contain; }\n  /* V85: client — \"justify the content here\": resource-step card descs explicitly justified. */\n  #resource-utilisation .resource-step__desc { text-align: justify; hyphens: auto; }\n" }} />
 {"\n\n"}
 {/* ============================================================
      HERO — One Resource. A Wider Material Cycle.
@@ -69,21 +69,9 @@ export default function Page() {
       <figure className="sustain-hero__plate">
         {"\n        "}
         <picture>
-          {"\n          "}
-          {/* V84: client explicitly instructed "in this place use this
-               Cow-Dung pile-1.png" — pointing at the sustainability hero.
-               pile-1 is the client-original 1254x1254 square photograph
-               (same photo as rawmat-tree on home Stage 01, now also deployed
-               here as cow-dung-pile1 stem). V82 had used cow-dung-pile2
-               (3:2) as an interim fix; the client reviewed and chose pile-1
-               as the definitive hero image. */}
-          {"\n          "}
           <source type="image/avif" srcSet="/assets/images/ecosystem/cow-dung-pile1-640.avif 640w, /assets/images/ecosystem/cow-dung-pile1-960.avif 960w, /assets/images/ecosystem/cow-dung-pile1-1254.avif 1254w" sizes="(min-width: 1024px) 44vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
           <source type="image/webp" srcSet="/assets/images/ecosystem/cow-dung-pile1-640.webp 640w, /assets/images/ecosystem/cow-dung-pile1-960.webp 960w, /assets/images/ecosystem/cow-dung-pile1-1254.webp 1254w" sizes="(min-width: 1024px) 44vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
-          <img src="/assets/images/ecosystem/cow-dung-pile1-1254.jpg" alt="Cow dung piled before a natural waste processing unit — the raw material at the start of the circular cycle" width="1254" height="1254" loading="eager" fetchPriority="high" decoding="async" />
-          {"\n        "}
+          <img loading="eager" fetchPriority="high" src="/assets/images/ecosystem/cow-dung-pile1-1254.jpg" alt="Cow dung piled before a natural waste processing unit — the raw material at the start of the circular cycle" width="1254" height="1254" decoding="async" />
         </picture>
         {"\n      "}
       </figure>
@@ -108,8 +96,6 @@ export default function Page() {
         Section 01 — Circular Economy
       </span>
       {"\n      "}
-      {/* V81: client-supplied headline (verbatim) — replaced "The cycle is the product system" */}
-      {"\n      "}
       <h2 className="section-heading__title" id="circ-title">
         Nothing Goes to Waste
       </h2>
@@ -123,7 +109,7 @@ export default function Page() {
     <div className="circular" data-circular="" data-reveal="">
       {"\n      "}
       <ol className="circular__track">
-        {"\n                  "}
+        {"\n          "}
         <li className="stage">
           {"\n            "}
           <span className="stage__num">
@@ -131,15 +117,15 @@ export default function Page() {
           </span>
           {"\n            "}
           <h3 className="stage__name">
-            Resource
+            Collection
           </h3>
           {"\n            "}
           <p className="stage__desc">
-            Natural and agricultural material streams.
+            Natural and agricultural material streams are gathered.
           </p>
           {"\n          "}
         </li>
-        {"\n                  "}
+        {"\n          "}
         <li className="stage">
           {"\n            "}
           <span className="stage__num">
@@ -147,15 +133,15 @@ export default function Page() {
           </span>
           {"\n            "}
           <h3 className="stage__name">
-            Preparation
+            Processing
           </h3>
           {"\n            "}
           <p className="stage__desc">
-            Material is prepared for further development.
+            The raw material is prepared and stabilised.
           </p>
           {"\n          "}
         </li>
-        {"\n                  "}
+        {"\n          "}
         <li className="stage">
           {"\n            "}
           <span className="stage__num">
@@ -163,15 +149,15 @@ export default function Page() {
           </span>
           {"\n            "}
           <h3 className="stage__name">
-            Material Development
+            Material Enhancement
           </h3>
           {"\n            "}
           <p className="stage__desc">
-            Material is developed into useful formats.
+            It is developed into useful working materials.
           </p>
           {"\n          "}
         </li>
-        {"\n                  "}
+        {"\n          "}
         <li className="stage">
           {"\n            "}
           <span className="stage__num">
@@ -179,15 +165,15 @@ export default function Page() {
           </span>
           {"\n            "}
           <h3 className="stage__name">
-            Production
+            Manufacturing
           </h3>
           {"\n            "}
           <p className="stage__desc">
-            Documented or developing applications take shape.
+            Materials are formed into product families.
           </p>
           {"\n          "}
         </li>
-        {"\n                  "}
+        {"\n          "}
         <li className="stage">
           {"\n            "}
           <span className="stage__num">
@@ -195,15 +181,15 @@ export default function Page() {
           </span>
           {"\n            "}
           <h3 className="stage__name">
-            Application
+            Products
           </h3>
           {"\n            "}
           <p className="stage__desc">
-            Products and material directions are put to practical use.
+            Walls, energy and everyday-use applications.
           </p>
           {"\n          "}
         </li>
-        {"\n                  "}
+        {"\n          "}
         <li className="stage">
           {"\n            "}
           <span className="stage__num">
@@ -211,15 +197,15 @@ export default function Page() {
           </span>
           {"\n            "}
           <h3 className="stage__name">
-            Review
+            Environmental Impact
           </h3>
           {"\n            "}
           <p className="stage__desc">
-            Use, material value and environmental considerations are evaluated.
+            Each use replaces a less sustainable alternative.
           </p>
           {"\n          "}
         </li>
-        {"\n                  "}
+        {"\n          "}
         <li className="stage">
           {"\n            "}
           <span className="stage__num">
@@ -227,15 +213,15 @@ export default function Page() {
           </span>
           {"\n            "}
           <h3 className="stage__name">
-            Next Cycle
+            Resource Regeneration
           </h3>
           {"\n            "}
           <p className="stage__desc">
-            Further reuse and material opportunities are explored.
+            The cycle renews — nothing goes to waste.
           </p>
           {"\n          "}
         </li>
-        {"\n              "}
+        {"\n      "}
       </ol>
       {"\n      "}
       <svg className="circular__loop-path" viewBox="0 0 1000 28" preserveAspectRatio="none" aria-hidden="true">
@@ -255,8 +241,7 @@ export default function Page() {
 </section>
 {"\n\n"}
 {/* ============================================================
-     S1b. CLIENT INFOGRAPHIC — From Cow Dung to a Greener Future
-     Client-supplied journey diagram illustrating the circular model.
+     S1b. LIFECYCLE INFOGRAPHIC — From Cow Dung to a Greener Future
      ============================================================ */}
 {"\n"}
 <section className="section section--paper" aria-labelledby="journey-infographic-title">
@@ -278,13 +263,9 @@ export default function Page() {
     <figure className="journey-infographic" data-reveal="">
       {"\n      "}
       <picture>
-        {"\n        "}
         <source type="image/avif" srcSet="/assets/images/ecosystem/journey-greener-640.avif 640w, /assets/images/ecosystem/journey-greener-960.avif 960w, /assets/images/ecosystem/journey-greener-1280.avif 1280w, /assets/images/ecosystem/journey-greener-1672.avif 1672w" sizes="(min-width: 1024px) 80vw, calc(100vw - 2.5rem)" />
-        {"\n        "}
         <source type="image/webp" srcSet="/assets/images/ecosystem/journey-greener-640.webp 640w, /assets/images/ecosystem/journey-greener-960.webp 960w, /assets/images/ecosystem/journey-greener-1280.webp 1280w, /assets/images/ecosystem/journey-greener-1672.webp 1672w" sizes="(min-width: 1024px) 80vw, calc(100vw - 2.5rem)" />
-        {"\n        "}
         <img src="/assets/images/ecosystem/journey-greener-1280.jpg" alt="Infographic: From Cow Dung to a Greener Future — the material journey from raw cow dung to eco-friendly products. Illustrative direction, not a verified production process." width="1672" height="941" loading="lazy" decoding="async" />
-        {"\n      "}
       </picture>
       {"\n      "}
       <figcaption>
@@ -321,9 +302,7 @@ export default function Page() {
       {"\n    "}
     </div>
     {"\n    "}
-    {/* V81: client — "on sustainability page, use all four product line images -
-         only product, like (Eco-Paints, Cow-Dung Logs, Bio-Briquettes, Utility
-         Products)". Four product-line cards, product photography only. */}
+    {/* V81: client — four product-line cards, product photography only. */}
     {"\n    "}
     <div className="resource-steps" data-reveal-stagger="">
       {"\n      "}
@@ -332,13 +311,9 @@ export default function Page() {
         <figure className="resource-step__figure resource-step__figure--plate">
           {"\n          "}
           <picture>
-            {"\n            "}
             <source type="image/avif" srcSet="/assets/images/ecosystem/prakritik-distemper-640.avif 640w, /assets/images/ecosystem/prakritik-distemper-960.avif 960w, /assets/images/ecosystem/prakritik-distemper-1280.avif 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            {"\n            "}
             <source type="image/webp" srcSet="/assets/images/ecosystem/prakritik-distemper-640.webp 640w, /assets/images/ecosystem/prakritik-distemper-960.webp 960w, /assets/images/ecosystem/prakritik-distemper-1280.webp 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            {"\n            "}
             <img src="/assets/images/ecosystem/prakritik-distemper-960.jpg" alt="Prakritik Distemper paint pack — the Eco-Paints product" width="960" height="720" loading="lazy" decoding="async" />
-            {"\n          "}
           </picture>
           {"\n        "}
         </figure>
@@ -366,13 +341,9 @@ export default function Page() {
         <figure className="resource-step__figure resource-step__figure--plate">
           {"\n          "}
           <picture>
-            {"\n            "}
             <source type="image/avif" srcSet="/assets/images/ecosystem/gocast-material-640.avif 640w, /assets/images/ecosystem/gocast-material-960.avif 960w, /assets/images/ecosystem/gocast-material-1280.avif 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            {"\n            "}
             <source type="image/webp" srcSet="/assets/images/ecosystem/gocast-material-640.webp 640w, /assets/images/ecosystem/gocast-material-960.webp 960w, /assets/images/ecosystem/gocast-material-1280.webp 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            {"\n            "}
             <img src="/assets/images/ecosystem/gocast-material-960.jpg" alt="Cow-Dung Logs — the fuel and log application direction" width="960" height="640" loading="lazy" decoding="async" />
-            {"\n          "}
           </picture>
           {"\n        "}
         </figure>
@@ -397,18 +368,12 @@ export default function Page() {
       {"\n      "}
       <article className="resource-step">
         {"\n        "}
-        {/* V83: --contain added per client "don't zoom this image" */}
-        {"\n        "}
         <figure className="resource-step__figure resource-step__figure--plate resource-step__figure--contain">
           {"\n          "}
           <picture>
-            {"\n            "}
             <source type="image/avif" srcSet="/assets/images/ecosystem/bio-briquettes-clean-640.avif 640w, /assets/images/ecosystem/bio-briquettes-clean-960.avif 960w, /assets/images/ecosystem/bio-briquettes-clean-1024.avif 1024w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            {"\n            "}
             <source type="image/webp" srcSet="/assets/images/ecosystem/bio-briquettes-clean-640.webp 640w, /assets/images/ecosystem/bio-briquettes-clean-960.webp 960w, /assets/images/ecosystem/bio-briquettes-clean-1024.webp 1024w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            {"\n            "}
             <img src="/assets/images/ecosystem/bio-briquettes-clean-960.jpg" alt="Bio-Briquettes — biomass fuel briquettes. Futureline product, not yet in production." width="635" height="389" loading="lazy" decoding="async" />
-            {"\n          "}
           </picture>
           {"\n        "}
         </figure>
@@ -434,22 +399,15 @@ export default function Page() {
       <article className="resource-step">
         {"\n        "}
         {/* V88: client — use the official Eco Utility Products artwork
-             (Gaurikrit_Eco_Utility_Products_1920x1080, deployed as the
-             carousel-eco-utility-products stem), replacing the V81
-             kraft-box cutout. The 16:9 poster is shown CONTAINED in the
-             4/3 plate — full artwork, no zoom/crop (same treatment as
-             the Bio-Briquettes card, V83 "don't zoom this image"). */}
+             (carousel-eco-utility-products stem); contained in the 4/3
+             plate, no zoom/crop (same treatment as Bio-Briquettes, V83). */}
         {"\n        "}
         <figure className="resource-step__figure resource-step__figure--plate resource-step__figure--contain">
           {"\n          "}
           <picture>
-            {"\n            "}
             <source type="image/avif" srcSet="/assets/images/ecosystem/carousel-eco-utility-products-640.avif 640w, /assets/images/ecosystem/carousel-eco-utility-products-960.avif 960w, /assets/images/ecosystem/carousel-eco-utility-products-1280.avif 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            {"\n            "}
             <source type="image/webp" srcSet="/assets/images/ecosystem/carousel-eco-utility-products-640.webp 640w, /assets/images/ecosystem/carousel-eco-utility-products-960.webp 960w, /assets/images/ecosystem/carousel-eco-utility-products-1280.webp 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            {"\n            "}
             <img src="/assets/images/ecosystem/carousel-eco-utility-products-960.jpg" alt="Gaurikrit Eco Utility Products — official product artwork. Futureline product, not yet in production." width="1280" height="720" loading="lazy" decoding="async" />
-            {"\n          "}
           </picture>
           {"\n        "}
         </figure>
@@ -503,7 +461,7 @@ export default function Page() {
     </div>
     {"\n    "}
     <div className="impact-list" data-reveal-stagger="">
-      {"\n              "}
+      {"\n        "}
       <div className="impact-row">
         {"\n          "}
         <span className="impact-row__label">
@@ -515,11 +473,11 @@ export default function Page() {
         </span>
         {"\n          "}
         <p className="impact-row__desc">
-          A direction to evaluate: dependence on conventional resource-intensive alternatives.
+          Reducing dependence on conventional resource-intensive alternatives.
         </p>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="impact-row">
         {"\n          "}
         <span className="impact-row__label">
@@ -531,11 +489,11 @@ export default function Page() {
         </span>
         {"\n          "}
         <p className="impact-row__desc">
-          Exploring useful applications for natural and agricultural material streams.
+          Creating useful applications for natural and agricultural material streams.
         </p>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="impact-row">
         {"\n          "}
         <span className="impact-row__label">
@@ -547,11 +505,11 @@ export default function Page() {
         </span>
         {"\n          "}
         <p className="impact-row__desc">
-          Exploring biomass-based fuel applications.
+          Exploring renewable biomass-based fuel applications.
         </p>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="impact-row">
         {"\n          "}
         <span className="impact-row__label">
@@ -563,11 +521,11 @@ export default function Page() {
         </span>
         {"\n          "}
         <p className="impact-row__desc">
-          A direction under evaluation: how bio-based materials relate to fossil-based alternatives.
+          Directional reduction of reliance on fossil-based materials.
         </p>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="impact-row">
         {"\n          "}
         <span className="impact-row__label">
@@ -579,11 +537,11 @@ export default function Page() {
         </span>
         {"\n          "}
         <p className="impact-row__desc">
-          Exploring additional value around agricultural ecosystems.
+          Creating additional value around agricultural ecosystems.
         </p>
         {"\n        "}
       </div>
-      {"\n          "}
+      {"\n    "}
     </div>
     {"\n    "}
     <p className="impact-note" data-reveal="">
@@ -619,7 +577,7 @@ export default function Page() {
     </div>
     {"\n    "}
     <div className="app-matrix" data-reveal-stagger="">
-      {"\n              "}
+      {"\n        "}
       <div className="app-group">
         {"\n          "}
         <h3 className="app-group__title">
@@ -627,47 +585,47 @@ export default function Page() {
         </h3>
         {"\n          "}
         <ul className="app-group__list">
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--live">
-            {"\n                                  "}
+            {"\n              "}
             <a href="/products/#eco-paints">
               Eco-Paints
             </a>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Family
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Protective Coatings
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Decorative Finishes
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                      "}
+          {"\n          "}
         </ul>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="app-group">
         {"\n          "}
         <h3 className="app-group__title">
@@ -675,35 +633,35 @@ export default function Page() {
         </h3>
         {"\n          "}
         <ul className="app-group__list">
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
-            <a href="/products/#bio-briquettes">
+            {"\n              "}
+            <a href="/products/#bio-coal-logs">
               Bio-Briquettes
             </a>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Biomass Fuel Solutions
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                      "}
+          {"\n          "}
         </ul>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="app-group">
         {"\n          "}
         <h3 className="app-group__title">
@@ -711,35 +669,35 @@ export default function Page() {
         </h3>
         {"\n          "}
         <ul className="app-group__list">
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
-            <a href="/products/#cow-dung-logs">
+            {"\n              "}
+            <a href="/products/#gocast-logs">
               Cow-Dung Logs
             </a>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Eco Cremation Solutions
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                      "}
+          {"\n          "}
         </ul>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="app-group">
         {"\n          "}
         <h3 className="app-group__title">
@@ -747,47 +705,47 @@ export default function Page() {
         </h3>
         {"\n          "}
         <ul className="app-group__list">
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <a href="/products/#utility-products">
               Eco Utility Products
             </a>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Home & Garden Products
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Eco Lifestyle Solutions
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                      "}
+          {"\n          "}
         </ul>
         {"\n        "}
       </div>
-      {"\n          "}
+      {"\n    "}
     </div>
     {"\n  "}
   </div>
@@ -874,7 +832,7 @@ export default function Page() {
     </div>
     {"\n    "}
     <div className="measure-list" data-reveal-stagger="">
-      {"\n              "}
+      {"\n        "}
       <div className="measure-item">
         {"\n          "}
         <span className="measure-item__name">
@@ -886,7 +844,7 @@ export default function Page() {
         </p>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="measure-item">
         {"\n          "}
         <span className="measure-item__name">
@@ -898,7 +856,7 @@ export default function Page() {
         </p>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="measure-item">
         {"\n          "}
         <span className="measure-item__name">
@@ -910,7 +868,7 @@ export default function Page() {
         </p>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="measure-item">
         {"\n          "}
         <span className="measure-item__name">
@@ -922,7 +880,7 @@ export default function Page() {
         </p>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="measure-item">
         {"\n          "}
         <span className="measure-item__name">
@@ -934,7 +892,7 @@ export default function Page() {
         </p>
         {"\n        "}
       </div>
-      {"\n          "}
+      {"\n    "}
     </div>
     {"\n    "}
     <div style={{"marginTop": "2.5rem", "display": "flex", "flexWrap": "wrap", "gap": "0.75rem"} as React.CSSProperties} data-reveal="">
@@ -972,7 +930,7 @@ export default function Page() {
       </h2>
       {"\n      "}
       <p className="section-heading__desc">
-        {"\n        A future Gaurikrit campus could integrate\n        cattle care, resource recovery and sustainable production.\n      "}
+        {"\n        An illustrative concept of how a future Gaurikrit campus could integrate\n        cattle care, resource recovery and sustainable production.\n      "}
       </p>
       {"\n    "}
     </div>
@@ -980,13 +938,9 @@ export default function Page() {
     <figure className="journey-infographic" data-reveal="">
       {"\n      "}
       <picture>
-        {"\n        "}
         <source type="image/avif" srcSet="/assets/images/ecosystem/campus-sunrise-640.avif 640w, /assets/images/ecosystem/campus-sunrise-960.avif 960w, /assets/images/ecosystem/campus-sunrise-1280.avif 1280w, /assets/images/ecosystem/campus-sunrise-1672.avif 1672w" sizes="(min-width: 1024px) 80vw, calc(100vw - 2.5rem)" />
-        {"\n        "}
         <source type="image/webp" srcSet="/assets/images/ecosystem/campus-sunrise-640.webp 640w, /assets/images/ecosystem/campus-sunrise-960.webp 960w, /assets/images/ecosystem/campus-sunrise-1280.webp 1280w, /assets/images/ecosystem/campus-sunrise-1672.webp 1672w" sizes="(min-width: 1024px) 80vw, calc(100vw - 2.5rem)" />
-        {"\n        "}
-        <img src="/assets/images/ecosystem/campus-sunrise-1280.jpg" alt="A future Gaurikrit bioproducts campus at sunrise." width="1672" height="941" loading="lazy" decoding="async" />
-        {"\n      "}
+        <img src="/assets/images/ecosystem/campus-sunrise-1280.jpg" alt="A future Gaurikrit bioproducts campus at sunrise — showing bio-digesters, cattle shelters and green spaces." width="1672" height="941" loading="lazy" decoding="async" />
       </picture>
       {"\n      "}
       <figcaption>
@@ -994,123 +948,6 @@ export default function Page() {
       </figcaption>
       {"\n    "}
     </figure>
-    {"\n  "}
-  </div>
-  {"\n"}
-</section>
-{"\n"}
-{/* ============================================================
-     RESEARCH & INNOVATION — merged from /innovation/ (V48)
-     Five research focus areas — directions, not proven accomplishments.
-     ============================================================ */}
-{"\n"}
-<section className="section section--paper" aria-labelledby="innov-focus-title">
-  {"\n  "}
-  <div className="container">
-    {"\n    "}
-    <div className="section-heading section-heading--left" data-reveal="" style={{"maxWidth": "48rem", "marginBottom": "2.5rem"} as React.CSSProperties}>
-      {"\n      "}
-      <span className="section-heading__eyebrow">
-        Research & Innovation
-      </span>
-      {"\n      "}
-      <h2 className="section-heading__title" id="innov-focus-title">
-        Five directions under exploration
-      </h2>
-      {"\n      "}
-      <p className="section-heading__desc">
-        {"\n        These are research directions — not proven accomplishments, patents or facilities.\n        Each explores how a natural material could serve a contemporary application.\n      "}
-      </p>
-      {"\n    "}
-    </div>
-    {"\n    "}
-    <div data-reveal-stagger="" style={{"display": "grid", "gap": "1px", "background": "var(--border)", "border": "1px solid var(--border)", "borderRadius": "var(--r-panel)", "overflow": "hidden", "gridTemplateColumns": "repeat(auto-fit, minmax(240px, 1fr))"} as React.CSSProperties}>
-      {"\n              "}
-      <div style={{"background": "var(--paper)", "padding": "clamp(1.5rem, 3vw, 2.5rem)", "display": "flex", "flexDirection": "column", "gap": "0.5rem"} as React.CSSProperties}>
-        {"\n          "}
-        <span style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(2rem, 4vw, 3rem)", "fontWeight": "700", "color": "var(--haldi)", "lineHeight": "1"} as React.CSSProperties} aria-hidden="true">
-          01
-        </span>
-        {"\n          "}
-        <h3 style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(1.125rem, 2vw, 1.375rem)", "fontWeight": "700", "color": "var(--forest)", "margin": "0"} as React.CSSProperties}>
-          Natural Coatings
-        </h3>
-        {"\n          "}
-        <p style={{"fontSize": "0.875rem", "lineHeight": "1.6", "color": "var(--fg-muted)", "margin": "0", "textAlign": "justify"} as React.CSSProperties}>
-          Wall coatings and finishes from naturally derived materials.
-        </p>
-        {"\n        "}
-      </div>
-      {"\n              "}
-      <div style={{"background": "var(--paper)", "padding": "clamp(1.5rem, 3vw, 2.5rem)", "display": "flex", "flexDirection": "column", "gap": "0.5rem"} as React.CSSProperties}>
-        {"\n          "}
-        <span style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(2rem, 4vw, 3rem)", "fontWeight": "700", "color": "var(--haldi)", "lineHeight": "1"} as React.CSSProperties} aria-hidden="true">
-          02
-        </span>
-        {"\n          "}
-        <h3 style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(1.125rem, 2vw, 1.375rem)", "fontWeight": "700", "color": "var(--forest)", "margin": "0"} as React.CSSProperties}>
-          Biomass Energy
-        </h3>
-        {"\n          "}
-        <p style={{"fontSize": "0.875rem", "lineHeight": "1.6", "color": "var(--fg-muted)", "margin": "0", "textAlign": "justify"} as React.CSSProperties}>
-          Fuel directions from natural biomass material streams.
-        </p>
-        {"\n        "}
-      </div>
-      {"\n              "}
-      <div style={{"background": "var(--paper)", "padding": "clamp(1.5rem, 3vw, 2.5rem)", "display": "flex", "flexDirection": "column", "gap": "0.5rem"} as React.CSSProperties}>
-        {"\n          "}
-        <span style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(2rem, 4vw, 3rem)", "fontWeight": "700", "color": "var(--haldi)", "lineHeight": "1"} as React.CSSProperties} aria-hidden="true">
-          03
-        </span>
-        {"\n          "}
-        <h3 style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(1.125rem, 2vw, 1.375rem)", "fontWeight": "700", "color": "var(--forest)", "margin": "0"} as React.CSSProperties}>
-          Bio-Composites
-        </h3>
-        {"\n          "}
-        <p style={{"fontSize": "0.875rem", "lineHeight": "1.6", "color": "var(--fg-muted)", "margin": "0", "textAlign": "justify"} as React.CSSProperties}>
-          Composite materials that carry natural fibres and minerals.
-        </p>
-        {"\n        "}
-      </div>
-      {"\n              "}
-      <div style={{"background": "var(--paper)", "padding": "clamp(1.5rem, 3vw, 2.5rem)", "display": "flex", "flexDirection": "column", "gap": "0.5rem"} as React.CSSProperties}>
-        {"\n          "}
-        <span style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(2rem, 4vw, 3rem)", "fontWeight": "700", "color": "var(--haldi)", "lineHeight": "1"} as React.CSSProperties} aria-hidden="true">
-          04
-        </span>
-        {"\n          "}
-        <h3 style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(1.125rem, 2vw, 1.375rem)", "fontWeight": "700", "color": "var(--forest)", "margin": "0"} as React.CSSProperties}>
-          Carbon Reduction Technologies
-        </h3>
-        {"\n          "}
-        <p style={{"fontSize": "0.875rem", "lineHeight": "1.6", "color": "var(--fg-muted)", "margin": "0", "textAlign": "justify"} as React.CSSProperties}>
-          Approaches exploring alternatives to fossil-based materials.
-        </p>
-        {"\n        "}
-      </div>
-      {"\n              "}
-      <div style={{"background": "var(--paper)", "padding": "clamp(1.5rem, 3vw, 2.5rem)", "display": "flex", "flexDirection": "column", "gap": "0.5rem"} as React.CSSProperties}>
-        {"\n          "}
-        <span style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(2rem, 4vw, 3rem)", "fontWeight": "700", "color": "var(--haldi)", "lineHeight": "1"} as React.CSSProperties} aria-hidden="true">
-          05
-        </span>
-        {"\n          "}
-        <h3 style={{"fontFamily": "var(--font-display)", "fontSize": "clamp(1.125rem, 2vw, 1.375rem)", "fontWeight": "700", "color": "var(--forest)", "margin": "0"} as React.CSSProperties}>
-          Sustainable Building Materials
-        </h3>
-        {"\n          "}
-        <p style={{"fontSize": "0.875rem", "lineHeight": "1.6", "color": "var(--fg-muted)", "margin": "0", "textAlign": "justify"} as React.CSSProperties}>
-          Construction materials from renewable natural resources.
-        </p>
-        {"\n        "}
-      </div>
-      {"\n          "}
-    </div>
-    {"\n    "}
-    <p style={{"marginTop": "1.5rem", "padding": "1rem 1.25rem", "background": "color-mix(in srgb, var(--haldi) 8%, transparent)", "borderLeft": "3px solid var(--haldi)", "borderRadius": "0 var(--r-panel) var(--r-panel) 0", "fontSize": "0.8125rem", "color": "var(--fg-muted)", "lineHeight": "1.5"} as React.CSSProperties}>
-      {"\n      Research directions, not proven accomplishments. No patents, facilities or test results are claimed.\n      Each direction will be documented with verified information when the client supplies it.\n    "}
-    </p>
     {"\n  "}
   </div>
   {"\n"}

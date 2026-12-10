@@ -11,7 +11,7 @@ export default function Page() {
       <Meta {...PAGE_META.emulsion} />
 
 {"\n"}
-<style  dangerouslySetInnerHTML={{ __html: "\n  /* ===== Editorial image reset (V4 — NO mix-blend-mode, NO blur filters) ===== */\n  .editorial-image {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  /* ===== HERO — REVERSED (product left, copy right — warm env) ===== */\n  .product-detail { padding-bottom: clamp(3rem, 6vw, 5rem); }\n  .product-detail__hero {\n    display: grid; gap: 2rem; padding-top: calc(var(--header-h) + 2rem);\n    padding-bottom: 2rem; align-items: center;\n  }\n  @media (min-width: 1024px) {\n    .product-detail__hero {\n      grid-template-columns: 11fr 9fr; gap: clamp(2.5rem, 5vw, 4rem);\n    }\n    /* Reversed: product is the first child, on the left. */\n    .product-detail--warm .product-detail__hero > :first-child { order: 1; }\n    .product-detail--warm .product-detail__hero > :last-child  { order: 2; }\n  }\n  /* V12: media is ONE designed catalogue panel (same language as the home\n     product chapters, app.css §14) — soft neutral wall plate tinted with\n     the format wash, complete pack anchored toward the base, slim\n     wall-finish strip. Hairline border only: no 3px accent stripe,\n     no shadow. */\n  .product-detail__media {\n    display: flex; flex-direction: column;\n    /* V81: limewash page ground — cutout bucket floats without a backdrop\n       box (client: bucket only, background same as home page). */\n    background: var(--limewash);\n    border: 1px solid var(--border);\n    border-radius: var(--r-panel); overflow: hidden;\n  }\n  /* V19 §38: the catalogue master carries its own sweep — a large\n     cover-fit panel replaces the fixed-height cutout stage. */\n  /* V20 §37: landscape catalogue presentation — the new 3200x2400\n     master IS the composition (product at native-scale with negative\n     space), so contain-fit shows the whole designed plate. Product is\n     never cropped: lid, body and base always visible. */\n  .product-detail__panel { position: relative; aspect-ratio: 4 / 3; }\n  .product-detail__panel img {\n    position: absolute; inset: 0; width: 100%; height: 100%;\n    object-fit: contain;\n  }\n  .product-detail__strip {\n    height: clamp(6rem, 13vw, 9rem);\n    border-top: 1px solid var(--border);\n    overflow: hidden;\n    background: var(--limewash);\n  }\n  .product-detail__strip .media-strip {\n    display: block; width: 100%; height: 100%;\n    object-fit: cover;\n  }\n  .product-detail__info { display: flex; flex-direction: column; gap: 0.75rem; }\n  .product-detail__name { margin-top: 0.5rem; }\n  .product-detail__descriptor { color: var(--leaf); }\n\n  /* ===== SPEC SHEET ===== */\n  .emulsion-specs-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .spec-sheet__head { margin-bottom: 1.5rem; }\n  .spec-sheet__list { grid-template-columns: 1fr; }\n\n  /* ===== COVERAGE DISCLAIMER ===== */\n  .coverage-disclaimer { margin-top: 2rem; border-left-color: var(--leaf); }\n\n  /* ===== ASHTA LAABH — the shared typographic grid (app.css §18) ===== */\n  .emulsion-ashta-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .emulsion-ashta-section__head { max-width: 48rem; margin-bottom: 2.5rem; }\n" }} />
+<style  dangerouslySetInnerHTML={{ __html: "\n  /* ===== Editorial image reset (V4 — NO mix-blend-mode, NO blur filters) ===== */\n  .editorial-image {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  /* ===== HERO — REVERSED (product left, copy right — warm env) ===== */\n  .product-detail { padding-bottom: clamp(3rem, 6vw, 5rem); }\n  .product-detail__hero {\n    display: grid; gap: 2rem; padding-top: calc(var(--header-h) + 2rem);\n    padding-bottom: 2rem; align-items: center;\n  }\n  @media (min-width: 1024px) {\n    .product-detail__hero {\n      grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: clamp(2.5rem, 5vw, 4rem);\n    }\n    /* Reversed: product is the first child, on the left. */\n    .product-detail--warm .product-detail__hero > :first-child { order: 1; }\n    .product-detail--warm .product-detail__hero > :last-child  { order: 2; }\n  }\n  /* V12: media is ONE designed catalogue panel (same language as the home\n     product chapters, app.css §14) — soft neutral wall plate tinted with\n     the format wash, complete pack anchored toward the base, slim\n     wall-finish strip. Hairline border only: no 3px accent stripe,\n     no shadow. */\n  .product-detail__media {\n    display: flex; flex-direction: column;\n    /* V81: limewash page ground — cutout bucket floats without a backdrop box. */\n    background: var(--limewash);\n    border: 1px solid var(--border);\n    border-radius: var(--r-panel); overflow: hidden;\n  }\n  /* V20 §37: landscape catalogue presentation — the new master IS the\n     composition (product at native-scale with negative space), so\n     contain-fit shows the whole designed plate. Product is never cropped:\n     lid, body and base always visible. */\n  .product-detail__panel { position: relative; aspect-ratio: 4 / 3; }\n  .product-detail__panel img {\n    position: absolute; inset: 0; width: 100%; height: 100%;\n    object-fit: contain;\n  }\n  .product-detail__strip {\n    height: clamp(6rem, 13vw, 9rem);\n    border-top: 1px solid var(--border);\n    overflow: hidden;\n    background: var(--limewash);\n  }\n  .product-detail__strip .media-strip {\n    display: block; width: 100%; height: 100%;\n    object-fit: cover;\n  }\n  .product-detail__info { display: flex; flex-direction: column; gap: 0.75rem; }\n  .product-detail__name { margin-top: 0.5rem; }\n  .product-detail__descriptor { color: var(--leaf); }\n\n  /* ===== SPEC SHEET ===== */\n  .emulsion-specs-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .spec-sheet__head { margin-bottom: 1.5rem; }\n  .spec-sheet__list { grid-template-columns: minmax(0, 1fr); }\n\n  /* ===== COVERAGE DISCLAIMER ===== */\n  .coverage-disclaimer { margin-top: 2rem; border-left-color: var(--leaf); }\n\n  /* ===== ASHTA LAABH — the shared typographic grid (app.css §18) ===== */\n  .emulsion-ashta-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .emulsion-ashta-section__head { max-width: 48rem; margin-bottom: 2.5rem; }\n" }} />
 {"\n\n"}
 {/* ===== HERO — REVERSED (warm env) ===== */}
 {"\n"}
@@ -47,15 +47,11 @@ export default function Page() {
         {"\n        "}
         <div className="product-detail__panel">
           {"\n          "}
+          {/* V81: transparent bucket cutout on the limewash ground. */}
+          {"\n          "}
           <picture>
-            {"\n            "}
-            {/* V81: transparent bucket cutout on the limewash ground
-                 (presentation parity with the Distemper detail hero). */}
-            {"\n            "}
             <source type="image/webp" srcSet="/assets/images/client/prakritik-emulsion-single-cut.webp" />
-            {"\n            "}
             <img className="media-product" src="/assets/images/client/prakritik-emulsion-single-cut.png" alt="Prakritik Emulsion paint pack — a clean single Emulsion bucket from the Prakritik Paint range" width="1122" height="1402" loading="eager" fetchPriority="high" decoding="async" />
-            {"\n          "}
           </picture>
           {"\n        "}
         </div>
@@ -63,11 +59,8 @@ export default function Page() {
         <div className="product-detail__strip" aria-hidden="true">
           {"\n          "}
           <picture>
-            {"\n            "}
             <source type="image/webp" srcSet="/assets/editorial/exterior-finish-study.webp" />
-            {"\n            "}
             <img className="media-strip" src="/assets/editorial/exterior-finish-study.jpg" alt="" width="1344" height="768" loading="lazy" decoding="async" />
-            {"\n          "}
           </picture>
           {"\n        "}
         </div>
@@ -148,7 +141,7 @@ export default function Page() {
     </div>
     {"\n\n    "}
     <dl className="spec-sheet__list" data-reveal="">
-      {"\n              "}
+      {"\n        "}
       <div className="spec-sheet__item">
         {"\n          "}
         <span className="spec-sheet__num">
@@ -162,17 +155,17 @@ export default function Page() {
           </dt>
           {"\n            "}
           <dd className="spec-sheet__value">
-            {"\n              1, 4, 10 & 20 litre                              "}
+            {"\n              1, 4, 10 & 20 litre\n              "}
             <small>
               1 litre / 4 litre / 10 litre / 20 litre packs
             </small>
-            {"\n                          "}
+            {"\n            "}
           </dd>
           {"\n          "}
         </div>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="spec-sheet__item">
         {"\n          "}
         <span className="spec-sheet__num">
@@ -186,13 +179,13 @@ export default function Page() {
           </dt>
           {"\n            "}
           <dd className="spec-sheet__value">
-            {"\n              White                          "}
+            {"\n              White\n            "}
           </dd>
           {"\n          "}
         </div>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="spec-sheet__item">
         {"\n          "}
         <span className="spec-sheet__num">
@@ -206,13 +199,13 @@ export default function Page() {
           </dt>
           {"\n            "}
           <dd className="spec-sheet__value">
-            {"\n              Matt                          "}
+            {"\n              Matt\n            "}
           </dd>
           {"\n          "}
         </div>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="spec-sheet__item">
         {"\n          "}
         <span className="spec-sheet__num">
@@ -226,13 +219,13 @@ export default function Page() {
           </dt>
           {"\n            "}
           <dd className="spec-sheet__value">
-            {"\n              4 hrs                          "}
+            {"\n              4 hrs\n            "}
           </dd>
           {"\n          "}
         </div>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="spec-sheet__item">
         {"\n          "}
         <span className="spec-sheet__num">
@@ -246,17 +239,17 @@ export default function Page() {
           </dt>
           {"\n            "}
           <dd className="spec-sheet__value">
-            {"\n              300 sq.ft.**                              "}
+            {"\n              300 sq.ft.**\n              "}
             <small>
               ** Actual coverage may vary from mentioned coverage due to factors such as method, condition of application surface, roughness and porosity.
             </small>
-            {"\n                          "}
+            {"\n            "}
           </dd>
           {"\n          "}
         </div>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="spec-sheet__item">
         {"\n          "}
         <span className="spec-sheet__num">
@@ -270,13 +263,13 @@ export default function Page() {
           </dt>
           {"\n            "}
           <dd className="spec-sheet__value">
-            {"\n              Negligible                          "}
+            {"\n              Negligible\n            "}
           </dd>
           {"\n          "}
         </div>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="spec-sheet__item">
         {"\n          "}
         <span className="spec-sheet__num">
@@ -290,13 +283,13 @@ export default function Page() {
           </dt>
           {"\n            "}
           <dd className="spec-sheet__value">
-            {"\n              Interior & Exterior                          "}
+            {"\n              Interior & Exterior\n            "}
           </dd>
           {"\n          "}
         </div>
         {"\n        "}
       </div>
-      {"\n          "}
+      {"\n    "}
     </dl>
     {"\n\n    "}
     <p className="coverage-disclaimer" data-reveal="">
@@ -376,7 +369,7 @@ export default function Page() {
     </div>
     {"\n\n    "}
     <ol className="benefits-grid" data-reveal-stagger="">
-      {"\n              "}
+      {"\n        "}
       <li className="benefits-grid__item">
         {"\n          "}
         <span className="benefits-grid__num" aria-hidden="true">
@@ -392,7 +385,7 @@ export default function Page() {
         </span>
         {"\n        "}
       </li>
-      {"\n              "}
+      {"\n        "}
       <li className="benefits-grid__item">
         {"\n          "}
         <span className="benefits-grid__num" aria-hidden="true">
@@ -408,7 +401,7 @@ export default function Page() {
         </span>
         {"\n        "}
       </li>
-      {"\n              "}
+      {"\n        "}
       <li className="benefits-grid__item">
         {"\n          "}
         <span className="benefits-grid__num" aria-hidden="true">
@@ -424,7 +417,7 @@ export default function Page() {
         </span>
         {"\n        "}
       </li>
-      {"\n              "}
+      {"\n        "}
       <li className="benefits-grid__item">
         {"\n          "}
         <span className="benefits-grid__num" aria-hidden="true">
@@ -440,7 +433,7 @@ export default function Page() {
         </span>
         {"\n        "}
       </li>
-      {"\n              "}
+      {"\n        "}
       <li className="benefits-grid__item">
         {"\n          "}
         <span className="benefits-grid__num" aria-hidden="true">
@@ -456,7 +449,7 @@ export default function Page() {
         </span>
         {"\n        "}
       </li>
-      {"\n              "}
+      {"\n        "}
       <li className="benefits-grid__item">
         {"\n          "}
         <span className="benefits-grid__num" aria-hidden="true">
@@ -472,7 +465,7 @@ export default function Page() {
         </span>
         {"\n        "}
       </li>
-      {"\n              "}
+      {"\n        "}
       <li className="benefits-grid__item">
         {"\n          "}
         <span className="benefits-grid__num" aria-hidden="true">
@@ -488,7 +481,7 @@ export default function Page() {
         </span>
         {"\n        "}
       </li>
-      {"\n              "}
+      {"\n        "}
       <li className="benefits-grid__item">
         {"\n          "}
         <span className="benefits-grid__num" aria-hidden="true">
@@ -504,7 +497,7 @@ export default function Page() {
         </span>
         {"\n        "}
       </li>
-      {"\n          "}
+      {"\n    "}
     </ol>
     {"\n  "}
   </div>
@@ -552,7 +545,7 @@ export default function Page() {
   </div>
   {"\n"}
 </section>
-{"\n\n    "}
+{"\n    "}
     </>
   );
 }

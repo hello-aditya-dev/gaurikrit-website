@@ -1,7 +1,7 @@
 /**
  * Contact enquiry form (contact page right column).
- * Ported from the previous PHP production build; posts to /api/contact
- * with a CSRF double-submit cookie token and a honeypot field.
+ * Ported from the static mirror the client saw; posts to /api/contact
+ * with a CSRF double-submit cookie token.
  * The interest select is data-driven from INTEREST_OPTIONS and can be
  * pre-selected via /contact/?interest=<slug>.
  */
@@ -10,6 +10,7 @@ import { INTEREST_OPTIONS } from '@/lib/data';
 export default function ContactForm({ token, selectedInterest }: { token: string; selectedInterest: string }) {
   return (
     <form className="contact-form" action="/api/contact" method="post" data-contact-form="" noValidate>
+      <input type="hidden" name="csrf_token" value={token} />
       {"\n        "}
       <p className="contact-form-card__intro">
         {"\n          Fields marked "}
@@ -18,18 +19,6 @@ export default function ContactForm({ token, selectedInterest }: { token: string
         </span>
         {" are required.\n        "}
       </p>
-      {"\n        "}
-      <input type="hidden" name="csrf_token" value={token} />
-      {"        "}
-      <div className="form-honeypot" aria-hidden="true">
-        {"\n          "}
-        <label htmlFor="contact-company-hp">
-          Company (leave this blank)
-        </label>
-        {"\n          "}
-        <input type="text" id="contact-company-hp" name="company" tabIndex={-1} autoComplete="off" />
-        {"\n        "}
-      </div>
       {"\n\n        "}
       <div className="form-grid">
         {"\n          "}
@@ -108,7 +97,7 @@ export default function ContactForm({ token, selectedInterest }: { token: string
             </span>
           </label>
           {"\n            "}
-          <textarea className="form-textarea" id="contact-message" name="message" required maxLength={2000} rows={6} placeholder="Tell us what you need or would like to discuss.">
+          <textarea className="form-textarea" id="contact-message" name="message" required maxLength={2000} rows={6} placeholder="Tell us a bit about what you are painting.">
           </textarea>
           {"\n            "}
           <div className="form-error" data-error-for="message" role="alert">
@@ -136,7 +125,7 @@ export default function ContactForm({ token, selectedInterest }: { token: string
       <p className="contact-form__foot-links">
         {"\n          "}
         <a href="/contact/">
-          Partners
+          For Business
         </a>
         {"\n          "}
         <span aria-hidden="true">
@@ -144,7 +133,7 @@ export default function ContactForm({ token, selectedInterest }: { token: string
         </span>
         {"\n          "}
         <a href="/paint-calculator/">
-          Painting Calculator
+          Estimate Your Project
         </a>
         {"\n        "}
       </p>

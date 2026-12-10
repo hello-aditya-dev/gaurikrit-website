@@ -15,8 +15,8 @@ export default function SealImage() {
       className="error-page__seal-img"
       src="/assets/brand/gaurikrit-logo-mark.png"
       alt=""
-      width="512"
-      height="512"
+      width="696"
+      height="700"
       loading="eager"
       decoding="async"
       onError={(e) => {

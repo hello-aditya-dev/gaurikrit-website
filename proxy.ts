@@ -20,13 +20,15 @@ import { NextRequest, NextResponse } from 'next/server';
 
 const CSRF_COOKIE = 'gk_csrf';
 
-/** Pathname (trailing slash stripped) → body page class, as in the PHP build. */
+/** Pathname (trailing slash stripped) → body page class, as in the previous build. */
 const PAGE_CLASSES: Record<string, string> = {
   '/': 'home',
   '/about': 'about',
   '/colours': 'colours',
   '/contact': 'contact',
   '/downloads': 'downloads',
+  '/for-business': 'for-business',
+  '/innovation': 'innovation',
   '/paint-calculator': 'paint-calculator',
   '/products': 'products',
   '/products/prakritik-distemper': 'product-distemper',

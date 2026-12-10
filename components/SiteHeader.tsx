@@ -15,9 +15,9 @@ export default function SiteHeader() {
           {"\n            "}
           <a href="/" className="brand" aria-label="Gaurikrit home">
             {"\n                "}
-            <span className="brand__mark" data-official-image="/assets/brand/gaurikrit-logo-mark-sm.png">
+            <span className="brand__mark" data-official-image="/assets/brand/gaurikrit-logo-mark.png">
               {"\n                    "}
-              <img className="brand__official" src="/assets/brand/gaurikrit-logo-mark-sm.png" alt="Gaurikrit" width="36" height="36" />
+              <img className="brand__official" src="/assets/brand/gaurikrit-logo-mark.png" alt="Gaurikrit" width="36" height="36" />
               {"\n                    "}
               <span className="brand__fallback">
                 <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" className="brand__mark-svg" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet" width="100%" height="100%">
@@ -88,7 +88,6 @@ export default function SiteHeader() {
                   <circle cx="76" cy="84" r="1.1" fill="var(--forest)" />
                   {"\n\n"}
                 </svg>
-                {"\n"}
               </span>
               {"\n                "}
             </span>
@@ -108,16 +107,14 @@ export default function SiteHeader() {
           </a>
           {"\n\n            "}
           <nav className="site-nav" aria-label="Primary" data-spy="">
-            {"\n                                                      "}
+            {"\n        "}
             <a href="/" className="site-nav__link" data-nav-link="/">
               Home
             </a>
-            {"\n                                                                        "}
+            {"\n        "}
             <a href="/about/" className="site-nav__link" data-nav-link="/about/">
               Our Story
             </a>
-            {"\n                                                                        "}
-            {/* V18 §54: Products dropdown — real routes/anchors only. */}
             {"\n                    "}
             <div className="site-nav__item" data-nav-menu="">
               {"\n                        "}
@@ -130,51 +127,51 @@ export default function SiteHeader() {
               </button>
               {"\n                        "}
               <div className="nav-menu" id="nav-products-menu" hidden>
-                {"\n                                                      "}
+                {"\n                            "}
                 <a href="/products/" className="nav-menu__link nav-menu__link--strong">
                   Product Ecosystem
                 </a>
-                {"\n                                                      "}
+                {"\n                            "}
                 <a href="/products/#eco-paints" className="nav-menu__link">
                   Eco-Paints
                 </a>
-                {"\n                                                      "}
+                {"\n                            "}
                 <a href="/products/prakritik-distemper/" className="nav-menu__link">
                   Distemper Paint
                 </a>
-                {"\n                                                      "}
+                {"\n                            "}
                 <a href="/products/prakritik-emulsion/" className="nav-menu__link">
                   Emulsion Paint
                 </a>
-                {"\n                                                      "}
+                {"\n                            "}
                 <a href="/colours/" className="nav-menu__link">
                   Colours
                 </a>
-                {"\n                                                      "}
+                {"\n                            "}
                 <a href="/products/#cow-dung-logs" className="nav-menu__link">
                   Cow-Dung Logs
                 </a>
-                {"\n                                                      "}
+                {"\n                            "}
                 <a href="/products/#bio-briquettes" className="nav-menu__link">
                   Bio-Briquettes
                 </a>
-                {"\n                                                      "}
+                {"\n                            "}
                 <a href="/products/#utility-products" className="nav-menu__link">
                   Eco Utility Products
                 </a>
-                {"\n                                                  "}
+                {"\n                        "}
               </div>
               {"\n                    "}
             </div>
-            {"\n                                                                        "}
+            {"\n        "}
             <a href="/sustainability/" className="site-nav__link" data-nav-link="/sustainability/">
               Sustainability
             </a>
-            {"\n                                                                        "}
+            {"\n        "}
             <a href="/contact/" className="site-nav__link" data-nav-link="/contact/">
               Contact
             </a>
-            {"\n                                              "}
+            {"\n            "}
           </nav>
           {"\n\n            "}
           <div className="site-header__actions">
@@ -217,99 +214,96 @@ export default function SiteHeader() {
           </div>
           {"\n            "}
           <nav className="mobile-menu__nav" aria-label="Mobile">
-            {"\n                                    "}
+            {"\n                "}
             <a href="/" className="mobile-menu__link" data-nav-link="/">
               Home
               <span className="mobile-menu__arrow">
                 →
               </span>
             </a>
-            {"\n                                                        "}
+            {"\n                "}
             <a href="/about/" className="mobile-menu__link" data-nav-link="/about/">
               Our Story
               <span className="mobile-menu__arrow">
                 →
               </span>
             </a>
-            {"\n                                                        "}
+            {"\n                "}
             <a href="/products/" className="mobile-menu__link" data-nav-link="/products/">
               Products
               <span className="mobile-menu__arrow">
                 →
               </span>
             </a>
-            {"\n                                          "}
-            {/* V18 §54: the products sub-group under the Products link. */}
             {"\n                      "}
             <div className="mobile-menu__sub">
-              {"\n                                                  "}
+              {"\n                          "}
               <a href="/products/" className="mobile-menu__sub-link">
                 Product Ecosystem
               </a>
-              {"\n                                                  "}
+              {"\n                          "}
               <a href="/products/#eco-paints" className="mobile-menu__sub-link">
                 Eco-Paints
               </a>
-              {"\n                                                  "}
+              {"\n                          "}
               <a href="/products/prakritik-distemper/" className="mobile-menu__sub-link">
                 Distemper Paint
               </a>
-              {"\n                                                  "}
+              {"\n                          "}
               <a href="/products/prakritik-emulsion/" className="mobile-menu__sub-link">
                 Emulsion Paint
               </a>
-              {"\n                                                  "}
+              {"\n                          "}
               <a href="/colours/" className="mobile-menu__sub-link">
                 Colours
               </a>
-              {"\n                                                  "}
+              {"\n                          "}
               <a href="/products/#cow-dung-logs" className="mobile-menu__sub-link">
                 Cow-Dung Logs
               </a>
-              {"\n                                                  "}
+              {"\n                          "}
               <a href="/products/#bio-briquettes" className="mobile-menu__sub-link">
                 Bio-Briquettes
               </a>
-              {"\n                                                  "}
+              {"\n                          "}
               <a href="/products/#utility-products" className="mobile-menu__sub-link">
                 Eco Utility Products
               </a>
-              {"\n                                              "}
+              {"\n                      "}
             </div>
-            {"\n                                                        "}
+            {"\n                "}
             <a href="/sustainability/" className="mobile-menu__link" data-nav-link="/sustainability/">
               Sustainability
               <span className="mobile-menu__arrow">
                 →
               </span>
             </a>
-            {"\n                                                        "}
+            {"\n                "}
             <a href="/contact/" className="mobile-menu__link" data-nav-link="/contact/">
               Contact
               <span className="mobile-menu__arrow">
                 →
               </span>
             </a>
-            {"\n                                                "}
+            {"\n            "}
           </nav>
           {"\n            "}
-          {/* V16 §46: secondary utilities near the bottom of the menu.
-                 Calculator + Downloads are contextual tools, not primary nav. */}
+          {/* V16 §46: secondary utilities near the bottom of the menu. */}
           {"\n            "}
           <div className="mobile-menu__utilities">
             {"\n                "}
             <p className="mobile-menu__utilities-label">
               Tools
             </p>
-            {"\n                                    "}
+            {"\n                    "}
             <a href="/paint-calculator/" className="mobile-menu__utility-link">
               Painting Calculator
             </a>
-            {"\n                                    "}
+            {"\n                    "}
             <a href="/downloads/" className="mobile-menu__utility-link">
               Downloads / Brochure
             </a>
-            {"\n                            "}
+            {"\n            "}
           </div>
           {"\n            "}
           <div className="mobile-menu__foot">

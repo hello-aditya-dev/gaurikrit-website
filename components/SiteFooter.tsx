@@ -14,9 +14,9 @@ export default function SiteFooter() {
             {"\n                "}
             <a href="/" className="brand brand--footer">
               {"\n                    "}
-              <span className="brand__mark" data-official-image="/assets/brand/gaurikrit-logo-mark-sm.png">
+              <span className="brand__mark" data-official-image="/assets/brand/gaurikrit-logo-mark.png">
                 {"\n                        "}
-                <img className="brand__official" src="/assets/brand/gaurikrit-logo-mark-sm.png" alt="Gaurikrit" width="36" height="36" />
+                <img className="brand__official" src="/assets/brand/gaurikrit-logo-mark.png" alt="Gaurikrit" width="36" height="36" />
                 {"\n                        "}
                 <span className="brand__fallback">
                   <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" className="brand__mark-svg" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet" width="100%" height="100%">
@@ -87,7 +87,6 @@ export default function SiteFooter() {
                     <circle cx="76" cy="84" r="1.1" fill="var(--forest)" />
                     {"\n\n"}
                   </svg>
-                  {"\n"}
                 </span>
                 {"\n                    "}
               </span>
@@ -141,31 +140,31 @@ export default function SiteFooter() {
             <h4 className="site-footer__heading">
               Products
             </h4>
-            {"\n                                    "}
+            {"\n                "}
             <a href="/products/#eco-paints">
               Eco-Paints
             </a>
-            {"\n                                    "}
+            {"\n                "}
             <a href="/products/prakritik-distemper/">
               Distemper Paint
             </a>
-            {"\n                                    "}
+            {"\n                "}
             <a href="/products/prakritik-emulsion/">
               Emulsion Paint
             </a>
-            {"\n                                    "}
+            {"\n                "}
             <a href="/products/#cow-dung-logs">
               Cow-Dung Logs
             </a>
-            {"\n                                    "}
+            {"\n                "}
             <a href="/products/#bio-briquettes">
               Bio-Briquettes
             </a>
-            {"\n                                    "}
+            {"\n                "}
             <a href="/products/#utility-products">
               Eco Utility Products
             </a>
-            {"\n                            "}
+            {"\n            "}
           </nav>
           {"\n            "}
           <nav className="site-footer__col site-footer__col--work" aria-label="Work with us">
@@ -205,23 +204,19 @@ export default function SiteFooter() {
               </a>
               {"\n                "}
             </p>
-            {"\n                                    "}
+            {"\n                "}
             <p className="site-footer__contact-line">
-              {"\n                        "}
               <a href="tel:+919999624446">
                 +91 9999624446
               </a>
-              {"\n                    "}
             </p>
-            {"\n                                    "}
+            {"\n                "}
             <p className="site-footer__contact-line">
-              {"\n                        "}
               <a href="tel:+919837638842">
                 +91 9837638842
               </a>
-              {"\n                    "}
             </p>
-            {"\n                                "}
+            {"\n                "}
             <div className="site-footer__social" aria-label="Connect with Gaurikrit">
               {"\n                    "}
               <a className="site-footer__social-link" href="mailto:seva@gaurikrit.com" aria-label="Email Gaurikrit" title="Email seva@gaurikrit.com">
@@ -232,23 +227,19 @@ export default function SiteFooter() {
                 </svg>
                 {"\n                    "}
               </a>
-              {"\n                                            "}
+              {"\n                    "}
               <a className="site-footer__social-link" href="tel:+919999624446" aria-label="Call +91 9999624446" title="Call +91 9999624446">
-                {"\n                            "}
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                 </svg>
-                {"\n                        "}
               </a>
-              {"\n                                            "}
+              {"\n                    "}
               <a className="site-footer__social-link" href="tel:+919837638842" aria-label="Call +91 9837638842" title="Call +91 9837638842">
-                {"\n                            "}
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
                 </svg>
-                {"\n                        "}
               </a>
-              {"\n                                    "}
+              {"\n                "}
             </div>
             {"\n            "}
           </div>

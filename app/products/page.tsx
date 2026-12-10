@@ -11,7 +11,7 @@ export default function Page() {
       <Meta {...PAGE_META.products} />
 
 {"\n"}
-<style  dangerouslySetInnerHTML={{ __html: "\n  /* ===== Editorial image reset (V4 — NO mix-blend-mode, NO blur filters) ===== */\n  .editorial-image {\n    display: block;\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n  }\n\n  /* ===== 1. ECOSYSTEM HERO (45 / 55) — the official pair photo on a quiet\n     catalogue plate: hairline border, paper ground, natural 1420/618\n     aspect. No min-height dead zones, no accent stripe, no shadow. ===== */\n  .products-hero {\n    padding-top: calc(var(--header-h) + 2rem);\n    padding-bottom: 1.5rem;\n  }\n  .products-hero__grid {\n    display: grid; gap: 2.5rem; align-items: center;\n    grid-template-columns: minmax(0, 1fr);\n  }\n  @media (min-width: 1024px) {\n    .products-hero__grid { grid-template-columns: minmax(0, 45fr) minmax(0, 55fr); gap: clamp(2rem, 4vw, 4rem); }\n  }\n  .products-hero__lockup { max-width: 42rem; }\n  /* V19: the pair master carries its own sweep — full-bleed, no box. */\n  .products-hero__visual {\n    position: relative; width: 100%;\n    overflow: hidden;\n  }\n  .products-hero__visual .hero-group-photo {\n    display: block;\n    width: 100%; height: auto;\n    border-radius: 0.1875rem;\n  }\n\n  /* V19 §36: representative category photos for Bio-Coal + Utility —\n     same 4:3 frame treatment, honest caption. Retires the type plate. */\n  .family-section__photo {\n    border: 1px solid var(--border); border-radius: var(--r-panel);\n    overflow: hidden; background: var(--paper); margin: 0;\n  }\n  /* V81: the cutout utility box floats on the page ground (limewash),\n     matching the client's \"only product\" reference. */\n  .family-section__photo--cutout { background: var(--limewash); }\n  .family-section__photo img {\n    display: block; width: 100%; height: auto;\n    transition: transform var(--dur) var(--ease);\n  }\n  .family-section__photo:hover img { transform: scale(1.015); }\n  .family-section__photo figcaption {\n    padding: 0.625rem 1rem; font-size: 0.75rem; color: var(--fg-muted);\n    border-top: 1px solid var(--border); letter-spacing: 0.02em;\n  }\n  .family-section__poster {\n    margin-top: 2rem; max-width: 28rem; margin-left: auto; margin-right: auto;\n  }\n  @media (min-width: 768px) {\n    .family-section__poster { margin-left: 0; margin-right: 0; }\n  }\n  .family-section__poster-figure {\n    margin: 0; background: var(--paper-warm); border: 1px solid var(--border);\n    border-radius: var(--r-card); overflow: hidden;\n  }\n  .family-section__poster-figure picture {\n    display: block; aspect-ratio: 1 / 1; width: 100%;\n  }\n  .family-section__poster-figure img {\n    width: 100%; height: 100%; object-fit: contain; display: block;\n  }\n  .family-section__poster-figure figcaption {\n    padding: 0.625rem 1rem; font-size: 0.75rem; color: var(--fg-muted);\n    border-top: 1px solid var(--border); letter-spacing: 0.02em;\n  }\n\n  /* ===== 2. ECO-PAINTS FAMILY SECTION — documented family: intro copy,\n     the pair photo as the family's real product photography, and the\n     four contextual links (§31). ===== */\n  .eco-family { padding-block: clamp(3rem, 6vw, 5rem); }\n  .eco-family__grid {\n    display: grid; gap: 2.5rem; align-items: center;\n    grid-template-columns: minmax(0, 1fr);\n  }\n  @media (min-width: 1024px) {\n    .eco-family__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 4rem); }\n  }\n  .eco-family__plate {\n    background: none;\n    border: 0;\n    border-radius: 0;\n    padding: 0;\n  }\n  .eco-family__plate img {\n    display: block; width: 100%; height: auto;\n  }\n  .eco-family__head { display: flex; align-items: baseline; gap: 0.875rem; }\n  .eco-family__num {\n    font-family: var(--font-display); font-size: clamp(2rem, 3vw, 2.75rem);\n    font-weight: 700; color: var(--haldi-deep); line-height: 1;\n    font-variant-numeric: tabular-nums;\n  }\n  .eco-family__name {\n    font-family: var(--font-display); font-size: clamp(1.875rem, 3.5vw, 3rem);\n    font-weight: 700; letter-spacing: -0.02em; line-height: 1.05;\n  }\n  .eco-family__line {\n    font-family: var(--font-display); font-style: italic;\n    font-size: 1.125rem; color: var(--primary); margin-top: 0.75rem;\n  }\n  .eco-family__sub { margin-top: 1rem; max-width: 40rem; line-height: 1.65; }\n  .eco-family__links {\n    margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.75rem;\n  }\n\n  /* ===== 7/8/9. UNDOCUMENTED FAMILY SECTIONS (§32–34) — editorial split:\n     copy left, quiet material plate right. Honest, never fabricated. ===== */\n  .family-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .family-section__grid {\n    display: grid; gap: 2.5rem; align-items: center;\n    grid-template-columns: minmax(0, 1fr);\n  }\n  @media (min-width: 1024px) {\n    .family-section__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2.5rem, 5vw, 4.5rem); }\n    .family-section--reverse .family-section__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }\n    .family-section--reverse .family-section__copy { order: 2; }\n  }\n  .family-section__num {\n    font-family: var(--font-display); font-size: clamp(2rem, 3vw, 2.75rem);\n    font-weight: 700; color: var(--haldi-deep); line-height: 1;\n    font-variant-numeric: tabular-nums;\n  }\n  .family-section__name {\n    font-family: var(--font-display); font-size: clamp(1.75rem, 3.5vw, 2.75rem);\n    font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; margin-top: 0.5rem;\n  }\n  .family-section__line {\n    font-family: var(--font-display); font-style: italic;\n    font-size: 1.125rem; color: var(--primary); margin-top: 0.625rem;\n  }\n  .family-section__desc { margin-top: 1rem; max-width: 40rem; line-height: 1.7; }\n  .family-section__themes {\n    list-style: none; margin-top: 1.25rem;\n    display: flex; flex-direction: column; gap: 0.5rem;\n    border-top: 1px solid var(--border); padding-top: 1.125rem;\n  }\n  .family-section__themes li {\n    font-size: 0.875rem; color: var(--fg-muted);\n    padding-left: 1.125rem; position: relative; line-height: 1.5;\n  }\n  .family-section__themes li::before {\n    content: \"\"; position: absolute; left: 0; top: 0.5em;\n    width: 0.4375rem; height: 1px; background: var(--primary);\n  }\n  .family-section__note {\n    margin-top: 1.5rem; font-size: 0.8125rem; color: var(--fg-muted);\n    line-height: 1.55; border-left: 2px solid var(--haldi);\n    padding-left: 1rem; max-width: 40rem;\n  }\n  .family-section__plate {\n    position: relative; aspect-ratio: 4 / 5; max-height: 28rem;\n    border: 1px solid var(--border); border-radius: var(--r-panel);\n    overflow: hidden; background: var(--paper);\n  }\n  .family-section__plate-texture {\n    position: absolute; inset: 0; opacity: 0.15;\n  }\n  .family-section__plate-texture img { width: 100%; height: 100%; object-fit: cover; }\n  .family-section__plate-word {\n    position: absolute; inset: 0; display: flex; align-items: center;\n    justify-content: center; text-align: center; padding: 2rem;\n    font-family: var(--font-display); font-weight: 700;\n    font-size: clamp(1.5rem, 2.5vw, 2.25rem); color: var(--primary);\n    line-height: 1.15;\n  }\n  .family-section__plate-tag {\n    position: absolute; left: 1rem; bottom: 0.875rem;\n    font-size: 0.5625rem; font-weight: 700; letter-spacing: 0.16em;\n    text-transform: uppercase; color: var(--fg-muted);\n  }\n  .family-section__cta { margin-top: 1.75rem; }\n\n  /* ===== SPEC MATRIX (V5: header row + zebra striping + taller rows) ===== */\n  .spec-matrix-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .spec-matrix-section__head { max-width: 48rem; margin-bottom: 2.5rem; }\n  .spec-matrix {\n    border: 1px solid var(--border);\n    border-radius: var(--r-panel);\n    overflow: hidden;\n    background: var(--paper);\n  }\n  .spec-matrix__row {\n    grid-template-columns: minmax(0, 1fr); gap: 0.75rem;\n    padding: 1.75rem 1.25rem;\n    border-bottom: 1px solid var(--border);\n  }\n  @media (min-width: 768px) {\n    .spec-matrix__row {\n      grid-template-columns: 12rem 1fr 1fr; gap: 1.5rem; padding: 1.75rem 1.5rem;\n    }\n  }\n  .spec-matrix__row:nth-child(even) {\n    background: color-mix(in srgb, var(--haldi) 3%, transparent);\n  }\n  .spec-matrix__row:first-child {\n    border-bottom: 2px solid var(--forest);\n    background: color-mix(in srgb, var(--limewash) 80%, var(--paper));\n  }\n  .spec-matrix__row:last-child { border-bottom: 0; }\n  .spec-matrix__col-head {\n    font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em;\n    text-transform: uppercase; color: var(--forest);\n  }\n  .spec-matrix__col-head--distemper { color: var(--indigo); }\n  .spec-matrix__col-head--emulsion { color: var(--leaf); }\n  .spec-matrix__label {\n    font-weight: 700 !important;\n    font-size: 0.875rem !important;\n    color: var(--fg) !important;\n    letter-spacing: 0.02em;\n  }\n  .spec-matrix__value {\n    font-weight: 600 !important;\n    color: var(--fg) !important;\n  }\n  .spec-matrix-mobile { display: none; }\n  @media (max-width: 639px) {\n    .spec-matrix { display: none; }\n    .spec-matrix-mobile { display: grid; gap: 1.5rem; }\n  }\n  .spec-matrix-mobile__block {\n    border: 1px solid var(--border);\n    border-top: 3px solid var(--forest);\n    border-radius: var(--r-panel);\n    background: var(--paper);\n    overflow: hidden;\n  }\n  .spec-matrix-mobile__block--emulsion { border-top-color: var(--leaf); }\n  .spec-matrix-mobile__name {\n    padding: 1rem 1.25rem;\n    font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em;\n    text-transform: uppercase; color: var(--forest);\n    background: color-mix(in srgb, var(--limewash) 80%, var(--paper));\n    border-bottom: 1px solid var(--border);\n  }\n  .spec-matrix-mobile__block--emulsion .spec-matrix-mobile__name { color: var(--leaf); }\n  .spec-matrix-mobile__row {\n    display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;\n    padding: 0.75rem 1.25rem;\n    border-bottom: 1px solid var(--border);\n  }\n  .spec-matrix-mobile__row:last-child { border-bottom: 0; }\n  .spec-matrix-mobile__row .k {\n    font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em;\n    text-transform: uppercase; color: var(--fg-muted);\n  }\n  .spec-matrix-mobile__row .v { font-weight: 600; color: var(--fg); text-align: right; }\n\n  /* ===== BENEFITS — the shared typographic grid (app.css §18) ===== */\n  .benefits-strip { padding-block: clamp(3rem, 6vw, 5rem); }\n  .benefits-strip__head { max-width: 48rem; margin-bottom: 2rem; }\n\n  /* ===== APPLICATION MAP (§35) ===== */\n  .appmap-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .appmap-section__head { max-width: 48rem; margin-bottom: 2.5rem; }\n\n  /* ===== COLOUR COLLECTIONS CALLOUT (§20 / §48.5) ===== */\n  .colour-cta-section { padding-block: clamp(2.75rem, 5vw, 4rem); }\n\n  /* ===== GOCAST EDITORIAL FEATURE (§16 / §48.6) — copy numbering echo ===== */\n  .gocast-feature__copy .family-section__num { display: block; margin-bottom: 0.75rem; }\n  .gocast-feature__copy .family-section__name { margin-bottom: 0.5rem; }\n  .gocast-feature__copy .family-section__line { margin-bottom: 1.125rem; }\n  .gocast-feature__copy .family-section__themes { margin-top: 1.25rem; }\n  .gocast-feature__copy .family-section__cta { margin-top: 1.75rem; }\n" }} />
+<style  dangerouslySetInnerHTML={{ __html: "\n  /* ===== Editorial image reset (V4) ===== */\n  .editorial-image { display: block; width: 100%; height: 100%; object-fit: cover; }\n\n  /* ===== 1. ECOSYSTEM HERO ===== */\n  .products-hero { padding-top: calc(var(--header-h) + 2rem); padding-bottom: 1.5rem; }\n  .products-hero__grid { display: grid; gap: 2.5rem; align-items: center; grid-template-columns: minmax(0, 1fr); }\n  @media (min-width: 1024px) { .products-hero__grid { grid-template-columns: minmax(0, 45fr) minmax(0, 55fr); gap: clamp(2rem, 4vw, 4rem); } }\n  .products-hero__lockup { max-width: 42rem; }\n  .products-hero__visual { position: relative; width: 100%; overflow: hidden; }\n  .products-hero__visual .hero-group-photo { display: block; width: 100%; height: auto; border-radius: 0.1875rem; }\n\n  /* V19 §36: representative category photos for Bio-Coal + Utility. */\n  .family-section__photo {\n    border: 1px solid var(--border); border-radius: var(--r-panel);\n    overflow: hidden; background: var(--paper); margin: 0;\n  }\n  /* V81: the cutout utility box floats on the page ground (limewash). */\n  .family-section__photo--cutout { background: var(--limewash); }\n  .family-section__photo img {\n    display: block; width: 100%; height: auto;\n    transition: transform var(--dur) var(--ease);\n  }\n  .family-section__photo:hover img { transform: scale(1.015); }\n  .family-section__photo figcaption {\n    padding: 0.625rem 1rem; font-size: 0.75rem; color: var(--fg-muted);\n    border-top: 1px solid var(--border); letter-spacing: 0.02em;\n  }\n  .family-section__poster {\n    margin-top: 2rem; max-width: 28rem; margin-left: auto; margin-right: auto;\n  }\n  @media (min-width: 768px) {\n    .family-section__poster { margin-left: 0; margin-right: 0; }\n  }\n  .family-section__poster-figure {\n    margin: 0; background: var(--paper-warm); border: 1px solid var(--border);\n    border-radius: var(--r-card); overflow: hidden;\n  }\n  .family-section__poster-figure picture {\n    display: block; aspect-ratio: 1 / 1; width: 100%;\n  }\n  .family-section__poster-figure img {\n    width: 100%; height: 100%; object-fit: contain; display: block;\n  }\n  .family-section__poster-figure figcaption {\n    padding: 0.625rem 1rem; font-size: 0.75rem; color: var(--fg-muted);\n    border-top: 1px solid var(--border); letter-spacing: 0.02em;\n  }\n  .journey-infographic {\n    margin: 0; border: 1px solid var(--border); border-radius: var(--r-panel);\n    overflow: hidden; background: var(--paper-warm);\n  }\n  .journey-infographic picture { display: block; }\n  .journey-infographic img { width: 100%; height: auto; display: block; }\n  .journey-infographic figcaption {\n    padding: 0.75rem 1.25rem; font-size: 0.75rem; color: var(--fg-muted);\n    border-top: 1px solid var(--border); letter-spacing: 0.02em; font-style: italic;\n  }\n\n  /* ===== 2. ECO-PAINTS FAMILY SECTION ===== */\n  .eco-family { padding-block: clamp(3rem, 6vw, 5rem); }\n  .eco-family__grid { display: grid; gap: 2.5rem; align-items: center; grid-template-columns: minmax(0, 1fr); }\n  @media (min-width: 1024px) { .eco-family__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 4rem); } }\n  .eco-family__plate { background: none; border: 0; border-radius: 0; padding: 0; }\n  .eco-family__plate img { display: block; width: 100%; height: auto; }\n  .eco-family__head { display: flex; align-items: baseline; gap: 0.875rem; }\n  .eco-family__num { font-family: var(--font-display); font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 700; color: var(--haldi-deep); line-height: 1; font-variant-numeric: tabular-nums; }\n  .eco-family__name { font-family: var(--font-display); font-size: clamp(1.875rem, 3.5vw, 3rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }\n  .eco-family__line { font-family: var(--font-display); font-style: italic; font-size: 1.125rem; color: var(--primary); margin-top: 0.75rem; }\n  .eco-family__sub { margin-top: 1rem; max-width: 40rem; line-height: 1.65; }\n  .eco-family__links { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }\n\n  /* ===== UNDOCUMENTED FAMILY SECTIONS ===== */\n  .family-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .family-section__grid { display: grid; gap: 2.5rem; align-items: center; grid-template-columns: minmax(0, 1fr); }\n  @media (min-width: 1024px) {\n    .family-section__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2.5rem, 5vw, 4.5rem); }\n    .family-section--reverse .family-section__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }\n    .family-section--reverse .family-section__copy { order: 2; }\n  }\n  .family-section__num { font-family: var(--font-display); font-size: clamp(2rem, 3vw, 2.75rem); font-weight: 700; color: var(--haldi-deep); line-height: 1; font-variant-numeric: tabular-nums; }\n  .family-section__name { font-family: var(--font-display); font-size: clamp(1.75rem, 3.5vw, 2.75rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; margin-top: 0.5rem; }\n  .family-section__line { font-family: var(--font-display); font-style: italic; font-size: 1.125rem; color: var(--primary); margin-top: 0.625rem; }\n  .family-section__desc { margin-top: 1rem; max-width: 40rem; line-height: 1.7; }\n  .family-section__themes { list-style: none; margin-top: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; border-top: 1px solid var(--border); padding-top: 1.125rem; }\n  .family-section__themes li { font-size: 0.875rem; color: var(--fg-muted); padding-left: 1.125rem; position: relative; line-height: 1.5; }\n  .family-section__themes li::before { content: \"\"; position: absolute; left: 0; top: 0.5em; width: 0.4375rem; height: 1px; background: var(--primary); }\n  .family-section__note { margin-top: 1.5rem; font-size: 0.8125rem; color: var(--fg-muted); line-height: 1.55; border-left: 2px solid var(--haldi); padding-left: 1rem; max-width: 40rem; }\n  .family-section__plate { display: none; }\n  .family-section__plate-texture { position: absolute; inset: 0; opacity: 0.15; }\n  .family-section__plate-texture img { width: 100%; height: 100%; object-fit: cover; }\n  .family-section__plate-word { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; font-family: var(--font-display); font-weight: 700; font-size: clamp(1.5rem, 2.5vw, 2.25rem); color: var(--primary); line-height: 1.15; }\n  .family-section__plate-tag { position: absolute; left: 1rem; bottom: 0.875rem; font-size: 0.5625rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--fg-muted); }\n  .family-section__cta { margin-top: 1.75rem; }\n\n  /* ===== SPEC MATRIX ===== */\n  .spec-matrix-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .spec-matrix-section__head { max-width: 48rem; margin-bottom: 2.5rem; }\n  .spec-matrix { border: 1px solid var(--border); border-radius: var(--r-panel); overflow: hidden; background: var(--paper); }\n  .spec-matrix__row { grid-template-columns: minmax(0, 1fr); gap: 0.75rem; padding: 1.75rem 1.25rem; border-bottom: 1px solid var(--border); }\n  @media (min-width: 768px) { .spec-matrix__row { grid-template-columns: 12rem 1fr 1fr; gap: 1.5rem; padding: 1.75rem 1.5rem; } }\n  .spec-matrix__row:nth-child(even) { background: color-mix(in srgb, var(--haldi) 3%, transparent); }\n  .spec-matrix__row:first-child { border-bottom: 2px solid var(--forest); background: color-mix(in srgb, var(--limewash) 80%, var(--paper)); }\n  .spec-matrix__row:last-child { border-bottom: 0; }\n  .spec-matrix__col-head { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forest); }\n  .spec-matrix__col-head--distemper { color: var(--indigo); }\n  .spec-matrix__col-head--emulsion { color: var(--leaf-deep); }\n  .spec-matrix__label { font-weight: 700 !important; font-size: 0.875rem !important; color: var(--fg) !important; letter-spacing: 0.02em; }\n  .spec-matrix__value { font-weight: 600 !important; color: var(--fg) !important; }\n  .spec-matrix-mobile { display: none; }\n  @media (max-width: 639px) { .spec-matrix { display: none; } .spec-matrix-mobile { display: grid; gap: 1.5rem; } }\n  .spec-matrix-mobile__block { border: 1px solid var(--border); border-top: 3px solid var(--forest); border-radius: var(--r-panel); background: var(--paper); overflow: hidden; }\n  .spec-matrix-mobile__block--emulsion { border-top-color: var(--leaf); }\n  .spec-matrix-mobile__name { padding: 1rem 1.25rem; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--forest); background: color-mix(in srgb, var(--limewash) 80%, var(--paper)); border-bottom: 1px solid var(--border); }\n  .spec-matrix-mobile__block--emulsion .spec-matrix-mobile__name { color: var(--leaf); }\n  .spec-matrix-mobile__row { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 0.75rem 1.25rem; border-bottom: 1px solid var(--border); }\n  .spec-matrix-mobile__row:last-child { border-bottom: 0; }\n  .spec-matrix-mobile__row .k { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-muted); }\n  .spec-matrix-mobile__row .v { font-weight: 600; color: var(--fg); text-align: right; }\n\n  /* ===== APP MAP / COLOUR CTA / GOCAST FEATURE (V18) ===== */\n  .appmap-section { padding-block: clamp(3rem, 6vw, 5rem); }\n  .appmap-section__head { max-width: 48rem; margin-bottom: 2.5rem; }\n  .colour-cta-section { padding-block: clamp(2.75rem, 5vw, 4rem); }\n  .gocast-feature__copy .family-section__num { display: block; margin-bottom: 0.75rem; }\n  .gocast-feature__copy .family-section__name { margin-bottom: 0.5rem; }\n  .gocast-feature__copy .family-section__line { margin-bottom: 1.125rem; }\n  .gocast-feature__copy .family-section__themes { margin-top: 1.25rem; }\n  .gocast-feature__copy .family-section__cta { margin-top: 1.75rem; }\n" }} />
 {"\n\n"}
 {/* ============================================================
      1. HERO — THE GAURIKRIT PRODUCT ECOSYSTEM (§30)
@@ -53,7 +53,7 @@ export default function Page() {
         </h1>
         {"\n        "}
         <p className="products-hero__sub">
-          {"\n          Cow dung is the shared material beginning. Gaurikrit develops it in\n          four directions — Eco-Paints is the documented family; Cow-Dung Logs\n          is a development direction; Bio-Briquettes and Eco Utility Products\n          are Futureline product directions, not yet in production.\n        "}
+          {"\n          Cow dung is the shared material beginning. Gaurikrit develops it in\n          four directions — Eco-Paints is the documented family; Cow-Dung Logs,\n          Bio-Briquettes and Eco Utility Products are Futureline product directions, not yet in production.\n        "}
         </p>
         {"\n      "}
       </div>
@@ -61,13 +61,9 @@ export default function Page() {
       <div className="products-hero__visual" data-reveal="">
         {"\n        "}
         <picture>
-          {"\n          "}
           <source type="image/avif" srcSet="/assets/images/ecosystem/gbp-paint-bucket-640.avif 640w, /assets/images/ecosystem/gbp-paint-bucket-960.avif 960w, /assets/images/ecosystem/gbp-paint-bucket-1280.avif 1280w, /assets/images/ecosystem/gbp-paint-bucket-1536.avif 1536w" sizes="(min-width: 1200px) 52vw, (min-width: 900px) 48vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
           <source type="image/webp" srcSet="/assets/images/ecosystem/gbp-paint-bucket-640.webp 640w, /assets/images/ecosystem/gbp-paint-bucket-960.webp 960w, /assets/images/ecosystem/gbp-paint-bucket-1280.webp 1280w, /assets/images/ecosystem/gbp-paint-bucket-1536.webp 1536w" sizes="(min-width: 1200px) 52vw, (min-width: 900px) 48vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
-          <img className="hero-group-photo" src="/assets/images/ecosystem/gbp-paint-bucket-1536.jpg" alt="Distemper and Emulsion paint packs — the actual Eco-Paints product from the client asset pack" width="1536" height="1024" loading="eager" fetchPriority="high" decoding="async" />
-          {"\n        "}
+          <img className="hero-group-photo" loading="eager" fetchPriority="high" src="/assets/images/ecosystem/gbp-paint-bucket-1536.jpg" alt="Distemper and Emulsion paint packs — the actual Eco-Paints product from the client asset pack" width="1536" height="1024" decoding="async" />
         </picture>
         {"\n      "}
       </div>
@@ -79,10 +75,7 @@ export default function Page() {
 </section>
 {"\n\n"}
 {/* ============================================================
-     1b. CLIENT ECOSYSTEM BANNER — GBP Products Banner
-     Client-supplied wide banner showing the product range. The banner
-     uses present-tense marketing language; Bio-Briquettes and Eco Utility
-     Products shown in it are Futureline products, not yet in production.
+     1b. PRODUCT RANGE BANNER — GBP Products Banner
      ============================================================ */}
 {"\n"}
 <section className="section section--paper" aria-labelledby="ecosystem-banner-title" style={{"paddingBlock": "clamp(2rem, 4vw, 3rem)"} as React.CSSProperties}>
@@ -108,13 +101,9 @@ export default function Page() {
     <figure className="journey-infographic" data-reveal="">
       {"\n      "}
       <picture>
-        {"\n        "}
         <source type="image/avif" srcSet="/assets/images/ecosystem/products-banner-640.avif 640w, /assets/images/ecosystem/products-banner-960.avif 960w, /assets/images/ecosystem/products-banner-1280.avif 1280w, /assets/images/ecosystem/products-banner-1536.avif 1536w" sizes="(min-width: 1024px) 80vw, calc(100vw - 2.5rem)" />
-        {"\n        "}
         <source type="image/webp" srcSet="/assets/images/ecosystem/products-banner-640.webp 640w, /assets/images/ecosystem/products-banner-960.webp 960w, /assets/images/ecosystem/products-banner-1280.webp 1280w, /assets/images/ecosystem/products-banner-1536.webp 1536w" sizes="(min-width: 1024px) 80vw, calc(100vw - 2.5rem)" />
-        {"\n        "}
         <img src="/assets/images/ecosystem/products-banner-1280.jpg" alt="Official Gaurikrit product range banner — Eco-Paints, Cow-Dung Logs, Bio-Briquettes (Futureline) and Eco Utility Products (Futureline). The Futureline products are not yet in production." width="1536" height="1024" loading="lazy" decoding="async" />
-        {"\n      "}
       </picture>
       {"\n      "}
       <figcaption>
@@ -129,7 +118,6 @@ export default function Page() {
 {"\n\n"}
 {/* ============================================================
      2. ECO-PAINTS — the documented family (§31)
-     Deepest section: real product photography + contextual links.
      ============================================================ */}
 {"\n"}
 <section className="section section--paper eco-family" id="eco-paints" aria-labelledby="eco-family-title">
@@ -182,9 +170,7 @@ export default function Page() {
         {"\n      "}
       </div>
       {"\n      "}
-      {/* V42: eco-family plate image removed — the hero above now carries the Eco-Paints
-           group photo (gbp-paint-bucket), and the Distemper/Emulsion chapters below carry
-           the individual product photographs. Removes the cross-section image repetition. */}
+      {/* V42: eco-family plate removed (hero carries the group photo; chapters carry individual products) */}
       {"\n    "}
     </div>
     {"\n  "}
@@ -194,7 +180,6 @@ export default function Page() {
 {"\n\n"}
 {/* ============================================================
      3. DISTEMPER PRODUCT CHAPTER — catalogue plate
-     (complete pack photo + interior-finish strip; structure in app.css §14)
      ============================================================ */}
 {"\n"}
 <section className="product-chapter product-chapter--distemper" aria-labelledby="distemper-chapter-title">
@@ -217,9 +202,7 @@ export default function Page() {
           {"\n        "}
         </div>
         {"\n        "}
-        {/* V42: removed editorial interior-finish-study strip (invented wall image, not
-             client-supplied wall photography). The product photograph above is the sole
-             visual, per the premium-catalogue art direction. */}
+        {/* V42: removed editorial interior-finish-study strip (invented wall image) */}
         {"\n      "}
       </figure>
       {"\n      "}
@@ -230,7 +213,7 @@ export default function Page() {
         </span>
         {"\n        "}
         <h2 className="product-chapter__name" id="distemper-chapter-title">
-          {"\n          Distemper Paint\n        "}
+          Distemper Paint
         </h2>
         {"\n        "}
         <p className="product-chapter__desc">
@@ -321,9 +304,7 @@ export default function Page() {
           {"\n        "}
         </div>
         {"\n        "}
-        {/* V42: removed editorial exterior-finish-study strip (invented wall image, not
-             client-supplied wall photography). The product photograph above is the sole
-             visual, per the premium-catalogue art direction. */}
+        {/* V42: removed editorial exterior-finish-study strip (invented wall image) */}
         {"\n      "}
       </figure>
       {"\n      "}
@@ -334,7 +315,7 @@ export default function Page() {
         </span>
         {"\n        "}
         <h2 className="product-chapter__name" id="emulsion-chapter-title">
-          {"\n          Emulsion Paint\n        "}
+          Emulsion Paint
         </h2>
         {"\n        "}
         <p className="product-chapter__desc">
@@ -719,9 +700,7 @@ export default function Page() {
      06. COLOUR COLLECTIONS — unmissable shade banner after the
      format comparison (V18 §20; V88 promotion). TWO separate
      collections — never "36 unique colours". V88: brush-stroke
-     chips (the /colours/ swatch device) each DEEP-LINK to their
-     shade on the wall preview (#shade=GK-xxx), so the collection
-     is impossible to miss and one tap lands on a painted wall.
+     chips each DEEP-LINK to their shade on the wall preview.
      ============================================================ */}
 {"\n"}
 <section className="section section--haldi-wash colour-cta-section" aria-labelledby="colour-cta-title">
@@ -757,31 +736,31 @@ export default function Page() {
       <div className="colour-cta__panel">
         {"\n        "}
         <div className="colour-cta__swatch-strip" role="group" aria-label="Preview a Signature shade on the wall">
-          {"\n                    "}
+          {"\n          "}
           <a className="colour-cta__swatch" style={{"--shade": "#F5EDE0"} as React.CSSProperties} href="/colours/#shade=GK-101" aria-label="Preview Ivory White (GK-101) on the wall" title="Ivory White · GK-101">
           </a>
-          {"\n                    "}
+          {"\n          "}
           <a className="colour-cta__swatch" style={{"--shade": "#E0CDA5"} as React.CSSProperties} href="/colours/#shade=GK-103" aria-label="Preview Sand Beige (GK-103) on the wall" title="Sand Beige · GK-103">
           </a>
-          {"\n                    "}
+          {"\n          "}
           <a className="colour-cta__swatch" style={{"--shade": "#F8AE03"} as React.CSSProperties} href="/colours/#shade=GK-104" aria-label="Preview Mango Yellow (GK-104) on the wall" title="Mango Yellow · GK-104">
           </a>
-          {"\n                    "}
+          {"\n          "}
           <a className="colour-cta__swatch" style={{"--shade": "#D58F18"} as React.CSSProperties} href="/colours/#shade=GK-105" aria-label="Preview Turmeric Glow (GK-105) on the wall" title="Turmeric Glow · GK-105">
           </a>
-          {"\n                    "}
+          {"\n          "}
           <a className="colour-cta__swatch" style={{"--shade": "#1E4825"} as React.CSSProperties} href="/colours/#shade=GK-107" aria-label="Preview Forest Green (GK-107) on the wall" title="Forest Green · GK-107">
           </a>
-          {"\n                    "}
+          {"\n          "}
           <a className="colour-cta__swatch" style={{"--shade": "#8BC3E7"} as React.CSSProperties} href="/colours/#shade=GK-109" aria-label="Preview Sky Blue (GK-109) on the wall" title="Sky Blue · GK-109">
           </a>
-          {"\n                    "}
+          {"\n          "}
           <a className="colour-cta__swatch" style={{"--shade": "#D14B1D"} as React.CSSProperties} href="/colours/#shade=GK-111" aria-label="Preview Terracotta Sunset (GK-111) on the wall" title="Terracotta Sunset · GK-111">
           </a>
-          {"\n                    "}
+          {"\n          "}
           <a className="colour-cta__swatch" style={{"--shade": "#A3301E"} as React.CSSProperties} href="/colours/#shade=GK-112" aria-label="Preview Brick Red (GK-112) on the wall" title="Brick Red · GK-112">
           </a>
-          {"\n                  "}
+          {"\n        "}
         </div>
         {"\n        "}
         <a className="btn btn--primary colour-cta__btn" href="/colours/">
@@ -799,14 +778,9 @@ export default function Page() {
   </div>
   {"\n"}
 </section>
-{"\n\n"}
+{"\n\n\n"}
 {/* ============================================================
-     07. COW-DUNG LOGS — development direction (V18 §16–17, V22 rename)
-     V22: renamed from "GoCast Logs" to the client's current wording
-     (the name printed on the supplied product artwork). The official
-     client artwork (2026-10-29 batch) replaces the reference photo.
-     NO burn time, density, price, size or wood-equivalent claims.
-     Legacy anchor #gocast-logs preserved as an invisible alias.
+     07. COW-DUNG LOGS — development direction (V18 §16-17, V22 rename)
      ============================================================ */}
 {"\n"}
 <span id="gocast-logs" aria-hidden="true">
@@ -821,13 +795,9 @@ export default function Page() {
       <figure className="gocast-feature__figure">
         {"\n        "}
         <picture>
-          {"\n          "}
           <source type="image/avif" srcSet="/assets/images/ecosystem/gbp-cow-dung-logs-640.avif 640w, /assets/images/ecosystem/gbp-cow-dung-logs-960.avif 960w, /assets/images/ecosystem/gbp-cow-dung-logs-1024.avif 1024w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
           <source type="image/webp" srcSet="/assets/images/ecosystem/gbp-cow-dung-logs-640.webp 640w, /assets/images/ecosystem/gbp-cow-dung-logs-960.webp 960w, /assets/images/ecosystem/gbp-cow-dung-logs-1024.webp 1024w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
           <img src="/assets/images/ecosystem/gbp-cow-dung-logs-1024.jpg" alt="Gaurikrit Cow-Dung Logs — premium biomass fuel. Development direction." width="1024" height="1024" loading="lazy" decoding="async" />
-          {"\n        "}
         </picture>
         {"\n        "}
         <figcaption>
@@ -871,7 +841,7 @@ export default function Page() {
         </ul>
         {"\n        "}
         <p className="muted">
-          {"\n          Cow-Dung Logs is a development direction — the artwork shows the\n          client's supplied product visual, not a documented specification.\n          Dimensions, composition and availability will be published when the\n          client supplies verified information.\n        "}
+          {"\n          Cow-Dung Logs is a development direction — the artwork shows the\n          client's supplied product visual, not a documented product specification.\n          Dimensions, composition and availability will be published when the\n          client supplies verified information.\n        "}
         </p>
         {"\n        "}
         <div className="family-section__cta">
@@ -891,19 +861,15 @@ export default function Page() {
   </div>
   {"\n"}
 </section>
-{"\n\n"}
-{/* ============================================================
-     08. BIO-BRIQUETTES — development direction (§33, V22 rename)
-     V22: renamed from "Bio-Coal Logs" to the client's current wording
-     (the name printed on the supplied product artwork). No calorific
-     values, emissions percentages, "smokeless" or "carbon neutral" claims.
-     Legacy anchor #bio-coal-logs preserved as an invisible alias.
-     ============================================================ */}
-{"\n"}
+{"\n\n\n"}
 <span id="bio-coal-logs" aria-hidden="true">
 </span>
 {"\n"}
-<section className="section section--limewash family-section family-section--reverse" id="bio-briquettes" aria-labelledby="biobriquettes-title">
+{/* ============================================================
+     03. BIO-BRIQUETTES — development direction
+     ============================================================ */}
+{"\n"}
+<section className="section section--limewash family-section family-section--reverse" id="bio-briquettes" aria-labelledby="bio-briquettes-title">
   {"\n  "}
   <div className="container">
     {"\n    "}
@@ -915,7 +881,7 @@ export default function Page() {
           03
         </span>
         {"\n        "}
-        <h2 className="family-section__name" id="biobriquettes-title">
+        <h2 className="family-section__name" id="bio-briquettes-title">
           Bio-Briquettes
         </h2>
         {"\n        "}
@@ -930,7 +896,7 @@ export default function Page() {
         </p>
         {"\n        "}
         <p className="family-section__desc">
-          {"\n          Biomass-based fuel briquettes — a Futureline product direction exploring how\n          natural material streams could serve fuel applications. Not yet in production.\n        "}
+          {"\n          Biomass-based fuel briquettes — a Futureline product direction exploring how natural material streams could serve fuel applications. Not yet in production.\n        "}
         </p>
         {"\n        "}
         <ul className="family-section__themes">
@@ -954,7 +920,7 @@ export default function Page() {
         </ul>
         {"\n        "}
         <p className="family-section__note">
-          {"\n          Bio-Briquettes is a Futureline product — not yet in production. Composition, calorific value\n          and test data will be published when the client supplies verified\n          information.\n        "}
+          {"\n          Bio-Briquettes is a Futureline product — not yet in production. Composition, calorific value and test data will be published when the client supplies verified information.\n        "}
         </p>
         {"\n        "}
         <div className="family-section__cta">
@@ -970,18 +936,9 @@ export default function Page() {
       <figure className="family-section__photo" aria-label="Bio-Briquettes — official product artwork">
         {"\n        "}
         <picture>
-          {"\n          "}
-          {/* V81: client — "why one image is full and another one is zoomed in?
-               it has to be same for both. Either Zoomed in or full image":
-               Bio-Briquettes now shows the FULL official artwork, matching
-               the Cow-Dung Logs presentation above. */}
-          {"\n          "}
           <source type="image/avif" srcSet="/assets/images/ecosystem/bio-briquettes-full-640.avif 640w, /assets/images/ecosystem/bio-briquettes-full-960.avif 960w, /assets/images/ecosystem/bio-briquettes-full-1024.avif 1024w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
           <source type="image/webp" srcSet="/assets/images/ecosystem/bio-briquettes-full-640.webp 640w, /assets/images/ecosystem/bio-briquettes-full-960.webp 960w, /assets/images/ecosystem/bio-briquettes-full-1024.webp 1024w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
           <img src="/assets/images/ecosystem/bio-briquettes-full-1024.jpg" alt="Gaurikrit Bio-Briquettes — official client product artwork. Futureline product, not yet in production." width="1024" height="1024" loading="lazy" decoding="async" />
-          {"\n        "}
         </picture>
         {"\n        "}
         <figcaption>
@@ -991,22 +948,16 @@ export default function Page() {
       </figure>
       {"\n    "}
     </div>
-    {"\n    "}
-    {/* V42: removed Bio-Briquettes promotional poster (gbp-bio-briquettes).
-         V81: client asked for presentation parity with Cow-Dung Logs — the
-         full official artwork above is the sole visual, and Futureline
-         status stays stated in the copy and caption. */}
     {"\n  "}
   </div>
   {"\n"}
 </section>
-{"\n\n"}
+{"\n\n\n"}
 {/* ============================================================
-     9. UTILITY PRODUCTS — development direction (§34)
-     No individual products listed; no AI-generated 4-panel image.
+     04. ECO UTILITY PRODUCTS — development direction
      ============================================================ */}
 {"\n"}
-<section className="section section--paper family-section" id="utility-products" aria-labelledby="utility-title">
+<section className="section section--paper family-section" id="utility-products" aria-labelledby="utility-products-title">
   {"\n  "}
   <div className="container">
     {"\n    "}
@@ -1018,7 +969,7 @@ export default function Page() {
           04
         </span>
         {"\n        "}
-        <h2 className="family-section__name" id="utility-title">
+        <h2 className="family-section__name" id="utility-products-title">
           Eco Utility Products
         </h2>
         {"\n        "}
@@ -1033,7 +984,7 @@ export default function Page() {
         </p>
         {"\n        "}
         <p className="family-section__desc">
-          {"\n          Practical daily-use products from naturally derived materials — a\n          Futureline product direction for homes, gardens and everyday routines. Not yet in production.\n        "}
+          {"\n          Practical daily-use products from naturally derived materials — a Futureline product direction for homes, gardens and everyday routines. Not yet in production.\n        "}
         </p>
         {"\n        "}
         <ul className="family-section__themes">
@@ -1057,7 +1008,7 @@ export default function Page() {
         </ul>
         {"\n        "}
         <p className="family-section__note">
-          {"\n          Eco Utility Products is a Futureline product — not yet in production. A confirmed product\n          list will be published when the client supplies verified information.\n        "}
+          {"\n          Eco Utility Products is a Futureline product — not yet in production. A confirmed product list will be published when the client supplies verified information.\n        "}
         </p>
         {"\n        "}
         <div className="family-section__cta">
@@ -1073,21 +1024,9 @@ export default function Page() {
       <figure className="family-section__photo" aria-label="Eco Utility Products — official product artwork">
         {"\n        "}
         <picture>
-          {"\n          "}
-          {/* V88: client — "use this image ... Gaurikrit_Eco_Utility_Products_1920x1080 (1)".
-               The official four-product artwork (client original:
-               source-assets/client-originals/2026-10-29-update/
-               Gaurikrit_Final_4_Carousel_Images/Gaurikrit_Eco_Utility_Products_1920x1080.webp,
-               deployed as the carousel-eco-utility-products derivative stem)
-               replaces the V81 kraft-box cutout. The full 16:9 artwork renders
-               at its natural ratio in the paper plate — no crop, no zoom. */}
-          {"\n          "}
           <source type="image/avif" srcSet="/assets/images/ecosystem/carousel-eco-utility-products-640.avif 640w, /assets/images/ecosystem/carousel-eco-utility-products-960.avif 960w, /assets/images/ecosystem/carousel-eco-utility-products-1280.avif 1280w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
           <source type="image/webp" srcSet="/assets/images/ecosystem/carousel-eco-utility-products-640.webp 640w, /assets/images/ecosystem/carousel-eco-utility-products-960.webp 960w, /assets/images/ecosystem/carousel-eco-utility-products-1280.webp 1280w" sizes="(min-width: 1024px) 42vw, calc(100vw - 2.5rem)" />
-          {"\n          "}
           <img src="/assets/images/ecosystem/carousel-eco-utility-products-1280.jpg" alt="Gaurikrit Eco Utility Products — official client product artwork. Futureline product direction, not yet in production." width="1280" height="720" loading="lazy" decoding="async" />
-          {"\n        "}
         </picture>
         {"\n        "}
         <figcaption>
@@ -1097,11 +1036,6 @@ export default function Page() {
       </figure>
       {"\n    "}
     </div>
-    {"\n    "}
-    {/* V42: removed Eco Utility promotional poster (showcase-utility).
-         V88: the sole visual is now the official four-product artwork above
-         (carousel-eco-utility-products stem), per the client's instruction.
-         Futureline status is stated in the copy and caption. */}
     {"\n  "}
   </div>
   {"\n"}
@@ -1128,7 +1062,7 @@ export default function Page() {
     </div>
     {"\n    "}
     <div className="app-matrix" data-reveal-stagger="">
-      {"\n              "}
+      {"\n        "}
       <div className="app-group">
         {"\n          "}
         <h3 className="app-group__title">
@@ -1136,47 +1070,47 @@ export default function Page() {
         </h3>
         {"\n          "}
         <ul className="app-group__list">
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--live">
-            {"\n                                  "}
+            {"\n              "}
             <a href="/products/#eco-paints">
               Eco-Paints
             </a>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Family
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Protective Coatings
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Decorative Finishes
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                      "}
+          {"\n          "}
         </ul>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="app-group">
         {"\n          "}
         <h3 className="app-group__title">
@@ -1184,35 +1118,35 @@ export default function Page() {
         </h3>
         {"\n          "}
         <ul className="app-group__list">
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
-            <a href="/products/#bio-briquettes">
+            {"\n              "}
+            <a href="/products/#bio-coal-logs">
               Bio-Briquettes
             </a>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Biomass Fuel Solutions
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                      "}
+          {"\n          "}
         </ul>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="app-group">
         {"\n          "}
         <h3 className="app-group__title">
@@ -1220,35 +1154,35 @@ export default function Page() {
         </h3>
         {"\n          "}
         <ul className="app-group__list">
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
-            <a href="/products/#cow-dung-logs">
+            {"\n              "}
+            <a href="/products/#gocast-logs">
               Cow-Dung Logs
             </a>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Eco Cremation Solutions
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                      "}
+          {"\n          "}
         </ul>
         {"\n        "}
       </div>
-      {"\n              "}
+      {"\n        "}
       <div className="app-group">
         {"\n          "}
         <h3 className="app-group__title">
@@ -1256,47 +1190,47 @@ export default function Page() {
         </h3>
         {"\n          "}
         <ul className="app-group__list">
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <a href="/products/#utility-products">
               Eco Utility Products
             </a>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Home & Garden Products
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                          "}
+          {"\n            "}
           <li className="app-group__item app-group__item--direction">
-            {"\n                                  "}
+            {"\n              "}
             <span>
               Eco Lifestyle Solutions
             </span>
-            {"\n                                "}
+            {"\n              "}
             <span className="app-group__item-tag">
               Direction
             </span>
-            {"\n              "}
+            {"\n            "}
           </li>
-          {"\n                      "}
+          {"\n          "}
         </ul>
         {"\n        "}
       </div>
-      {"\n          "}
+      {"\n    "}
     </div>
     {"\n    "}
     <p className="app-matrix-note" data-reveal="">
@@ -1312,8 +1246,7 @@ export default function Page() {
 </section>
 {"\n\n"}
 {/* ============================================================
-     11. NEED HELP CHOOSING — CTA (V18 §41: FAQ retired to the detail
-     pages' context; products stays the ecosystem catalogue)
+     11. NEED HELP CHOOSING — CTA (V18 §41: FAQ retired)
      ============================================================ */}
 {"\n"}
 <section className="section section--forest" aria-labelledby="choose-cta-title">

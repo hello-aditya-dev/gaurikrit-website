@@ -283,10 +283,6 @@ export default function NotFound() {
         <a className="btn btn--outline btn--lg" href="/products/">
           Explore Products
         </a>
-        {"\n        "}
-        <a className="btn btn--outline btn--lg" href="/contact/">
-          Contact
-        </a>
         {"\n      "}
       </div>
       {"\n    "}

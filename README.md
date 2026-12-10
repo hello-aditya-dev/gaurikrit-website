@@ -103,6 +103,8 @@ CREATE TABLE business_enquiries (
 /colours/                           Prakritik Paint Colours
 /contact/                           Contact (enquiry form; ?interest= prefill)
 /downloads/                         Product Documents (brochure)
+/for-business/                      Partners & Business Enquiries (business form)
+/innovation/                        Research & Innovation
 /paint-calculator/                  Painting Calculator
 /products/                          Product Ecosystem
 /products/prakritik-distemper/      Prakritik Distemper
@@ -110,8 +112,6 @@ CREATE TABLE business_enquiries (
 /sustainability/                    Sustainability & Circular Economy
 /why-prakritik/                     Why Prakritik
 404                                 Custom branded 404
-/for-business/ → 301 /contact/      (V47 merge, preserved)
-/innovation/  → 301 /sustainability/
 /api/contact                        form endpoint (CSRF + honeypot + rate limit)
 /api/business-enquiry               business form endpoint
 ```
