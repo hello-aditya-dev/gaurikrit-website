@@ -1921,7 +1921,7 @@ ${themeList}
         </p>
       </div>
       <div class="products-hero__visual" data-reveal>
-        ${ecoPic('gbp-paint-bucket', [640, 960, 1280, 1536], '(min-width: 1200px) 52vw, (min-width: 900px) 48vw, calc(100vw - 2.5rem)', 1536, 1536, 1024, 'Prakritik Distemper and Emulsion paint packs — the actual Eco-Paints product from the client asset pack', depth, 'class="hero-group-photo" loading="eager" fetchpriority="high" ')}
+        ${ecoPic('gbp-paint-bucket', [640, 960, 1280, 1536], '(min-width: 1200px) 52vw, (min-width: 900px) 48vw, calc(100vw - 2.5rem)', 1536, 1536, 1024, 'Distemper and Emulsion paint packs — the actual Eco-Paints product from the client asset pack', depth, 'class="hero-group-photo" loading="eager" fetchpriority="high" ')}
       </div>
     </div>
   </div>
@@ -1989,7 +1989,7 @@ ${themeList}
             <source type="image/webp" srcset="${assetUrl(distemper.officialImageWebp, depth)}">
             <img class="chapter-product chapter-product--distemper"
                  src="${assetUrl(distemper.officialImage, depth)}"
-                 alt="${e(distemper.name)} paint pack"
+                 alt="Distemper Paint paint pack"
                  width="${distemper.officialImageW}" height="${distemper.officialImageH}"
                  loading="lazy" decoding="async">
           </picture>
@@ -1998,7 +1998,7 @@ ${themeList}
       </figure>
       <div class="product-chapter__copy">
         <span class="product-chapter__eyebrow">Eco-Paints — Distemper</span>
-        <h2 class="product-chapter__name" id="distemper-chapter-title">${e(distemper.name)}</h2>
+        <h2 class="product-chapter__name" id="distemper-chapter-title">Distemper Paint</h2>
         <p class="product-chapter__desc">
           ${e(distemper.descriptor)}. A paint listed for
           interior and exterior walls. Supplied in ${e(distemper.packagingShort)} packs.
@@ -2030,7 +2030,7 @@ ${themeList}
             <source type="image/webp" srcset="${assetUrl(emulsion.officialImageWebp, depth)}">
             <img class="chapter-product chapter-product--emulsion"
                  src="${assetUrl(emulsion.officialImage, depth)}"
-                 alt="${e(emulsion.name)} paint pack"
+                 alt="Emulsion Paint paint pack"
                  width="${emulsion.officialImageW}" height="${emulsion.officialImageH}"
                  loading="lazy" decoding="async">
           </picture>
@@ -2039,7 +2039,7 @@ ${themeList}
       </figure>
       <div class="product-chapter__copy">
         <span class="product-chapter__eyebrow">Eco-Paints — Emulsion</span>
-        <h2 class="product-chapter__name" id="emulsion-chapter-title">${e(emulsion.name)}</h2>
+        <h2 class="product-chapter__name" id="emulsion-chapter-title">Emulsion Paint</h2>
         <p class="product-chapter__desc">
           ${e(emulsion.descriptor)}. A paint listed for
           interior and exterior walls. Supplied in ${e(emulsion.packagingShort)} packs.
@@ -2072,19 +2072,19 @@ ${themeList}
     <div class="spec-matrix" data-reveal>
       <div class="spec-matrix__row">
         <span class="spec-matrix__col-head">Specification</span>
-        <span class="spec-matrix__col-head spec-matrix__col-head--distemper">Prakritik Distemper</span>
-        <span class="spec-matrix__col-head spec-matrix__col-head--emulsion">Prakritik Emulsion</span>
+        <span class="spec-matrix__col-head spec-matrix__col-head--distemper">Distemper</span>
+        <span class="spec-matrix__col-head spec-matrix__col-head--emulsion">Emulsion</span>
       </div>
 ${specMatrixRows}
     </div>
 
     <div class="spec-matrix-mobile" data-reveal>
       <div class="spec-matrix-mobile__block">
-        <div class="spec-matrix-mobile__name">${e(distemper.name)}</div>
+        <div class="spec-matrix-mobile__name">Distemper Paint</div>
 ${specMobile(distemper)}
       </div>
       <div class="spec-matrix-mobile__block spec-matrix-mobile__block--emulsion">
-        <div class="spec-matrix-mobile__name">${e(emulsion.name)}</div>
+        <div class="spec-matrix-mobile__name">Emulsion Paint</div>
 ${specMobile(emulsion)}
       </div>
     </div>
@@ -2154,7 +2154,7 @@ ${appGroups}
       <h2 class="why-cta__title" id="choose-cta-title">Need help choosing? Talk to Gaurikrit</h2>
       <p class="why-cta__sub">
         We can walk through your project — interior or exterior, fresh walls or
-        repainting — and help you pick the right Prakritik format.
+        repainting — and help you pick the right format.
       </p>
       <div class="why-cta__actions">
         <a class="btn btn--primary" href="${relUrl("/contact/", depth)}">Talk to Us</a>
@@ -5803,7 +5803,7 @@ const PAGES = [
         pageMeta: {
             title: 'Products — Eco-Paints, Biomass & Sustainable Material Solutions | Gaurikrit',
             description:
-                'The Gaurikrit product ecosystem: Eco-Paints (Prakritik Distemper and Emulsion, fully documented) plus Cow-Dung Logs (development direction) and Bio-Briquettes and Eco Utility Products (Futureline product directions, not yet in production) — one natural resource, multiple applications.',
+                'The Gaurikrit product ecosystem: Eco-Paints (Distemper and Emulsion, fully documented) plus Cow-Dung Logs (development direction) and Bio-Briquettes and Eco Utility Products (Futureline product directions, not yet in production) — one natural resource, multiple applications.',
             canonical: '/products/',
             pageClass: 'products',
         },

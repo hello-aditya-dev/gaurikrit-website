@@ -28,7 +28,7 @@
 declare(strict_types=1);
 
 $pageTitle       = 'Products — Eco-Paints, Biomass & Sustainable Material Solutions | Gaurikrit';
-$pageDescription = 'The Gaurikrit product ecosystem: Eco-Paints (Prakritik Distemper and Emulsion, fully documented) plus Cow-Dung Logs, Bio-Briquettes and Utility Product development directions — one natural resource, multiple applications.';
+$pageDescription = 'The Gaurikrit product ecosystem: Eco-Paints (Distemper and Emulsion, fully documented) plus Cow-Dung Logs, Bio-Briquettes and Utility Product development directions — one natural resource, multiple applications.';
 $pageCanonical   = '/products/';
 $pageClass       = 'products';
 
@@ -346,7 +346,7 @@ $emulsion    = get_product('prakritik-emulsion');
                   sizes="(min-width: 1200px) 52vw, (min-width: 900px) 48vw, calc(100vw - 2.5rem)">
           <img class="hero-group-photo"
                src="<?= asset_url('/assets/images/ecosystem/gbp-paint-bucket-1536.jpg') ?>"
-               alt="Prakritik Distemper and Emulsion paint packs — the actual Eco-Paints product from the client asset pack"
+               alt="Distemper and Emulsion paint packs — the actual Eco-Paints product from the client asset pack"
                width="1536" height="1024"
                loading="eager" fetchpriority="high" decoding="async">
         </picture>
@@ -432,7 +432,7 @@ $emulsion    = get_product('prakritik-emulsion');
             <source type="image/webp" srcset="<?= asset_url($distemper['officialImageWebp']) ?>">
             <img class="chapter-product chapter-product--distemper"
                  src="<?= asset_url($distemper['officialImage']) ?>"
-                 alt="<?= e($distemper['name']) ?> paint pack"
+                 alt="Distemper Paint paint pack"
                  width="<?= $distemper['officialImageW'] ?>" height="<?= $distemper['officialImageH'] ?>"
                  loading="lazy" decoding="async">
           </picture>
@@ -444,7 +444,7 @@ $emulsion    = get_product('prakritik-emulsion');
       <div class="product-chapter__copy">
         <span class="product-chapter__eyebrow">Eco-Paints — Distemper</span>
         <h2 class="product-chapter__name" id="distemper-chapter-title">
-          <?= e($distemper['name']) ?>
+          Distemper Paint
         </h2>
         <p class="product-chapter__desc">
           <?= e($distemper['descriptor']) ?>. A paint listed for
@@ -477,7 +477,7 @@ $emulsion    = get_product('prakritik-emulsion');
             <source type="image/webp" srcset="<?= asset_url($emulsion['officialImageWebp']) ?>">
             <img class="chapter-product chapter-product--emulsion"
                  src="<?= asset_url($emulsion['officialImage']) ?>"
-                 alt="<?= e($emulsion['name']) ?> paint pack"
+                 alt="Emulsion Paint paint pack"
                  width="<?= $emulsion['officialImageW'] ?>" height="<?= $emulsion['officialImageH'] ?>"
                  loading="lazy" decoding="async">
           </picture>
@@ -489,7 +489,7 @@ $emulsion    = get_product('prakritik-emulsion');
       <div class="product-chapter__copy">
         <span class="product-chapter__eyebrow">Eco-Paints — Emulsion</span>
         <h2 class="product-chapter__name" id="emulsion-chapter-title">
-          <?= e($emulsion['name']) ?>
+          Emulsion Paint
         </h2>
         <p class="product-chapter__desc">
           <?= e($emulsion['descriptor']) ?>. A paint listed for
@@ -523,8 +523,8 @@ $emulsion    = get_product('prakritik-emulsion');
     <div class="spec-matrix" data-reveal>
       <div class="spec-matrix__row">
         <span class="spec-matrix__col-head">Specification</span>
-        <span class="spec-matrix__col-head spec-matrix__col-head--distemper">Prakritik Distemper</span>
-        <span class="spec-matrix__col-head spec-matrix__col-head--emulsion">Prakritik Emulsion</span>
+        <span class="spec-matrix__col-head spec-matrix__col-head--distemper">Distemper</span>
+        <span class="spec-matrix__col-head spec-matrix__col-head--emulsion">Emulsion</span>
       </div>
       <div class="spec-matrix__row">
         <span class="spec-matrix__label">Pack sizes</span>
@@ -565,7 +565,7 @@ $emulsion    = get_product('prakritik-emulsion');
 
     <div class="spec-matrix-mobile" data-reveal>
       <div class="spec-matrix-mobile__block">
-        <div class="spec-matrix-mobile__name"><?= e($distemper['name']) ?></div>
+        <div class="spec-matrix-mobile__name">Distemper Paint</div>
         <div class="spec-matrix-mobile__row"><span class="k">Pack sizes</span><span class="v"><?= e($distemper['packagingShort']) ?></span></div>
         <div class="spec-matrix-mobile__row"><span class="k">Colour</span><span class="v"><?= e($distemper['colour']) ?></span></div>
         <div class="spec-matrix-mobile__row"><span class="k">Finish</span><span class="v"><?= e($distemper['finish']) ?></span></div>
@@ -575,7 +575,7 @@ $emulsion    = get_product('prakritik-emulsion');
         <div class="spec-matrix-mobile__row"><span class="k">Usage</span><span class="v"><?= e($distemper['usage']) ?></span></div>
       </div>
       <div class="spec-matrix-mobile__block spec-matrix-mobile__block--emulsion">
-        <div class="spec-matrix-mobile__name"><?= e($emulsion['name']) ?></div>
+        <div class="spec-matrix-mobile__name">Emulsion Paint</div>
         <div class="spec-matrix-mobile__row"><span class="k">Pack sizes</span><span class="v"><?= e($emulsion['packagingShort']) ?></span></div>
         <div class="spec-matrix-mobile__row"><span class="k">Colour</span><span class="v"><?= e($emulsion['colour']) ?></span></div>
         <div class="spec-matrix-mobile__row"><span class="k">Finish</span><span class="v"><?= e($emulsion['finish']) ?></span></div>
@@ -844,7 +844,7 @@ $emulsion    = get_product('prakritik-emulsion');
       <h2 class="why-cta__title" id="choose-cta-title">Need help choosing? Talk to Gaurikrit</h2>
       <p class="why-cta__sub">
         We can walk through your project — interior or exterior, fresh walls or
-        repainting — and help you pick the right Prakritik format.
+        repainting — and help you pick the right format.
       </p>
       <div class="why-cta__actions">
         <a class="btn btn--primary" href="/contact/">Talk to Us</a>
