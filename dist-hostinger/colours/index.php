@@ -29,7 +29,7 @@ $pageDescription = 'Explore Gaurikrit Prakritik Paint Signature and Premium shad
 $pageCanonical   = '/colours/';
 $pageClass       = 'colours';
 
-require_once __DIR__ . '/../../includes/bootstrap.php';
+require_once __DIR__ . '/../includes/bootstrap.php';
 require ROOT_PATH . '/includes/header.php';
 
 global $SHADE_SIGNATURE, $SHADE_PREMIUM_GROUPS;

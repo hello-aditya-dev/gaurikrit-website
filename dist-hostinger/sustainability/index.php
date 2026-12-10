@@ -23,7 +23,7 @@ $pageDescription = 'Gaurikrit\'s sustainability framework: circular material dir
 $pageCanonical   = '/sustainability/';
 $pageClass       = 'sustainability';
 
-require_once __DIR__ . '/../../includes/bootstrap.php';
+require_once __DIR__ . '/../includes/bootstrap.php';
 require ROOT_PATH . '/includes/header.php';
 
 global $COMPANY, $CIRCULAR_STAGES, $IMPACT_AREAS, $APPLICATION_GROUPS, $INNOVATION_AREAS;

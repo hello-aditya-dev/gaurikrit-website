@@ -32,7 +32,7 @@ $pageDescription = 'The Gaurikrit product ecosystem: Eco-Paints (Distemper and E
 $pageCanonical   = '/products/';
 $pageClass       = 'products';
 
-require_once __DIR__ . '/../../includes/bootstrap.php';
+require_once __DIR__ . '/../includes/bootstrap.php';
 require ROOT_PATH . '/includes/header.php';
 
 global $COMPANY, $PRODUCTS, $COVERAGE_DISCLAIMER, $FAMILIES, $APPLICATION_GROUPS, $SHADE_SIGNATURE;

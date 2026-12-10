@@ -20,7 +20,7 @@ $pageDescription = 'The Gaurikrit story: when reverence becomes responsibility. 
 $pageCanonical   = '/about/';
 $pageClass       = 'about';
 
-require_once __DIR__ . '/../../includes/bootstrap.php';
+require_once __DIR__ . '/../includes/bootstrap.php';
 require ROOT_PATH . '/includes/header.php';
 
 global $COMPANY;
