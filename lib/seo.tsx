@@ -10,10 +10,45 @@
  *  - Organization JSON-LD addressRegion uses address line 4
  *    ("District Bulandshahr"), as in the PHP output.
  */
+import { headers } from 'next/headers';
 import { COMPANY, getProduct } from './data';
 
 export function siteUrl(): string {
   return (process.env.SITE_URL || 'https://gaurikrit.com').replace(/\/$/, '');
+}
+
+/**
+ * V49 social-preview fix: the og/twitter URLs must be ABSOLUTE and must
+ * resolve for the crawler. The previous build hardcoded SITE_URL's default
+ * (gaurikrit.com), which is not connected yet — every crawler got a dead
+ * image URL and rendered no banner. Now: SITE_URL env wins when set;
+ * otherwise the base is derived from the actual request host
+ * (x-forwarded-host behind a proxy), so previews work on whatever domain
+ * the site currently serves from — Hostinger preview domain today,
+ * gaurikrit.com later, zero further changes.
+ */
+async function requestBaseUrl(): Promise<string | null> {
+  try {
+    const h = await headers();
+    const host =
+      h.get('x-forwarded-host')?.split(',')[0].trim() ||
+      h.get('host')?.trim() ||
+      '';
+    if (!host) return null;
+    // Public domains ALWAYS get https URLs (Hostinger issues SSL for every
+    // host; crawlers must not be handed http links). Local dev servers
+    // (localhost / 127.x) keep their real scheme.
+    const isLocal =
+      /^(localhost|127\.|0\.0\.0\.0|\[::1\]|::1)/.test(host) ||
+      host.endsWith('.local');
+    const proto = isLocal
+      ? h.get('x-forwarded-proto')?.split(',')[0].trim() || 'http'
+      : 'https';
+    return `${proto}://${host}`;
+  } catch {
+    // Prerender pass with no request scope — fall back to the canonical domain.
+    return null;
+  }
 }
 
 export interface PageMeta {
@@ -125,8 +160,11 @@ function productLd(base: string, canonical: string, fullCanonical: string, descr
 }
 
 /** Render the full per-page <head> meta set (hoisted to <head> by React 19). */
-export function Meta({ title, description, canonical, ogImage }: PageMeta) {
-  const base = siteUrl();
+export async function Meta({ title, description, canonical, ogImage }: PageMeta) {
+  const base =
+    (process.env.SITE_URL ? process.env.SITE_URL.replace(/\/$/, '') : '') ||
+    (await requestBaseUrl()) ||
+    'https://gaurikrit.com';
   const ogSlug = OG_NAMES[canonical] ?? 'home';
   const fullCanonical = base + canonical;
   const og = ogImage || `${base}/assets/social/og-${ogSlug}.jpg`;
