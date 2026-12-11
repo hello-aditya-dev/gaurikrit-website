@@ -806,8 +806,8 @@ ul, ol { list-style: none; }
 .hero {
   position: relative;
   overflow: hidden;
-  padding-top: calc(var(--header-h) + 1.5rem);
-  padding-bottom: 1.5rem;
+  padding-top: calc(var(--header-h) + 2rem);
+  padding-bottom: 2rem;
   background: var(--bg);
 }
 @media (min-width: 1024px) {
@@ -1348,7 +1348,7 @@ ul, ol { list-style: none; }
        Desktop 4 × 2 · tablet 2 × 4 · mobile 1 column.
    ========================================================================== */
 .ashta-section{
-  padding-block: clamp(3.5rem, 6vw, 5rem);
+  padding-block: var(--section-y);
 }
 .ashta-section__head {
   text-align: left;
@@ -1646,7 +1646,7 @@ ul, ol { list-style: none; }
 }
 .calc-hero {
   padding-top: calc(var(--header-h) + 2rem);
-  padding-bottom: 1.5rem;
+  padding-bottom: 2rem;
 }
 .calc-hero__inner { display: grid; gap: 1rem; }
 .calc-hero__eyebrow {
@@ -1962,10 +1962,10 @@ ul, ol { list-style: none; }
    ========================================================================== */
 .about-hero {
   padding-top: calc(var(--header-h) + 2rem);
-  padding-bottom: 1.5rem;
+  padding-bottom: 2rem;
 }
 @media (min-width: 1024px) {
-  .about-hero { padding-bottom: 2.5rem; }
+  .about-hero { padding-bottom: 2rem; }
 }
 .about-hero__container {
   display: grid;
@@ -2291,7 +2291,7 @@ ul, ol { list-style: none; }
 /* Why hero / why section. */
 .why-hero {
   padding-top: calc(var(--header-h) + 2rem);
-  padding-bottom: 1.5rem;
+  padding-bottom: 2rem;
 }
 @media (min-width: 1024px) {
   .why-hero { padding-bottom: 2.5rem; }
@@ -2336,7 +2336,7 @@ ul, ol { list-style: none; }
    ========================================================================== */
 .dl-hero {
   padding-top: calc(var(--header-h) + 2rem);
-  padding-bottom: 1.5rem;
+  padding-bottom: 2rem;
 }
 .dl-hero__inner { display: grid; gap: 1rem; }
 .dl-hero__eyebrow {
@@ -3065,8 +3065,8 @@ ul, ol { list-style: none; }
   align-items: center;
   justify-content: flex-start;
   text-align: left;
-  padding-block: clamp(3rem, 8vw, 6rem);
-  padding-top: calc(var(--header-h) + 3rem);
+  padding-block: var(--section-y);
+  padding-top: calc(var(--header-h) + 2rem);
 }
 .error-page__inner { max-width: 40rem; }
 .error-page__bg {
@@ -4335,9 +4335,9 @@ p, li, dd, blockquote { text-wrap: pretty; }
 
 /* 42.11 STORY PAGE HERO (Our Story / Sustainability / Innovation) —
        a quiet page hero on limewash: eyebrow, H1, lead, breadcrumb-safe. */
-.story-hero { padding-top: calc(var(--header-h) + 1.5rem); padding-bottom: 1.5rem; }
+.story-hero { padding-top: calc(var(--header-h) + 2rem); padding-bottom: 2rem; }
 @media (min-width: 1024px) {
-  .story-hero { padding-top: calc(var(--header-h) + 2.25rem); padding-bottom: 2.25rem; }
+  .story-hero { padding-top: calc(var(--header-h) + 2rem); padding-bottom: 2rem; }
 }
 .story-hero__title {
   font-family: var(--font-display);
