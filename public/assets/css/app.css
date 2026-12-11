@@ -2,11 +2,13 @@
    critique: verified against client screenshots + sloplint static/render; fixed leaf-label contrast, logo background tiles, overflow-x, width-transition, vh units, outline affordance, eyebrow tracking, back-to-top palette, footer token literals
    waive: 54+67 tracked-caps eyebrows are the locked Gaurikrit editorial device (brand exception); 19 em-dash house style; 48 remaining authored literals are locked-palette derivatives; 7a+48 print-context whites are @media print only; 20 stamp added in polish (not a themed build) */
 @font-face { font-family: Manrope; font-style: normal; font-weight: 100 900;
-  font-display: swap; src: url('../fonts/manrope-latin.woff2') format('woff2'); }
+  /* V49: optional — with the preload the font is ready at first paint, so text
+     never reflows (font swap reflow was the last measurable CLS source). */
+  font-display: optional; src: url('../fonts/manrope-latin.woff2') format('woff2'); }
 @font-face { font-family: Newsreader; font-style: normal; font-weight: 100 900;
-  font-display: swap; src: url('../fonts/newsreader-latin.woff2') format('woff2'); }
+  font-display: optional; src: url('../fonts/newsreader-latin.woff2') format('woff2'); }
 @font-face { font-family: 'Noto Serif Devanagari'; font-style: normal; font-weight: 100 900;
-  font-display: swap; src: url('../fonts/noto-serif-devanagari.woff2') format('woff2'); }
+  font-display: optional; src: url('../fonts/noto-serif-devanagari.woff2') format('woff2'); }
 
 /* ==========================================================================
    Gaurikrit Bio Products — app.css  (V3 art-direction rebuild)
@@ -647,7 +649,10 @@ ul, ol { list-style: none; }
   transition: opacity 0.3s var(--ease);
 }
 .brand__mark[data-loaded="true"] .brand__official { opacity: 1; }
-.brand__mark[data-loaded="true"] .brand__fallback { opacity: 0; }
+/* V49: when the official mark is ready, drop the fallback instantly (no
+   crossfade) — blending two different logos read as a glitch. The official
+   still fades in alone over the empty box. */
+.brand__mark[data-loaded="true"] .brand__fallback { opacity: 0; transition: none; }
 .brand__mark[data-loaded-error] .brand__official { visibility: hidden; }
 .brand__mark-svg { width: 100%; height: 100%; }
 
@@ -1046,7 +1051,7 @@ ul, ol { list-style: none; }
    ========================================================================== */
 .product-chapter {
   position: relative;
-  padding-block: clamp(4rem, 7vw, 6rem);
+  padding-block: var(--section-y);
   overflow: hidden;
 }
 /* V81: client — "this page has different background color. please make it

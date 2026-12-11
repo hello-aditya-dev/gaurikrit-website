@@ -40,6 +40,14 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
         <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/site.webmanifest" />
+        {/* Header logo paints above the fold on every page — preload the
+            small official mark so the fallback never lingers visibly. */}
+        <link
+          rel="preload"
+          href="/assets/brand/gaurikrit-logo-mark-sm.png"
+          as="image"
+          type="image/png"
+        />
         <link
           rel="preload"
           href="/assets/fonts/manrope-latin.woff2"

@@ -15,9 +15,9 @@ export default function SiteHeader() {
           {"\n            "}
           <a href="/" className="brand" aria-label="Gaurikrit home">
             {"\n                "}
-            <span className="brand__mark" data-official-image="/assets/brand/gaurikrit-logo-mark.png">
+            <span className="brand__mark" data-official-image="/assets/brand/gaurikrit-logo-mark-sm.png">
               {"\n                    "}
-              <img className="brand__official" src="/assets/brand/gaurikrit-logo-mark.png" alt="Gaurikrit" width="36" height="36" />
+              <img className="brand__official" src="/assets/brand/gaurikrit-logo-mark-sm.png" alt="Gaurikrit" width="36" height="36" />
               {"\n                    "}
               <span className="brand__fallback">
                 <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" className="brand__mark-svg" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet" width="100%" height="100%">
