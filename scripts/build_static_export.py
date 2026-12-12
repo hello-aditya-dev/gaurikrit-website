@@ -14,7 +14,8 @@ Same crawl strategy as build_pages_snapshot.py, but for a site-root deploy:
 import os, shutil, urllib.request, urllib.error
 
 BASE = 'http://localhost:3000'
-REPO = '/home/z/my-project/work/gaurikrit-website'
+# Repo root derived from this script's location (works from any clone path).
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = '/tmp/hostinger-export'
 PROD = 'https://gaurikrit.com'
 
