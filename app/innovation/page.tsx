@@ -35,7 +35,7 @@ export default function Page() {
     {"\n    "}
     <div className="innov-hero__grid" data-hero-enter="">
       {"\n      "}
-      <div>
+      <div className="innov-hero__stack">
         {"\n        "}
         <span className="innov-hero__eyebrow">
           Research & Innovation

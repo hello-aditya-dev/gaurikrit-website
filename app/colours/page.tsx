@@ -38,7 +38,7 @@ export default function Page() {
     {"\n    "}
     <div className="colours-hero__grid" data-hero-enter="">
       {"\n      "}
-      <div>
+      <div className="colours-hero__stack">
         {"\n        "}
         <span className="eyebrow">
           Prakritik Paint

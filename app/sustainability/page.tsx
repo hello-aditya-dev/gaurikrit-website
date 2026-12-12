@@ -38,7 +38,7 @@ export default function Page() {
     {"\n    "}
     <div className="sustain-hero__grid" data-hero-enter="">
       {"\n      "}
-      <div>
+      <div className="sustain-hero__stack">
         {"\n        "}
         <span className="eyebrow">
           Sustainability & Circular Economy

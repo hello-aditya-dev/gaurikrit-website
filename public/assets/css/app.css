@@ -3217,6 +3217,36 @@ html.anim [data-reveal-stagger][data-revealed="true"] > *:nth-child(8)  { transi
 ::view-transition-old(root) { animation: gk-vt-out 0.18s cubic-bezier(0.4, 0, 1, 1) both; }
 ::view-transition-new(root) { animation: gk-vt-in 0.3s cubic-bezier(0, 0, 0.2, 1) both; }
 
+/* -- 34d. V108 — uniform hero lockup rhythm (every page, every device) ------
+   One system for all thirteen hero stacks: a 20px step between text blocks,
+   32px before the action row. Stack containers are forced to gap:0 and the
+   margins own the rhythm — grid/flex parents otherwise add their own gap
+   on top of child margins, which is what made the gaps uneven per page.
+   Direct-child + !important keeps page-local rules from drifting it again.
+   Reference rhythm: About (V107). ------------------------------------------------ */
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) { gap: 0 !important; }
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > h1 { margin: 0 0 1.25rem !important; }
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > .eyebrow,
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__eyebrow"],
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__quote"],
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__devanagari"] { margin: 0 0 1.25rem !important; }
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__rule"] { margin: 0 0 1.25rem !important; }
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__sub"],
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__subtitle"],
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__lead"],
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__strapline"],
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__body"] { margin: 0 0 2rem !important; }
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__sub"]:last-child,
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__subtitle"]:last-child,
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__lead"]:last-child,
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__strapline"]:last-child,
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__body"]:last-child { margin-bottom: 0 !important; }
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__descriptor"] { margin: 0 0 1.25rem !important; }
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__ctas"],
+:is(.hero__lockup, [class$="hero__lockup"], .dl-hero__inner, .calc-hero__inner, .product-detail__info, [class$="__stack"]) > [class$="__cta-row"] { margin: 0 !important; }
+/* home: the body flows into the strapline (20px); strapline opens to the CTAs */
+.hero__lockup > .hero__body { margin-bottom: 1.25rem !important; }
+
 /* -- reduced motion: everything instant, nothing hidden --------------------- */
 @media (prefers-reduced-motion: reduce) {
   [data-hero-enter] > *,
@@ -3295,7 +3325,7 @@ html.anim [data-reveal-stagger][data-revealed="true"] > *:nth-child(8)  { transi
 
 /* --- XL desktop (1440) --- */
 @media (min-width: 1440px) {
-  .hero__title, .why-hero__title, .story-hero__title, .products-hero__title, .contact-hero__title { font-size: clamp(2.5rem, 4vw, 3.5rem); }
+  .hero__title, .why-hero__title, .story-hero__title, .products-hero__title, .contact-hero__title, .product-detail__name { font-size: clamp(2.5rem, 4vw, 3.5rem); }
 }
 
 /* --- 1920 — cap content, avoid huge empty side gutters --- */
@@ -4690,8 +4720,8 @@ p, li, dd, blockquote { text-wrap: pretty; }
    the cascade over all individual hero title declarations above. Ensures
    every page hero title is the same size at every breakpoint. */
 @media (min-width: 1440px) {
-  .hero__title, .why-hero__title, .story-hero__title, .products-hero__title, .contact-hero__title, .calc-hero__title, .dl-hero__title, .biz-hero__title, .innov-hero__title { font-size: clamp(2.5rem, 4vw, 3.5rem) !important; }
+  .hero__title, .why-hero__title, .story-hero__title, .products-hero__title, .contact-hero__title, .calc-hero__title, .dl-hero__title, .biz-hero__title, .innov-hero__title, .product-detail__name { font-size: clamp(2.5rem, 4vw, 3.5rem) !important; }
 }
 @media (max-width: 412px) {
-  .hero__title, .story-hero__title, .calc-hero__title, .dl-hero__title, .why-hero__title, .products-hero__title, .contact-hero__title, .biz-hero__title, .innov-hero__title { font-size: clamp(1.5rem, 7vw, 2rem) !important; }
+  .hero__title, .story-hero__title, .calc-hero__title, .dl-hero__title, .why-hero__title, .products-hero__title, .contact-hero__title, .biz-hero__title, .innov-hero__title, .product-detail__name { font-size: clamp(1.5rem, 7vw, 2rem) !important; }
 }
