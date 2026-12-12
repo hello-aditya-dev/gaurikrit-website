@@ -24,7 +24,7 @@ ROUTES = ['', 'about/', 'colours/', 'contact/', 'downloads/', 'for-business/',
           'products/prakritik-distemper/', 'products/prakritik-emulsion/',
           'sustainability/', 'why-prakritik/']
 
-HTACCESS = '''# Gaurikrit Bio Products — static hosting config (v108.1)
+HTACCESS = '''# Gaurikrit Bio Products — static hosting config (v110)
 # Ported from next.config.ts headers() (the Node server is not used on
 # shared hosting). Apache/LiteSpeed compatible.
 

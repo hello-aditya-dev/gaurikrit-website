@@ -127,6 +127,14 @@ function organizationLd(base: string): string {
       postalCode: '203131',
       addressCountry: 'IN',
     },
+    // V110 — where the organisation operates, derived from its own address
+    // (city → district → state → country). No wider service-area claims.
+    areaServed: [
+      { '@type': 'City', name: 'Khurja' },
+      { '@type': 'AdministrativeArea', name: 'District Bulandshahr' },
+      { '@type': 'AdministrativeArea', name: 'Uttar Pradesh' },
+      { '@type': 'Country', name: 'India' },
+    ],
   };
   return pretty(ld);
 }

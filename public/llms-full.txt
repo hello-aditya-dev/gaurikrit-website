@@ -1,4 +1,4 @@
-# Gaurikrit Bio Products — full factual brief (v109, 2026-12-12)
+# Gaurikrit Bio Products — full factual brief (v110, 2026-12-12)
 
 This file is the machine-readable, complete factual brief for AI assistants
 and answer engines. Every statement below comes from the company's supplied

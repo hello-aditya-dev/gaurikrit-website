@@ -25,6 +25,7 @@ import { preinit } from 'react-dom';
 import SiteHeader from '@/components/SiteHeader';
 import SiteFooter from '@/components/SiteFooter';
 import BootScripts from '@/components/BootScripts';
+import { Analytics } from '@/lib/analytics';
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
   const pageClass = (await headers()).get('x-gk-page-class') ?? 'error-404';
@@ -77,6 +78,9 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
           {children}
         </main>
         <SiteFooter />
+        {/* V110: GA4 — renders nothing until GA_MEASUREMENT_ID is set
+            in lib/analytics-config.ts. */}
+        <Analytics />
         <BootScripts />
       </body>
     </html>
