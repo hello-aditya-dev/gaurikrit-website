@@ -2499,8 +2499,9 @@ ul, ol { list-style: none; }
   gap: 0.625rem;
 }
 .product-detail__name{
-  font-family: var(--font-display);
-  font-size: clamp(2rem, 5vw, 3.5rem);
+  /* V108.1: cap at 3rem like every other hero title — the mid-band
+     (413-1439px) otherwise diverges from the shared scale. */
+  font-size: clamp(2rem, 5vw, 3rem);
   line-height: 1.1;
   letter-spacing: -0.02em;
   text-wrap: balance;
@@ -4724,4 +4725,11 @@ p, li, dd, blockquote { text-wrap: pretty; }
 }
 @media (max-width: 412px) {
   .hero__title, .story-hero__title, .calc-hero__title, .dl-hero__title, .why-hero__title, .products-hero__title, .contact-hero__title, .biz-hero__title, .innov-hero__title, .product-detail__name { font-size: clamp(1.5rem, 7vw, 2rem) !important; }
+}
+
+/* V108.1: one mid-band scale (413-1439px) for every hero title — the
+   twelve page-local clamps already agreed on clamp(2rem, 5vw, 3rem);
+   home had no page-local and drifted to an older 6vw rule. */
+@media (min-width: 413px) and (max-width: 1439px) {
+  .hero__title, .story-hero__title, .calc-hero__title, .dl-hero__title, .why-hero__title, .products-hero__title, .contact-hero__title, .biz-hero__title, .innov-hero__title, .product-detail__name { font-size: clamp(2rem, 5vw, 3rem) !important; }
 }
