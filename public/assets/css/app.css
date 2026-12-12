@@ -608,10 +608,11 @@ ul, ol { list-style: none; }
 .section--forest .brand__name,
 .site-footer .brand__name { color: var(--paper); }
 
-/* --- Brand mark — official image on top, fallback SVG behind ---
+/* --- Brand mark — official gold seal image ---
    V26: the mark is the self-contained gold seal with genuine alpha
    transparency (verified: 29.8% fully-transparent pixels). Client
-   instruction "Place logo without background" — no plate behind it. */
+   instruction "Place logo without background" — no plate behind it.
+   V105: fallback SVG removed — plain always-visible official image. */
 .brand__mark {
   position: relative;
   width: 2.5rem;
@@ -625,36 +626,22 @@ ul, ol { list-style: none; }
   background: transparent;
 }
 .brand--footer .brand__mark { background: transparent; }
-/* V26: with the plate removed, the SVG fallback's forest fill would vanish
-   on the forest footer — re-point the token inside the footer scope only. */
-.brand--footer .brand__mark-svg { --forest: var(--paper); }
+/* V105: the inline SVG fallback is gone (client: "clean the bad logo" —
+   the fallback->official swap read as a glitch between two logos on every
+   page load). The official mark is now a plain always-visible <img>; the
+   head preload keeps it fast, so zero-CLS is preserved. data-loaded-error
+   still hides a broken image (the box stays empty rather than flashing a
+   broken-image icon). The product-media official/fallback system is
+   unaffected. */
 .brand__official {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: contain;
-  z-index: 2;
-  opacity: 0;
-  transition: opacity 0.3s var(--ease);
-}
-.brand__fallback {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   z-index: 1;
-  opacity: 1;
-  transition: opacity 0.3s var(--ease);
 }
-.brand__mark[data-loaded="true"] .brand__official { opacity: 1; }
-/* V49: when the official mark is ready, drop the fallback instantly (no
-   crossfade) — blending two different logos read as a glitch. The official
-   still fades in alone over the empty box. */
-.brand__mark[data-loaded="true"] .brand__fallback { opacity: 0; transition: none; }
 .brand__mark[data-loaded-error] .brand__official { visibility: hidden; }
-.brand__mark-svg { width: 100%; height: 100%; }
 
 /* --- Primary nav (desktop) --- */
 .site-nav {
@@ -1142,7 +1129,7 @@ ul, ol { list-style: none; }
 .product-chapter__name {
   font-family: var(--font-display);
   font-size: clamp(2rem, 4vw, 3.5rem);
-  line-height: 1.05;
+  line-height: 1.1;
   letter-spacing: -0.02em;
   text-wrap: balance;
 }
@@ -1821,7 +1808,7 @@ ul, ol { list-style: none; }
 .biz-hero__title{
   font-family: var(--font-display);
   font-size: clamp(2rem, 5vw, 3rem);
-  line-height: 1.05;
+  line-height: 1.1;
   letter-spacing: -0.02em;
   text-wrap: balance;
   margin-top: 0.5rem;
@@ -2002,7 +1989,7 @@ ul, ol { list-style: none; }
 .about-hero__title {
   font-family: var(--font-display);
   font-size: clamp(2rem, 5vw, 3rem);
-  line-height: 1.05;
+  line-height: 1.1;
   letter-spacing: -0.02em;
   text-wrap: balance;
   margin-top: 0.5rem;
@@ -2514,7 +2501,7 @@ ul, ol { list-style: none; }
 .product-detail__name{
   font-family: var(--font-display);
   font-size: clamp(2rem, 5vw, 3.5rem);
-  line-height: 1.05;
+  line-height: 1.1;
   letter-spacing: -0.02em;
   text-wrap: balance;
   margin-top: 0.5rem;
@@ -3242,7 +3229,7 @@ ul, ol { list-style: none; }
    38. @supports fallbacks
    ========================================================================== */
 @supports not (inset: 0) {
-  .brand__official, .brand__fallback,
+  .brand__official,
   .product-media__official, .product-media__fallback,
   .site-nav__dropdown,
   .colour-study__wall-overlay,
@@ -4347,10 +4334,10 @@ p, li, dd, blockquote { text-wrap: pretty; }
 .story-hero__title {
   font-family: var(--font-display);
   font-size: clamp(2rem, 5vw, 3rem);
-  line-height: 1.05; letter-spacing: -0.02em; text-wrap: balance;
+  line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance;
 }
 .story-hero__lead {
-  margin-top: 1.25rem; font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+  margin-top: 1.25rem; font-size: clamp(1rem, 2vw, 1.125rem);
   line-height: 1.65; color: var(--fg-muted); max-width: 44rem;
 }
 

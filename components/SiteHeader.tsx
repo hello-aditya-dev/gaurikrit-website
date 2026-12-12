@@ -19,78 +19,7 @@ export default function SiteHeader() {
               {"\n                    "}
               <img className="brand__official" src="/assets/brand/gaurikrit-logo-mark-sm.png" alt="Gaurikrit" width="36" height="36" />
               {"\n                    "}
-              <span className="brand__fallback">
-                <svg viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" className="brand__mark-svg" role="img" aria-hidden="true" preserveAspectRatio="xMidYMid meet" width="100%" height="100%">
-                  {"\n  "}
-                  <title>
-                    Gaurikrit cow mark
-                  </title>
-                  {"\n\n  "}
-                  {/* Emblem — clean circle, haldi fill, forest outline */}
-                  {"\n  "}
-                  <circle cx="70" cy="70" r="60" fill="var(--haldi)" stroke="var(--forest)" strokeWidth="1.5" />
-                  {"\n\n  "}
-                  {/* Inner accent ring — very subtle, for restraint */}
-                  {"\n  "}
-                  <circle cx="70" cy="70" r="54" fill="none" stroke="var(--forest)" strokeWidth="0.8" opacity="0.35" />
-                  {"\n\n  "}
-                  <g fill="none" stroke="var(--forest)" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                    {"\n\n    "}
-                    {/* LEFT HORN — curves up and outward from the forehead, moderate length */}
-                    {"\n    "}
-                    <path d={"M 60 38\n             C 52 28, 42 22, 32 22\n             C 28 22, 26 24, 28 26\n             C 36 30, 46 32, 56 36"} />
-                    {"\n\n    "}
-                    {/* RIGHT HORN — mirror of left */}
-                    {"\n    "}
-                    <path d={"M 80 38\n             C 88 28, 98 22, 108 22\n             C 112 22, 114 24, 112 26\n             C 104 30, 94 32, 84 36"} />
-                    {"\n\n    "}
-                    {/* LEFT EAR — long, hanging out and slightly down */}
-                    {"\n    "}
-                    <path d={"M 56 46\n             C 44 50, 32 56, 24 64\n             C 28 66, 36 64, 44 60\n             C 50 56, 54 50, 58 48 Z"} />
-                    {"\n\n    "}
-                    {/* RIGHT EAR — mirror of left */}
-                    {"\n    "}
-                    <path d={"M 84 46\n             C 96 50, 108 56, 116 64\n             C 112 66, 104 64, 96 60\n             C 90 56, 86 50, 82 48 Z"} />
-                    {"\n\n    "}
-                    {/* HEAD — front-facing, prominent forehead, elongated face down to muzzle.
-         Forehead bulges out at top, narrows through bridge, widens at muzzle, chin under. */}
-                    {"\n    "}
-                    <path d={"M 70 36\n             C 62 36, 56 40, 54 46\n             C 52 52, 52 60, 54 66\n             C 56 76, 60 86, 64 92\n             C 66 96, 74 96, 76 92\n             C 80 86, 84 76, 86 66\n             C 88 60, 88 52, 86 46\n             C 84 40, 78 36, 70 36 Z"} />
-                    {"\n\n    "}
-                    {/* FOREHEAD CENTER CREASE — subtle vertical line */}
-                    {"\n    "}
-                    <path d="M 70 40 L 70 52" strokeWidth="1.2" opacity="0.5" />
-                    {"\n\n    "}
-                    {/* FOREHEAD BULGE DEFINITION — subtle horizontal curve */}
-                    {"\n    "}
-                    <path d="M 64 44 Q 70 46, 76 44" strokeWidth="1.2" opacity="0.5" />
-                    {"\n\n    "}
-                    {/* MUZZLE BAND — separating muzzle from face bridge */}
-                    {"\n    "}
-                    <path d="M 58 76 Q 70 80, 82 76" strokeWidth="1.2" opacity="0.65" />
-                    {"\n\n    "}
-                    {/* MOUTH */}
-                    {"\n    "}
-                    <path d="M 62 90 Q 70 93, 78 90" strokeWidth="1.2" opacity="0.7" />
-                    {"\n\n  "}
-                  </g>
-                  {"\n\n  "}
-                  {/* EYES — two small filled dots, calm */}
-                  {"\n  "}
-                  <circle cx="62" cy="56" r="1.6" fill="var(--forest)" />
-                  {"\n  "}
-                  <circle cx="78" cy="56" r="1.6" fill="var(--forest)" />
-                  {"\n\n  "}
-                  {/* NOSTRILS — two small filled dots */}
-                  {"\n  "}
-                  <circle cx="64" cy="84" r="1.1" fill="var(--forest)" />
-                  {"\n  "}
-                  <circle cx="76" cy="84" r="1.1" fill="var(--forest)" />
-                  {"\n\n"}
-                </svg>
-              </span>
-              {"\n                "}
-            </span>
+                          </span>
             {"\n                "}
             <span className="brand__text">
               {"\n                    "}
