@@ -32,9 +32,9 @@ export default function Page() {
       {"\n    "}
     </nav>
     {"\n    "}
-    <div className="story-hero" data-reveal="">
+    <div className="story-hero" data-hero-enter="">
       {"\n      "}
-      <div className="story-hero__lockup">
+      <div className="story-hero__lockup" data-hero-enter="">
         {"\n        "}
         <p className="story-hero__quote">
           {"\n          “The cow that nourished us for years should never lose her worth when she stops giving milk”\n        "}

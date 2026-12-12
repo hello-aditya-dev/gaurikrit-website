@@ -34,7 +34,7 @@ export default function Page() {
       {"\n    "}
     </nav>
     {"\n    "}
-    <div className="why-hero__container" data-reveal="">
+    <div className="why-hero__container" data-hero-enter="">
       {"\n      "}
       <div className="why-hero__lockup">
         {"\n        "}

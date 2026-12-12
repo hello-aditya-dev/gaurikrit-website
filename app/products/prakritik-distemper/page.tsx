@@ -41,7 +41,7 @@ export default function Page() {
       {"\n    "}
     </nav>
     {"\n\n    "}
-    <div className="product-detail__hero" data-reveal="">
+    <div className="product-detail__hero" data-hero-enter="">
       {"\n      "}
       <div className="product-detail__info">
         {"\n        "}

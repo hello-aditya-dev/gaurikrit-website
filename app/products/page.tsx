@@ -38,7 +38,7 @@ export default function Page() {
     {"\n    "}
     <div className="products-hero__grid">
       {"\n      "}
-      <div className="products-hero__lockup" data-reveal="">
+      <div className="products-hero__lockup" data-hero-enter="">
         {"\n        "}
         <span className="eyebrow">
           <span className="products-hero__eyebrow-dot" aria-hidden="true">

@@ -35,6 +35,16 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   return (
     <html lang="en">
       <body className={`page-${pageClass}`}>
+        {/* V106: pre-paint animation gate. Runs before first paint, so
+            [data-reveal] content is never painted hidden and then jerked
+            into place. Skipped for prefers-reduced-motion (content simply
+            never hides). The 1.6s failsafe removes .anim if animations.js
+            never boots, so content can never stay stuck hidden. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var d=document.documentElement;d.classList.add('anim');setTimeout(function(){if(!d.classList.contains('reveal-ready'))d.classList.remove('anim')},1600)}}catch(e){}",
+          }}
+        />
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32" />
         <link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16" />

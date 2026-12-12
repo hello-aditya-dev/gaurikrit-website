@@ -36,7 +36,7 @@ export default function Page() {
       {"\n    "}
     </nav>
     {"\n    "}
-    <div className="sustain-hero__grid" data-reveal="">
+    <div className="sustain-hero__grid" data-hero-enter="">
       {"\n      "}
       <div>
         {"\n        "}

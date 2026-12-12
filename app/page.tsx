@@ -30,7 +30,7 @@ export default function Page() {
   {"\n  "}
   <div className="container">
     {"\n    "}
-    <div className="hero__grid">
+    <div className="hero__grid" data-hero-enter="">
       {"\n      "}
       <div className="hero__lockup">
         {"\n        "}
@@ -84,7 +84,7 @@ export default function Page() {
            dots, ArrowLeft/Right keyboard, swipe, prefers-reduced-motion aware
            (no autoplay, instant switching). See assets/js/hero-carousel.js. */}
       {"\n      "}
-      <div className="hero__visual" data-reveal="">
+      <div className="hero__visual">
         {"\n        "}
         <div className="hero-showcase" data-hero-carousel="" role="region" aria-roledescription="carousel" aria-label="Gaurikrit product showcase — four natural-resource directions" data-autoplay="5000" tabIndex={0}>
           {"\n          "}

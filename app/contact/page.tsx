@@ -46,7 +46,7 @@ export default async function Page({
       {"\n    "}
     </nav>
     {"\n    "}
-    <div className="contact-hero__container" data-reveal="">
+    <div className="contact-hero__container" data-hero-enter="">
       {"\n      "}
       <div className="contact-hero__lockup">
         {"\n        "}
