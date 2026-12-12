@@ -639,7 +639,7 @@ export default function Page() {
           <picture>
             <source type="image/avif" srcSet="/assets/images/ecosystem/flow-portfolio-640.avif 640w, /assets/images/ecosystem/flow-portfolio-960.avif 960w, /assets/images/ecosystem/flow-portfolio-1254.avif 1254w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
             <source type="image/webp" srcSet="/assets/images/ecosystem/flow-portfolio-640.webp 640w, /assets/images/ecosystem/flow-portfolio-960.webp 960w, /assets/images/ecosystem/flow-portfolio-1254.webp 1254w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            <img src="/assets/images/ecosystem/flow-portfolio-960.jpg" alt="Gaurikrit Biodegradable Product Showcase — Prakritik Paint and dhoop cups shown as " width="1254" height="1254" loading="lazy" decoding="async" />
+            <img src="/assets/images/ecosystem/flow-portfolio-960.jpg" alt="Gaurikrit Biodegradable Product Showcase — Prakritik Paint (eco-friendly cow-dung paint), Dhoop Cups, cow-dung logs and diyas, and biodegradable cups made from natural materials" width="1254" height="1254" loading="lazy" decoding="async" />
           </picture>
           {"\n        "}
         </figure>

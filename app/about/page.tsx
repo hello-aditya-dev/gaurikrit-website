@@ -313,7 +313,7 @@ export default function Page() {
         <picture>
           <source type="image/avif" srcSet="/assets/images/ecosystem/story-product-showcase-640.avif 640w, /assets/images/ecosystem/story-product-showcase-960.avif 960w, /assets/images/ecosystem/story-product-showcase-1024.avif 1024w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)" />
           <source type="image/webp" srcSet="/assets/images/ecosystem/story-product-showcase-640.webp 640w, /assets/images/ecosystem/story-product-showcase-960.webp 960w, /assets/images/ecosystem/story-product-showcase-1024.webp 1024w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)" />
-          <img loading="eager" src="/assets/images/ecosystem/story-product-showcase-960.jpg" alt="Gaurikrit showcase poster — Prakritik Paint (eco-friendly cow-dung paint), Dhoop Cups, cow-dung logs and diyas, and biodegradable cups made from natural materials" width="960" height="960" decoding="async" />
+          <img loading="eager" src="/assets/images/ecosystem/story-product-showcase-960.jpg" alt="Gaurikrit Biodegradable Product Showcase — Prakritik Paint (eco-friendly cow-dung paint), Dhoop Cups, cow-dung logs and diyas, and biodegradable cups made from natural materials" width="960" height="960" decoding="async" />
         </picture>
         {"\n        "}
         <figcaption>

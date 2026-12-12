@@ -837,3 +837,41 @@ No fabricated imagery. All masters remain untouched client originals.
   origin).
 
 No fabricated imagery. All masters remain untouched client originals.
+
+## V103 — About S3 + Home Stage 03 showcase re-derived from corrected client artwork (2026-12-12)
+
+- **Client instruction (launch-prep):** replace
+  `story-product-showcase-640.avif` (About S3) with the corrected
+  `Biodegradable Product Showcase.png` supplied in the 2026-12-12 OneDrive
+  pack (1254×1254 square, SHA-256 recorded below). This is the rendition the
+  client has been pointing at since the earlier "this is not the updated
+  image" feedback; it differs from the previously implemented
+  `GBP Futureline Products Showcase-3` conversion (brighter sky, extended
+  foliage, repositioned marigolds/logs/basket, cup moved right — same
+  composition, same products).
+- **Source original (archived byte-for-byte):**
+  `source-assets/client-originals/2026-12-12-update/Biodegradable Product Showcase.png`
+  — 1254×1254, 2,323,608 bytes,
+  SHA-256 `58540b2f4c1412643939274674983d9fc901c8908eac3a8fa3d4080b25cce51f`.
+- **Derivation:** `scripts/derive_v103_showcase.py` (working-scripts copy;
+  repo keeps the ladder only) — native 1:1 aspect, no crop, no upscaling.
+  Both usage stems re-derived at the same srcset widths:
+  - `story-product-showcase` → 640×640 / 960×960 / 1024×1024 (avif/webp/jpg)
+  - `flow-portfolio` (Home Stage 03, same artwork) → 640×640 / 960×960 /
+    1254×1254 (avif/webp/jpg)
+  Filenames and srcset widths unchanged; intermediate rungs archived under
+  `source-assets/client-derived/2026-12-12-v103-showcase/`.
+- **Alt text corrected:** the Home Stage 03 `alt` ended with a truncated
+  fragment ("…shown as "); both usage sites now share one complete alt
+  ("Gaurikrit Biodegradable Product Showcase — Prakritik Paint (eco-friendly
+  cow-dung paint), Dhoop Cups, cow-dung logs and diyas, and biodegradable
+  cups made from natural materials") — the artwork content is unchanged
+  (paint bucket, dhoop-cup box, logs, diyas, biodegradable cup), so the
+  description stays factual.
+- **Story copy check:** the revised `GBP Story1.1.docx` (2026-12-12,
+  archived) matches the copy already published on Our Story — the wording
+  revisions (millions-of-trees framing, "essential ecological benefits",
+  "Cow-Dung Logs" naming) were applied in earlier passes. No copy change
+  needed.
+
+No fabricated imagery. All masters remain untouched client originals.
