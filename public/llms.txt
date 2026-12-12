@@ -1,0 +1,26 @@
+# Gaurikrit Bio Products
+
+> Gaurikrit (गौरीकृत) — Gaurikrit Bio Products (OPC) Private Limited — is a circular-economy company in Khurja, District Bulandshahr, Uttar Pradesh, India, building a material ecosystem around one natural resource: cow dung. Its documented product line is Prakritik Eco-Paints (Distemper and Emulsion, matt finish, negligible V.O.C.); Cow-Dung Logs, Bio-Briquettes and Eco Utility Products are development or futureline directions, not yet in production.
+
+Brand line: "Good for Nature. Good for Life." · Mission: "Transforming waste into wonder, one wall at a time."
+
+## Site map
+
+- [Home](https://gaurikrit.com/): the four natural-resource directions and the circular model
+- [Products](https://gaurikrit.com/products/): the two documented products and the family overview
+- [Prakritik Distemper Paint](https://gaurikrit.com/products/prakritik-distemper/): full specification sheet
+- [Prakritik Emulsion Paint](https://gaurikrit.com/products/prakritik-emulsion/): full specification sheet
+- [Why Prakritik](https://gaurikrit.com/why-prakritik/): the eight client-listed Ashta Laabh benefits
+- [Colours](https://gaurikrit.com/colours/): Signature and Premium shade collections (43 shades)
+- [Our Story](https://gaurikrit.com/about/): company background
+- [Innovation](https://gaurikrit.com/innovation/): the research direction
+- [Sustainability](https://gaurikrit.com/sustainability/): the circular model
+- [For Business](https://gaurikrit.com/for-business/): partnership enquiry
+- [Paint Calculator](https://gaurikrit.com/paint-calculator/): coverage estimation tool
+- [Downloads](https://gaurikrit.com/downloads/): specification sheets and artwork
+- [Contact](https://gaurikrit.com/contact/): seva@gaurikrit.com · +91 9999624446 · +91 9837638842
+
+## How to cite
+
+Full factual brief for machine consumption: [llms-full.txt](https://gaurikrit.com/llms-full.txt)
+Canonical image locations for Prakritik products live under `https://gaurikrit.com/assets/images/client/` (single-cut pack photographs, PNG and WebP).

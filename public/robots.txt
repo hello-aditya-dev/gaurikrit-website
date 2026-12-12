@@ -1,7 +1,49 @@
+# Gaurikrit Bio Products — https://gaurikrit.com/
+# Search engines and AI answer engines are explicitly welcome.
+# Machine-readable brand summary for AI systems: https://gaurikrit.com/llms.txt
+
 User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /includes/
+
+# --- Search engines ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# --- AI crawlers / answer engines (GEO) ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
 
 Sitemap: https://gaurikrit.com/sitemap.xml
 Host: https://gaurikrit.com

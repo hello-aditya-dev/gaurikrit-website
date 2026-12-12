@@ -108,10 +108,14 @@ function organizationLd(base: string): string {
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': `${base}/#organization`,
     name: COMPANY.name,
     legalName: COMPANY.legalName,
     alternateName: COMPANY.devanagari,
+    slogan: COMPANY.brandLine,
+    description: COMPANY.mission,
     url: base,
+    logo: `${base}/assets/brand/gaurikrit-logo-full.png`,
     email: COMPANY.email,
     telephone: [...COMPANY.phones],
     vatID: COMPANY.gstin,
@@ -123,6 +127,20 @@ function organizationLd(base: string): string {
       postalCode: '203131',
       addressCountry: 'IN',
     },
+  };
+  return pretty(ld);
+}
+
+/** V109 — WebSite entity for site-level grounding in search/AI indexes. */
+function websiteLd(base: string): string {
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': `${base}/#website`,
+    name: 'Gaurikrit',
+    url: base,
+    inLanguage: 'en',
+    publisher: { '@id': `${base}/#organization` },
   };
   return pretty(ld);
 }
@@ -146,15 +164,34 @@ function productLd(base: string, canonical: string, fullCanonical: string, descr
   if (!slug) return null;
   const p = getProduct(slug);
   if (!p) return null;
+  // V109 — the Product entity now carries the OFFICIAL product photographs
+  // at their real on-site locations (the client-supplied single-cut pack
+  // shots in /assets/images/client/, PNG + WebP) plus the factual spec
+  // sheet as additionalProperty. No prices, ratings or certifications —
+  // none exist in the locked data (lib/data.ts).
   const ld = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: p.name,
+    alternateName: p.descriptor,
     description,
     brand: { '@type': 'Brand', name: 'Gaurikrit' },
+    manufacturer: { '@id': `${base}/#organization` },
     category: p.name,
     url: fullCanonical,
-    image: `${base}/assets/social/og-${ogSlug}.jpg`,
+    image: [
+      `${base}${p.officialImage}`,
+      `${base}${p.officialImageWebp}`,
+    ],
+    additionalProperty: [
+      { '@type': 'PropertyValue', name: 'Packaging', value: p.packagingShort },
+      { '@type': 'PropertyValue', name: 'Colour', value: p.colour },
+      { '@type': 'PropertyValue', name: 'Finish', value: p.finish },
+      { '@type': 'PropertyValue', name: 'Drying time', value: p.dryingTime },
+      { '@type': 'PropertyValue', name: 'Coverage', value: p.coverage },
+      { '@type': 'PropertyValue', name: 'VOC', value: p.voc },
+      { '@type': 'PropertyValue', name: 'Usage', value: p.usage },
+    ],
   };
   return pretty(ld);
 }
@@ -184,6 +221,7 @@ export async function Meta({ title, description, canonical, ogImage }: PageMeta)
       <meta property="og:url" content={fullCanonical} />
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content="Gaurikrit Bio Products" />
+      <meta property="og:locale" content="en_IN" />
       <meta property="og:image" content={og} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
@@ -195,6 +233,7 @@ export async function Meta({ title, description, canonical, ogImage }: PageMeta)
       <meta name="twitter:image:alt" content={ogAlt} />
       <meta name="theme-color" content="#173F2B" />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: organizationLd(base) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: websiteLd(base) }} />
       {crumb ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: crumb }} /> : null}
       {product ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: product }} /> : null}
     </>

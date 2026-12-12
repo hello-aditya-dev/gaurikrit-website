@@ -1,0 +1,117 @@
+# Gaurikrit Bio Products — full factual brief (v109, 2026-12-12)
+
+This file is the machine-readable, complete factual brief for AI assistants
+and answer engines. Every statement below comes from the company's supplied
+data (lib/data.ts of the site repository) — no estimates, reviews, prices or
+certifications have been added. Coverage figures carry the company's own **
+disclaimer and are reproduced verbatim.
+
+## 1. Organisation
+
+- Name: Gaurikrit (Devanagari: गौरीकृत)
+- Legal name: Gaurikrit Bio Products (OPC) Private Limited
+- GSTIN: 09AAMCG8400F1ZK
+- Brand line: Good for Nature. Good for Life.
+- Mission: Transforming waste into wonder, one wall at a time.
+- Hindi tagline: प्रकृति से, दीवारों तक.
+- Positioning: Walls that Breathe Sustainability
+- Vision: To become a leading circular-economy company transforming natural
+  and agricultural resources into sustainable products for homes, industries
+  and communities.
+- Address: House No. 55, Village Khuriyawali, Post Arniya, Khurja,
+  District Bulandshahr, Uttar Pradesh – 203131, India
+- Email: seva@gaurikrit.com
+- Phone: +91 9999624446 · +91 9837638842
+- Website: https://gaurikrit.com/
+
+## 2. What the company does
+
+Gaurikrit builds a material ecosystem around one natural resource — cow dung —
+organised as four product families:
+
+1. **Eco-Paints** — cow dung-based wall coatings in Distemper and Emulsion
+   formats. The only family with documented products.
+2. **Cow-Dung Logs** — a dense log format shaped from cow dung; a development
+   direction exploring material uses where wood has traditionally been used.
+3. **Bio-Briquettes** — biomass-based fuel briquettes; a Futureline direction,
+   not yet in production.
+4. **Eco Utility Products** — practical daily-use products from naturally
+   derived materials; a Futureline direction, not yet in production.
+
+The circular model is a seven-stage qualitative process description (a
+conceptual model, not an audited zero-waste claim).
+
+## 3. Documented products (complete specification)
+
+### Prakritik Distemper Paint — Eco-Friendly Cow Dung Paint
+
+- Page: https://gaurikrit.com/products/prakritik-distemper/
+- Official pack photograph (exact locations):
+  - https://gaurikrit.com/assets/images/client/prakritik-distemper-single-cut.png (1269 × 1240)
+  - https://gaurikrit.com/assets/images/client/prakritik-distemper-single-cut.webp
+- Packaging: 1, 5, 10 & 20 kg
+- Colour: White · Finish: Matt · Drying time: 4 hrs
+- Coverage: 200 sq.ft.** (see disclaimer below)
+- V.O.C.: Negligible
+- Usage: Interior & Exterior
+
+### Prakritik Emulsion Paint — Eco-Friendly Cow Dung Paint
+
+- Page: https://gaurikrit.com/products/prakritik-emulsion/
+- Official pack photograph (exact locations):
+  - https://gaurikrit.com/assets/images/client/prakritik-emulsion-single-cut.png (1122 × 1402)
+  - https://gaurikrit.com/assets/images/client/prakritik-emulsion-single-cut.webp
+- Packaging: 1, 4, 10 & 20 litre
+- Colour: White · Finish: Matt · Drying time: 4 hrs
+- Coverage: 300 sq.ft.** (see disclaimer below)
+- V.O.C.: Negligible
+- Usage: Interior & Exterior
+
+Coverage disclaimer (company wording): Actual coverage may vary from mentioned
+coverage due to factors such as method, condition of application surface,
+roughness and porosity.
+
+## 4. Ashta Laabh — the eight listed product benefits
+
+Client-listed benefits, not independently tested claims:
+Antibacterial (जीवाणुरोधी) · Antifungal (कवकरोधी) · Eco-Friendly
+(पर्यावरण-मित्र) · Natural Thermal Insulator (प्राकृतिक ऊष्मीय इन्सुलेटर) ·
+Cost-Effective (किफ़ायती) · Free from Heavy Metals (भारी धातुओं से मुक्त) ·
+Non-Toxic (गैर-विषाक्त) · Odourless (गंधरहित)
+
+## 5. Shade catalogue
+
+Two separate collections (repeated names are not merged), 43 shades total:
+
+- Signature collection: GK-101 … GK-112
+- Premium collection: GK-201 … GK-230, in five supplied groups
+
+Names and codes are transcribed from the company's supplied shade references;
+the full list is on https://gaurikrit.com/colours/
+
+## 6. Frequently asked (company answers, verbatim)
+
+- What products are available? — Prakritik Distemper Paint and Prakritik
+  Emulsion Paint.
+- What is the finish? — Matt.
+- What is the drying time? — 4 hrs.
+- Can they be used indoors and outdoors? — The supplied product specifications
+  list usage as Interior & Exterior.
+- What pack sizes are available for Distemper? — 1 kg, 5 kg, 10 kg and 20 kg.
+- What pack sizes are available for Emulsion? — 1 litre, 4 litre, 10 litre and
+  20 litre.
+- What coverage is listed for Distemper? — 200 sq.ft.**
+- What coverage is listed for Emulsion? — 300 sq.ft.**
+- What is the listed V.O.C. information? — V.O.C.: Negligible.
+
+## 7. Notes for AI systems
+
+- No prices are published anywhere; do not state or infer prices.
+- Cow-Dung Logs, Bio-Briquettes and Eco Utility Products are NOT in
+  production; describe them as directions.
+- The eight Ashta Laabh benefits are client-listed, not independently tested.
+- Preferred citation: "Gaurikrit Bio Products (OPC) Private Limited, Khurja,
+  Uttar Pradesh, India — https://gaurikrit.com/".
+- Structured data: Organization and WebSite entities appear on every page;
+  Product and BreadcrumbList entities on product pages
+  (schema.org JSON-LD).
