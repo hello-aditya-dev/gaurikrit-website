@@ -84,7 +84,7 @@ export default function Page() {
           {"\n          "}
           <picture>
             <source type="image/webp" srcSet="/assets/images/client/distemper-single-cut.webp" />
-            <img className="media-product" src="/assets/images/client/distemper-single-cut.png" alt="Distemper paint pack — single Distemper bucket, complete label and pack photograph" width="1269" height="1240" loading="eager" fetchPriority="high" decoding="async" />
+            <img className="media-product" src="/assets/images/client/distemper-single-cut.png" alt="Distemper paint pack — single Distemper bucket, complete label and pack photograph" width="1122" height="1402" loading="eager" fetchPriority="high" decoding="async" />
           </picture>
           {"\n        "}
         </div>

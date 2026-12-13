@@ -196,7 +196,7 @@ export default function Page() {
             {"\n            "}
             <source type="image/webp" srcSet="/assets/images/client/distemper-single-cut.webp" />
             {"\n            "}
-            <img className="chapter-product chapter-product--distemper" src="/assets/images/client/distemper-single-cut.png" alt="Distemper Paint paint pack" width="1269" height="1240" loading="lazy" decoding="async" />
+            <img className="chapter-product chapter-product--distemper" src="/assets/images/client/distemper-single-cut.png" alt="Distemper Paint paint pack" width="1122" height="1402" loading="lazy" decoding="async" />
             {"\n          "}
           </picture>
           {"\n        "}

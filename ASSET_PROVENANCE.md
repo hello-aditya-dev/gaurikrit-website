@@ -891,3 +891,34 @@ No fabricated imagery. All masters remain untouched client originals.
   needed.
 
 No fabricated imagery. All masters remain untouched client originals.
+
+## V123 — distemper single cutout replaced with client upload (2026-12-13)
+
+The client supplied a new Prakritik Paint bucket render (WhatsApp/web
+upload, `pasted_image_1797169496067.png`) and instructed that it replace
+the distemper single-bucket cutout on main.
+
+- **Source original (archived byte-for-byte):**
+  `source-assets/client-originals/2026-12-13-update/Prakritik Paint Bucket client upload.png`
+  — 1122×1402, RGBA, 1,248,774 bytes,
+  SHA-256 `3b1f19e12402b3b7802e99e2caeae833ad44c406689e60441c5a5f18f3c00fc1`.
+- **Usage stems replaced in place, filenames unchanged:**
+  - `client/distemper-single-cut.png` — the client master copied verbatim
+    (was the 1269×1240 GBP Paint Bucket-4 render)
+  - `client/distemper-single-cut.webp` — re-encoded from the same master
+    at quality 95, full resolution (213,830 bytes); over-white mean diff
+    vs the PNG 0.797/255 (V122 tolerance ≤1.5/255)
+- **Intrinsic-size references updated** (1269×1240 → 1122×1402):
+  `app/products/page.tsx` (chapter `<img>` width/height),
+  `app/products/distemper/page.tsx` (hero `<img>` width/height),
+  `lib/data.ts` (distemper `officialImageW/H`),
+  `public/llms-full.txt` (asset list). Layout is safe: both usage panels
+  absolute-fill + `object-fit: contain` (app.css §14, V119), so the new
+  4:5 portrait aspect renders uncropped.
+- **Observation recorded:** the uploaded render is the EMULSION-labelled
+  yellow bucket artwork — pixel-near-identical to the current
+  `emulsion-single-cut.png` master (mean channel diff 2.15/255 over the
+  same 1122×1402 canvas, identical alpha silhouette). The client named
+  the distemper asset explicitly, so it was applied there as instructed.
+
+No fabricated imagery. All masters remain untouched client originals.
