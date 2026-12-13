@@ -55,15 +55,6 @@ export default function Page() {
           </picture>
           {"\n        "}
         </div>
-        {"\n        "}
-        <div className="product-detail__strip" aria-hidden="true">
-          {"\n          "}
-          <picture>
-            <source type="image/webp" srcSet="/assets/editorial/exterior-finish-study.webp" />
-            <img className="media-strip" src="/assets/editorial/exterior-finish-study.jpg" alt="" width="1344" height="768" loading="lazy" decoding="async" />
-          </picture>
-          {"\n        "}
-        </div>
         {"\n      "}
       </figure>
       {"\n\n      "}
