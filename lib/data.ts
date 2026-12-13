@@ -77,7 +77,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'distemper',
     slug: 'distemper',
-    name: 'Gaurikrit Distemper Paint',
+    name: 'Distemper Paint',
     descriptor: 'Eco-Friendly Cow Dung Paint',
     packaging: ['1 kg', '5 kg', '10 kg', '20 kg'],
     packagingShort: '1, 5, 10 & 20 kg',
@@ -98,7 +98,7 @@ export const PRODUCTS: Product[] = [
   {
     id: 'emulsion',
     slug: 'emulsion',
-    name: 'Gaurikrit Emulsion Paint',
+    name: 'Emulsion Paint',
     descriptor: 'Eco-Friendly Cow Dung Paint',
     packaging: ['1 litre', '4 litre', '10 litre', '20 litre'],
     packagingShort: '1, 4, 10 & 20 litre',

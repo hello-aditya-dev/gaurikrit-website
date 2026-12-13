@@ -36,7 +36,7 @@ export default function Page() {
       </span>
       {"\n      "}
       <span>
-        Gaurikrit Distemper
+        Distemper
       </span>
       {"\n    "}
     </nav>
@@ -50,7 +50,7 @@ export default function Page() {
         </span>
         {"\n        "}
         <h1 className="product-detail__name" id="distemper-title">
-          Gaurikrit Distemper Paint
+          Distemper Paint
         </h1>
         {"\n        "}
         <p className="product-detail__descriptor">
@@ -58,7 +58,7 @@ export default function Page() {
         </p>
         {"\n        "}
         <p className="distemper-hero__body">
-          {"\n          The distemper format of the Gaurikrit Eco-Paint family — supplied in\n          1, 5, 10 & 20 kg packs, with a listed coverage of\n          200 sq.ft..\n        "}
+          {"\n          The distemper format of the Eco-Paint family — supplied in\n          1, 5, 10 & 20 kg packs, with a listed coverage of\n          200 sq.ft..\n        "}
         </p>
         {"\n        "}
         <div className="distemper-hero__cta-row">
@@ -84,7 +84,7 @@ export default function Page() {
           {"\n          "}
           <picture>
             <source type="image/webp" srcSet="/assets/images/client/distemper-single-cut.webp" />
-            <img className="media-product" src="/assets/images/client/distemper-single-cut.png" alt="Gaurikrit Distemper paint pack — single Distemper bucket, complete label and pack photograph" width="1269" height="1240" loading="eager" fetchPriority="high" decoding="async" />
+            <img className="media-product" src="/assets/images/client/distemper-single-cut.png" alt="Distemper paint pack — single Distemper bucket, complete label and pack photograph" width="1269" height="1240" loading="eager" fetchPriority="high" decoding="async" />
           </picture>
           {"\n        "}
         </div>
@@ -315,7 +315,7 @@ export default function Page() {
       </span>
       {"\n      "}
       <a className="spec-plan__link" href="/paint-calculator/?paint=distemper">
-        {"\n        Open the paint calculator, pre-set for Gaurikrit Distemper\n        "}
+        {"\n        Open the paint calculator, pre-set for Distemper\n        "}
         <span className="spec-plan__arrow" aria-hidden="true">
           →
         </span>
@@ -360,11 +360,11 @@ export default function Page() {
       </span>
       {"\n      "}
       <h2 className="section-heading__title" id="distemper-ashta-title">
-        Eight benefits of Gaurikrit Eco-Paint
+        Eight benefits of Eco-Paint
       </h2>
       {"\n      "}
       <p className="section-heading__desc">
-        {"\n        Benefits as listed in the Gaurikrit Eco-Paint brochure.\n      "}
+        {"\n        Benefits as listed in the Eco-Paint brochure.\n      "}
       </p>
       {"\n    "}
     </div>
@@ -522,7 +522,7 @@ export default function Page() {
           </span>
           {"\n          "}
           <h2 className="distemper-cta__title" id="cross-title">
-            Gaurikrit Emulsion
+            Emulsion
           </h2>
           {"\n          "}
           <p className="distemper-cta__body">

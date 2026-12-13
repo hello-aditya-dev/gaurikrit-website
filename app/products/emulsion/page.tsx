@@ -36,7 +36,7 @@ export default function Page() {
       </span>
       {"\n      "}
       <span>
-        Gaurikrit Emulsion
+        Emulsion
       </span>
       {"\n    "}
     </nav>
@@ -51,7 +51,7 @@ export default function Page() {
           {"\n          "}
           <picture>
             <source type="image/webp" srcSet="/assets/images/client/emulsion-single-cut.webp" />
-            <img className="media-product" src="/assets/images/client/emulsion-single-cut.png" alt="Gaurikrit Emulsion paint pack — a clean single Emulsion bucket from the Gaurikrit Eco-Paint range" width="1122" height="1402" loading="eager" fetchPriority="high" decoding="async" />
+            <img className="media-product" src="/assets/images/client/emulsion-single-cut.png" alt="Emulsion paint pack — a clean single Emulsion bucket from the Eco-Paint range" width="1122" height="1402" loading="eager" fetchPriority="high" decoding="async" />
           </picture>
           {"\n        "}
         </div>
@@ -74,7 +74,7 @@ export default function Page() {
         </span>
         {"\n        "}
         <h1 className="product-detail__name" id="emulsion-title">
-          Gaurikrit Emulsion Paint
+          Emulsion Paint
         </h1>
         {"\n        "}
         <p className="product-detail__descriptor">
@@ -82,7 +82,7 @@ export default function Page() {
         </p>
         {"\n        "}
         <p className="emulsion-hero__body">
-          {"\n          The emulsion format of the Gaurikrit Eco-Paint family — supplied in\n          1, 4, 10 & 20 litre packs, with a listed coverage of\n          300 sq.ft..\n        "}
+          {"\n          The emulsion format of the Eco-Paint family — supplied in\n          1, 4, 10 & 20 litre packs, with a listed coverage of\n          300 sq.ft..\n        "}
         </p>
         {"\n        "}
         <div className="emulsion-hero__cta-row">
@@ -314,7 +314,7 @@ export default function Page() {
       </span>
       {"\n      "}
       <a className="spec-plan__link" href="/paint-calculator/?paint=emulsion">
-        {"\n        Open the paint calculator, pre-set for Gaurikrit Emulsion\n        "}
+        {"\n        Open the paint calculator, pre-set for Emulsion\n        "}
         <span className="spec-plan__arrow" aria-hidden="true">
           →
         </span>
@@ -359,11 +359,11 @@ export default function Page() {
       </span>
       {"\n      "}
       <h2 className="section-heading__title" id="emulsion-ashta-title">
-        Eight benefits of Gaurikrit Eco-Paint
+        Eight benefits of Eco-Paint
       </h2>
       {"\n      "}
       <p className="section-heading__desc">
-        {"\n        Benefits as listed in the Gaurikrit Eco-Paint brochure.\n      "}
+        {"\n        Benefits as listed in the Eco-Paint brochure.\n      "}
       </p>
       {"\n    "}
     </div>
@@ -521,7 +521,7 @@ export default function Page() {
           </span>
           {"\n          "}
           <h2 className="emulsion-cta__title" id="cross-title">
-            Gaurikrit Distemper
+            Distemper
           </h2>
           {"\n          "}
           <p className="emulsion-cta__body">

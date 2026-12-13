@@ -79,8 +79,8 @@ const OG_NAMES: Record<string, string> = {
 /** Breadcrumb name per canonical route — duplicate-key last-wins, as rendered. */
 const CRUMB_NAMES: Record<string, string> = {
   '/products/': 'Products',
-  '/products/distemper/': 'Gaurikrit Distemper Paint',
-  '/products/emulsion/': 'Gaurikrit Emulsion Paint',
+  '/products/distemper/': 'Distemper Paint',
+  '/products/emulsion/': 'Emulsion Paint',
   '/why-eco-paint/': 'Why Gaurikrit',
   '/about/': 'Our Story',
   '/sustainability/': 'Innovation',
@@ -183,7 +183,7 @@ function productLd(base: string, canonical: string, fullCanonical: string, descr
     name: p.name,
     alternateName: p.descriptor,
     description,
-    brand: { '@type': 'Brand', name: 'Gaurikrit' },
+    brand: { '@type': 'Brand', name: 'Eco-Paint' },
     manufacturer: { '@id': `${base}/#organization` },
     category: p.name,
     url: fullCanonical,
