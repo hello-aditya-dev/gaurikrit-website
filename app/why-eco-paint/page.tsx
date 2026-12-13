@@ -59,8 +59,8 @@ export default function Page() {
       <div className="why-hero__art">
         {"\n        "}
         <picture>
-          <source type="image/avif" srcSet="/assets/images/ecosystem/real-wall-pearl-640.avif 640w, /assets/images/ecosystem/real-wall-pearl-960.avif 960w, /assets/images/ecosystem/real-wall-pearl-1280.avif 1280w, /assets/images/ecosystem/real-wall-pearl-1600.avif 1600w" sizes="(min-width: 1024px) 50vw, calc(100vw - 2.5rem)" />
-          <source type="image/webp" srcSet="/assets/images/ecosystem/real-wall-pearl-640.webp 640w, /assets/images/ecosystem/real-wall-pearl-960.webp 960w, /assets/images/ecosystem/real-wall-pearl-1280.webp 1280w, /assets/images/ecosystem/real-wall-pearl-1600.webp 1600w" sizes="(min-width: 1024px) 50vw, calc(100vw - 2.5rem)" />
+          <source type="image/avif" srcSet="/assets/images/ecosystem/real-wall-pearl-640.avif 640w, /assets/images/ecosystem/real-wall-pearl-960.avif 960w, /assets/images/ecosystem/real-wall-pearl-1280.avif 1280w, /assets/images/ecosystem/real-wall-pearl-1672.avif 1672w" sizes="(min-width: 1024px) 50vw, calc(100vw - 2.5rem)" />
+          <source type="image/webp" srcSet="/assets/images/ecosystem/real-wall-pearl-640.webp 640w, /assets/images/ecosystem/real-wall-pearl-960.webp 960w, /assets/images/ecosystem/real-wall-pearl-1280.webp 1280w, /assets/images/ecosystem/real-wall-pearl-1672.webp 1672w" sizes="(min-width: 1024px) 50vw, calc(100vw - 2.5rem)" />
           <img className="why-hero__img" loading="eager" fetchPriority="high" src="/assets/images/ecosystem/real-wall-pearl-1280.jpg" alt={"A freshly painted wall in warm cream — Gaurikrit Eco-Paint's natural matte finish"} width="1280" height="800" decoding="async" />
         </picture>
         {"\n      "}
@@ -271,8 +271,8 @@ export default function Page() {
       <div className="why-material-sample">
         {"\n        "}
         <picture>
-          <source type="image/avif" srcSet="/assets/images/ecosystem/real-wall-forest-640.avif 640w, /assets/images/ecosystem/real-wall-forest-960.avif 960w, /assets/images/ecosystem/real-wall-forest-1280.avif 1280w, /assets/images/ecosystem/real-wall-forest-1600.avif 1600w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)" />
-          <source type="image/webp" srcSet="/assets/images/ecosystem/real-wall-forest-640.webp 640w, /assets/images/ecosystem/real-wall-forest-960.webp 960w, /assets/images/ecosystem/real-wall-forest-1280.webp 1280w, /assets/images/ecosystem/real-wall-forest-1600.webp 1600w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)" />
+          <source type="image/avif" srcSet="/assets/images/ecosystem/real-wall-forest-640.avif 640w, /assets/images/ecosystem/real-wall-forest-960.avif 960w, /assets/images/ecosystem/real-wall-forest-1280.avif 1280w, /assets/images/ecosystem/real-wall-forest-1672.avif 1672w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)" />
+          <source type="image/webp" srcSet="/assets/images/ecosystem/real-wall-forest-640.webp 640w, /assets/images/ecosystem/real-wall-forest-960.webp 960w, /assets/images/ecosystem/real-wall-forest-1280.webp 1280w, /assets/images/ecosystem/real-wall-forest-1672.webp 1672w" sizes="(min-width: 1024px) 45vw, calc(100vw - 2.5rem)" />
           <img className="editorial-image" src="/assets/images/ecosystem/real-wall-forest-1280.jpg" alt={"A freshly painted wall in forest green — Gaurikrit Eco-Paint's natural matte finish"} width="1280" height="800" loading="lazy" decoding="async" />
         </picture>
         {"\n      "}
@@ -428,8 +428,8 @@ export default function Page() {
         <figure className="material-step__figure">
           {"\n          "}
           <picture>
-            <source type="image/avif" srcSet="/assets/images/ecosystem/real-wall-neem-640.avif 640w, /assets/images/ecosystem/real-wall-neem-960.avif 960w, /assets/images/ecosystem/real-wall-neem-1280.avif 1280w, /assets/images/ecosystem/real-wall-neem-1600.avif 1600w" sizes="(min-width: 1024px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            <source type="image/webp" srcSet="/assets/images/ecosystem/real-wall-neem-640.webp 640w, /assets/images/ecosystem/real-wall-neem-960.webp 960w, /assets/images/ecosystem/real-wall-neem-1280.webp 1280w, /assets/images/ecosystem/real-wall-neem-1600.webp 1600w" sizes="(min-width: 1024px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
+            <source type="image/avif" srcSet="/assets/images/ecosystem/real-wall-neem-640.avif 640w, /assets/images/ecosystem/real-wall-neem-960.avif 960w, /assets/images/ecosystem/real-wall-neem-1280.avif 1280w, /assets/images/ecosystem/real-wall-neem-1672.avif 1672w" sizes="(min-width: 1024px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
+            <source type="image/webp" srcSet="/assets/images/ecosystem/real-wall-neem-640.webp 640w, /assets/images/ecosystem/real-wall-neem-960.webp 960w, /assets/images/ecosystem/real-wall-neem-1280.webp 1280w, /assets/images/ecosystem/real-wall-neem-1672.webp 1672w" sizes="(min-width: 1024px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
             <img className="editorial-image" src="/assets/images/ecosystem/real-wall-neem-1280.jpg" alt={"A freshly painted wall in leaf green — Gaurikrit Eco-Paint's natural matte finish"} width="1280" height="800" loading="lazy" decoding="async" />
           </picture>
           {"\n        "}
