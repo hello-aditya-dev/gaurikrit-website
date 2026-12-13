@@ -171,7 +171,7 @@ export default function SiteHeader() {
             {"\n                      "}
             <div className="mobile-menu__sub">
               {"\n                          "}
-              <a href="/products/" className="mobile-menu__sub-link">
+              <a href="/products/" className="mobile-menu__sub-link mobile-menu__sub-link--strong">
                 Product Ecosystem
               </a>
               {"\n                          "}

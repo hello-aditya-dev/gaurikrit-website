@@ -4593,29 +4593,57 @@ p, li, dd, blockquote { text-wrap: pretty; }
   .nav-menu { display: none !important; }
 }
 
-/* 48.2 Mobile menu — the Products sub-group (§54). */
+/* 48.2 Mobile menu — the Products sub-group (§54).
+   V121: the flat link wall read as clutter between Products and
+   Sustainability. Grouped into an inset limewash panel with a real
+   hierarchy (strong ecosystem link, Eco-Paints label, rail for the two
+   paints) and 44px touch targets. */
 .mobile-menu__sub {
-  padding: 0.25rem 1.375rem 0.875rem 2.375rem;
+  margin: 0.25rem 0.5rem 0.875rem;
+  padding: 0.625rem 1rem 0.75rem;
+  background: var(--limewash);
+  border-radius: var(--r-card);
   display: flex; flex-direction: column; gap: 0.125rem;
 }
 .mobile-menu__sub-link {
-  padding: 0.4375rem 0; font-size: 0.9375rem; color: var(--fg-muted);
-  line-height: 1.3;
+  display: flex; align-items: center;
+  min-height: 2.75rem;
+  padding: 0.375rem 0.5rem;
+  font-size: 0.9375rem; color: var(--fg);
+  line-height: 1.3; border-radius: 0.375rem;
+  transition: color var(--dur), background var(--dur);
 }
 .mobile-menu__sub-link::before {
-  content: ""; display: inline-block; width: 0.375rem; height: 1px;
-  background: var(--haldi); margin-right: 0.5rem; vertical-align: middle;
+  content: ""; width: 0.375rem; height: 1px; flex-shrink: 0;
+  background: var(--haldi); margin-right: 0.625rem;
 }
-.mobile-menu__sub-link:hover, .mobile-menu__sub-link:active { color: var(--forest); }
-/* V112 §48.5: mobile mirrors the dropdown — the paint formats sit one level
-   under the Eco-Paints entry. */
-.mobile-menu__sub-link--group { color: var(--forest); font-weight: 600; }
+.mobile-menu__sub-link:hover, .mobile-menu__sub-link:active {
+  color: var(--forest); background: var(--paper);
+}
+/* the group's primary destination gets desktop's --strong treatment */
+.mobile-menu__sub-link--strong { color: var(--forest); font-weight: 600; }
+.mobile-menu__sub-link--strong::after {
+  content: "→"; margin-left: auto; padding-left: 0.75rem;
+  color: var(--primary); font-size: 1rem;
+}
+/* Eco-Paints reads as a label, not another item: no dash, small caps */
+.mobile-menu__sub-link--group {
+  margin-top: 0.375rem;
+  border-top: 1px solid var(--border);
+  color: var(--forest); font-weight: 600;
+  font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em;
+}
+.mobile-menu__sub-link--group::before { display: none; }
+.mobile-menu__sub-link--group:hover,
+.mobile-menu__sub-link--group:active { background: transparent; color: var(--forest); }
+/* V112 §48.5: the paint formats sit one level under the Eco-Paints entry —
+   V121: rail in the accent colour, targets ≥40px tall */
 .mobile-menu__sub-sub {
-  margin: 0 0 0.125rem 1.25rem; padding-left: 0.75rem;
-  border-left: 2px solid var(--border);
+  margin: 0 0 0.125rem 0.5rem; padding-left: 0.75rem;
+  border-left: 2px solid var(--haldi);
   display: flex; flex-direction: column; gap: 0.125rem;
 }
-.mobile-menu__sub-link--nested { font-size: 0.875rem; padding-top: 0.3125rem; padding-bottom: 0.3125rem; }
+.mobile-menu__sub-link--nested { font-size: 0.875rem; min-height: 2.5rem; color: var(--fg-muted); }
 
 /* 48.4 Documented Eco-Paint family (home §39.05) — the proven outcome:
        real pair photography, the two documented formats, colour + tool
