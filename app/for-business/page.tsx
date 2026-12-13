@@ -7,7 +7,11 @@ import { Meta } from '@/lib/seo';
 import { PAGE_META } from '@/lib/pagemeta';
 
 export default async function Page() {
-  const token = (await cookies()).get('gk_csrf')?.value ?? '';
+  // V114: static-export preview prerenders this page — cookies() would block
+  // it. The form cannot POST on GitHub Pages anyway; production unchanged.
+  const token = process.env.NEXT_OUTPUT_EXPORT
+    ? ''
+    : ((await cookies()).get('gk_csrf')?.value ?? '');
   return (
     <>
       <Meta {...PAGE_META.forBusiness} />

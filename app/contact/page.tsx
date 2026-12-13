@@ -13,11 +13,19 @@ export default async function Page({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const params = await searchParams;
+  // V114: static-export preview build prerenders this page — searchParams
+  // and cookies() would block it. Interest preselect and the CSRF token are
+  // server-only conveniences (the form cannot POST on GitHub Pages anyway);
+  // production behaviour is unchanged.
+  const params: Record<string, string | string[] | undefined> = process.env.NEXT_OUTPUT_EXPORT
+    ? {}
+    : await searchParams;
   const interestParam = typeof params.interest === 'string' ? params.interest : '';
   const selectedInterest =
     interestParam !== '' && interestParam in INTEREST_OPTIONS ? interestParam : '';
-  const token = (await cookies()).get('gk_csrf')?.value ?? '';
+  const token = process.env.NEXT_OUTPUT_EXPORT
+    ? ''
+    : ((await cookies()).get('gk_csrf')?.value ?? '');
   return (
     <>
       <Meta {...PAGE_META.contact} />

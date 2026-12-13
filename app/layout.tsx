@@ -28,7 +28,14 @@ import BootScripts from '@/components/BootScripts';
 import { Analytics } from '@/lib/analytics';
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
-  const pageClass = (await headers()).get('x-gk-page-class') ?? 'error-404';
+  // V114: with the true static export (NEXT_OUTPUT_EXPORT) there is no
+  // middleware/proxy, so headers() would block prerendering entirely. The
+  // body page class is instead fixed up client-side by the inline script at
+  // the end of <body> (same PAGE_CLASSES map as proxy.ts — also mirrors the
+  // /gaurikrit-website/ Pages prefix). Production behaviour is unchanged.
+  const pageClass = process.env.NEXT_OUTPUT_EXPORT
+    ? 'error-404'
+    : ((await headers()).get('x-gk-page-class') ?? 'error-404');
 
   // Global stylesheet — <link rel="stylesheet"> in <head>.
   preinit('/assets/css/app.css', { as: 'style', precedence: 'gk' });
@@ -82,6 +89,17 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
             in lib/analytics-config.ts. */}
         <Analytics />
         <BootScripts />
+        {/* V114: body page class fix-up — runs at parse time, before first
+            paint. Mirrors proxy.ts PAGE_CLASSES and strips the GitHub Pages
+            project prefix when present. Written WITHOUT regex literals or
+            quoted-slash literals so the snapshot path rewriter cannot touch
+            it. Harmless on production (the proxy header already carries the
+            same class). */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "try{var R='/gaurikrit-website',SL=String.fromCharCode(47),p=location.pathname;if(p.lastIndexOf(R+SL,0)===0)p=p.slice(R.length)||SL;while(p.length>1&&p.charCodeAt(p.length-1)===47)p=p.slice(0,-1);if(p===R)p=SL;var M={about:'about',colours:'colours',contact:'contact',downloads:'downloads','for-business':'for-business',innovation:'innovation','paint-calculator':'paint-calculator',products:'products','products/distemper':'product-distemper','products/emulsion':'product-emulsion',sustainability:'sustainability','why-eco-paint':'why-eco-paint'};document.body.className='page-'+(p===SL||p===''?'home':M[p.slice(1)]||'error-404')}catch(e){}",
+          }}
+        />
       </body>
     </html>
   );

@@ -12,6 +12,20 @@ import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
   trailingSlash: true,
 
+  // V114 — the GitHub Pages preview build (NEXT_BASE_PATH=/gaurikrit-website)
+  // bakes the project-page prefix into the router, RSC payload and _next
+  // asset URLs, so React hydration matches the deployed URL exactly. Without
+  // it the router can never match /gaurikrit-website/… and every interactive
+  // element (dropdown, mobile menu, carousels) silently dies. Production
+  // builds leave the env unset and behave exactly as before.
+  basePath: process.env.NEXT_BASE_PATH || '',
+
+  // V114 — the Pages preview build uses Next's real static export
+  // (NEXT_OUTPUT_EXPORT=1): the router then runs in export mode and consumes
+  // the payload/shell the way a purely static host must serve it. The
+  // production pipeline keeps the crawl-based export and stays untouched.
+  output: process.env.NEXT_OUTPUT_EXPORT ? 'export' : undefined,
+
   async headers() {
     return [
       {
