@@ -35,15 +35,48 @@ ROUTES = ['', 'about/', 'colours/', 'contact/', 'downloads/', 'for-business/',
 # quote with the next tag's opening quote and eat `"><img src=`).
 ABS_PATH = re.compile(r'(["\'])/(?!api/)(?!/)([^"\'>]*)(["\'])')
 
+# srcset/imagesrcset carry MULTIPLE url+descriptor candidates separated by
+# commas — the generic ABS_PATH pass above would prefix only the first one
+# and leave `/assets/...960.avif` root-absolute mid-value (V113 fix: the
+# hero carousel 404'd on Pages for every candidate past the first).
+URL_ATTR = re.compile(
+    r'((?:src|href|srcset|imagesrcset|poster|content|data-src|data-srcset|'
+    r'data-poster|data-background-image)\s*=\s*)(")([^"]*)(")', re.I)
+
 def rel_prefix(depth: int) -> str:
     return './' if depth == 0 else '../' * depth
+
+def _rewrite_url_value(value: str, pre: str) -> str:
+    out = []
+    for cand in value.split(','):
+        cand = cand.strip()
+        if not cand:
+            continue
+        toks = cand.split()
+        u = toks[0]
+        if u.startswith('/') and not u.startswith('//') and not u.startswith('/api/'):
+            toks[0] = pre + u[1:]
+        out.append(' '.join(toks))
+    return ', '.join(out)
 
 def rewrite_html(body: str, depth: int) -> str:
     pre = rel_prefix(depth)
     def sub(m):
         q, p, z = m.group(1), m.group(2), m.group(3)
         return f'{q}{pre}{p}{z}' if p else f'{q}{pre}{z}'
+    # per-URL attribute rewrite FIRST (handles multi-candidate srcset), then
+    # the generic quoted-path pass (RSC payload strings, inline JSON).
+    def sub_attr(m):
+        return m.group(1) + m.group(2) + _rewrite_url_value(m.group(3), pre) + m.group(4)
+    body = URL_ATTR.sub(sub_attr, body)
     body = ABS_PATH.sub(sub, body)
+    # V113: multi-candidate srcSet values in the RSC flight payload are JSON
+    # (`\"srcSet\":\"/assets/a 640w, /assets/b 960w\"`) — ABS_PATH only
+    # prefixes the first candidate after the opening quote. Fix every
+    # remaining `, /assets/` / `, /_next/` candidate (raw slashes, quotes
+    # escaped) in both the payload and any attribute the passes above missed.
+    body = body.replace(', /assets/', f', {pre}assets/')
+    body = body.replace(', /_next/', f', {pre}_next/')
     # canonical/og/JSON-LD carry the request host (http://localhost:3000
     # when crawled locally) — rewrite to the Pages base. Any absolute
     # production URLs embedded in content get the same treatment.
@@ -70,6 +103,9 @@ for r in ROUTES:
     open(dest, 'w', encoding='utf-8').write(body)
     # count ANY attribute form left root-absolute (href/src/srcset/content)
     n_abs_left += len(re.findall(r'(?:href|src|srcset|content)="(/[^"]*)"', body))
+    # V113: also catch root-absolute paths MID-VALUE (srcset candidate #2+,
+    # RSC payloads) — the pattern that slipped past the old counter.
+    n_abs_left += len(re.findall(r'[ ,"\']/(?:assets|_next)/', body))
     n_domain_left += len(re.findall(r'https?://(?:gaurikrit\.com|localhost(?::3000)?)', body))
     print('route', '/' + r, f'(depth {depth})')
 
