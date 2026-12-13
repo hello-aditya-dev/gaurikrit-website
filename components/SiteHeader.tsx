@@ -81,10 +81,6 @@ export default function SiteHeader() {
                   {"\n                        "}
                 </div>
                 {"\n                            "}
-                <a href="/colours/" className="nav-menu__link">
-                  Colours
-                </a>
-                {"\n                            "}
                 <a href="/products/#cow-dung-logs" className="nav-menu__link">
                   Cow-Dung Logs
                 </a>
@@ -194,10 +190,6 @@ export default function SiteHeader() {
                 </a>
                 {"\n                          "}
               </div>
-              {"\n                          "}
-              <a href="/colours/" className="mobile-menu__sub-link">
-                Colours
-              </a>
               {"\n                          "}
               <a href="/products/#cow-dung-logs" className="mobile-menu__sub-link">
                 Cow-Dung Logs
