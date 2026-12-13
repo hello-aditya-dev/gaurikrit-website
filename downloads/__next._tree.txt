@@ -1,0 +1,8 @@
+:HS["/assets/css/app.css","gk"]
+:HL["/assets/documents/gaurikrit-paint-brochure-cover.jpg","image",{"fetchPriority":"high"}]
+:HL["/assets/brand/gaurikrit-logo-mark-sm.png","image",{"type":"image/png"}]
+:HL["/assets/fonts/manrope-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/assets/fonts/newsreader-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"downloads","h":64,"c":"$Q2"}]]
+0:{"b":"Fsk6nrE6htOoYmwmY7yDt","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
