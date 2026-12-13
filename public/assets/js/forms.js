@@ -315,8 +315,8 @@
     // Interest select is an Eco-Paints entry. Progressive enhancement —
     // the form stays complete and valid either way.
     function initBusinessInterestToggle() {
-        var PAINT_VALUES = ['eco-paints', 'prakritik-distemper',
-                            'prakritik-emulsion', 'bulk-project'];
+        var PAINT_VALUES = ['eco-paints', 'distemper',
+                            'emulsion', 'bulk-project'];
         var form = document.querySelector('[data-business-form]');
         if (!form) return;
         var select = form.querySelector('select[data-interest-toggle]');
@@ -375,7 +375,7 @@
         var parts = [
             detailLine(params, 'painting_type', { fresh: 'Fresh Painting', repaint: 'Repainting' }),
             detailLine(params, 'location', { interior: 'Interior', exterior: 'Exterior' }),
-            detailLine(params, 'paint', { distemper: 'Prakritik Distemper', emulsion: 'Prakritik Emulsion' })
+            detailLine(params, 'paint', { distemper: 'Gaurikrit Distemper', emulsion: 'Gaurikrit Emulsion' })
         ].filter(Boolean);
         var area = params.get('area');
         if (area && isFinite(Number(area)) && Number(area) > 0) {

@@ -44,7 +44,7 @@
          distemper-hero / emulsion-hero on detail pages).
        • Section vertical rhythm tightened: normal clamp(4rem, 6vw, 7rem),
          large clamp(7.5rem, 12vw, 10rem).
-       • FAQ only styled for Products / Why-Prakritik consumption.
+       • FAQ only styled for Products / Why-Gaurikrit consumption.
    - Border-radius: 6-8px on buttons + inputs. Material panels 0-8px.
      No universal rounded-2xl/3xl/full. No glowing shadows.
    - Locked hex colour palette. No oklch(). No dark mode. No
@@ -1261,7 +1261,7 @@ ul, ol { list-style: none; }
    logic, plus a ruled caption bar (number + title + one grounded line)
    beneath. The product card keeps its pack photo COMPLETE (object-fit
    contain on a paper ground) — never cropped. Shared by the homepage
-   material-flow section and the Why-Prakritik chapter 03 flow. */
+   material-flow section and the Why-Gaurikrit chapter 03 flow. */
 .material-steps {
   display: grid;
   gap: 1.25rem;
@@ -1333,7 +1333,7 @@ ul, ol { list-style: none; }
 /* ==========================================================================
    18. Ashta Laabh — the shared eight-benefit typographic grid (V12).
        ONE system used identically wherever the eight benefits appear
-       (Home, Products, Why-Prakritik, both product detail pages):
+       (Home, Products, Why-Gaurikrit, both product detail pages):
        numbered ruled entries — haldi numbering, forest name, Hindi
        secondary line, thin rules, generous spacing. No seal, no radial
        diagram, no cow, no icons, no card shadows.
@@ -2263,7 +2263,7 @@ ul, ol { list-style: none; }
   gap: 0.75rem;
 }
 
-/* Inside / spec-card (Why-Prakritik detail). */
+/* Inside / spec-card (Why-Gaurikrit detail). */
 .inside {
   display: grid;
   gap: 0;
@@ -2824,7 +2824,7 @@ ul, ol { list-style: none; }
 }
 
 /* ==========================================================================
-   30. FAQ — accordion (kept simple, intended for Products / Why-Prakritik)
+   30. FAQ — accordion (kept simple, intended for Products / Why-Gaurikrit)
    ========================================================================== */
 .faq-list {
   display: grid;
@@ -3655,7 +3655,7 @@ main a {
 .spec-plan__link:focus-visible .spec-plan__arrow { transform: translateX(4px); }
 
 /* ==========================================================================
-   40. V15 — Chapter index (Why Prakritik contents block)
+   40. V15 — Chapter index (Why Gaurikrit contents block)
    ========================================================================== */
 /* A quiet book-style contents list closing the why-hero (limewash, so no
    new background family). Six numbered links to the existing chapter h2
@@ -3781,7 +3781,7 @@ p, li, dd, blockquote { text-wrap: pretty; }
 
 /* 42.1 STORY HERO (§13–14) — material-led field, not a paint advert.
        Left: story lockup. Right: one visual field = material texture +
-       the REAL Prakritik pair photography + branching category markers +
+       the REAL Gaurikrit pair photography + branching category markers +
        restrained haldi/forest material chips. */
 .story-field {
   position: relative;
@@ -4200,7 +4200,7 @@ p, li, dd, blockquote { text-wrap: pretty; }
   line-height: 1.55; max-width: 46rem;
 }
 
-/* V100 sweep collateral restore: for-business / downloads / why-prakritik rules */
+/* V100 sweep collateral restore: for-business / downloads / why-eco-paint rules */
 .biz-form-card__eyebrow,
 .biz-form-card__title,
 .biz-form-card__note,
@@ -4576,6 +4576,18 @@ p, li, dd, blockquote { text-wrap: pretty; }
   border-radius: var(--r-card) var(--r-card) 0 0;
   margin-bottom: 0.25rem;
 }
+/* V112 §48.3: Eco-Paints parent in the Products dropdown — the two paint
+   formats (Distemper Paint, Emulsion Paint) nest under it as children. */
+.nav-menu__group { display: flex; flex-direction: column; }
+.nav-menu__link--group { font-weight: 600; }
+.nav-menu__sub {
+  display: flex; flex-direction: column;
+  margin: 0 0 0.25rem 1.125rem; padding-left: 0.625rem;
+  border-left: 2px solid var(--border);
+}
+.nav-menu__link--sub {
+  min-height: 2.25rem; font-size: 0.875rem; color: var(--fg-muted);
+}
 /* V19 §7: the floating panel exists only where the desktop nav does. */
 @media (max-width: 1023px) {
   .nav-menu { display: none !important; }
@@ -4595,6 +4607,15 @@ p, li, dd, blockquote { text-wrap: pretty; }
   background: var(--haldi); margin-right: 0.5rem; vertical-align: middle;
 }
 .mobile-menu__sub-link:hover, .mobile-menu__sub-link:active { color: var(--forest); }
+/* V112 §48.5: mobile mirrors the dropdown — the paint formats sit one level
+   under the Eco-Paints entry. */
+.mobile-menu__sub-link--group { color: var(--forest); font-weight: 600; }
+.mobile-menu__sub-sub {
+  margin: 0 0 0.125rem 1.25rem; padding-left: 0.75rem;
+  border-left: 2px solid var(--border);
+  display: flex; flex-direction: column; gap: 0.125rem;
+}
+.mobile-menu__sub-link--nested { font-size: 0.875rem; padding-top: 0.3125rem; padding-bottom: 0.3125rem; }
 
 /* 48.4 Documented Eco-Paint family (home §39.05) — the proven outcome:
        real pair photography, the two documented formats, colour + tool
@@ -4644,7 +4665,7 @@ p, li, dd, blockquote { text-wrap: pretty; }
   text-decoration-thickness: 2px;
 }
 
-/* 48.5 Colour-collection callout (products §06 / why-prakritik §05) —
+/* 48.5 Colour-collection callout (products §06 / why-eco-paint §05) —
        V88: promoted from a quiet ruled strip to an unmissable shade banner
        (client: "explore colours needs to be shown so the user does not miss
        it — it is one of our best ways of showing our products"). Brush-stroke

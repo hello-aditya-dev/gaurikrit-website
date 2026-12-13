@@ -26,8 +26,8 @@ PAGES_BASE = 'https://hello-aditya-dev.github.io/gaurikrit-website'
 
 ROUTES = ['', 'about/', 'colours/', 'contact/', 'downloads/', 'for-business/',
           'innovation/', 'paint-calculator/', 'products/',
-          'products/prakritik-distemper/', 'products/prakritik-emulsion/',
-          'sustainability/', 'why-prakritik/']
+          'products/distemper/', 'products/emulsion/',
+          'sustainability/', 'why-eco-paint/']
 
 # quoted root-absolute path: skip /api/ (only exists on the Node server),
 # skip protocol-relative //, and never let the path group cross a tag

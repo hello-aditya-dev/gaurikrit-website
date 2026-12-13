@@ -63,9 +63,9 @@ export interface PageMeta {
 const OG_NAMES: Record<string, string> = {
   '/': 'home',
   '/products/': 'products',
-  '/products/prakritik-distemper/': 'distemper',
-  '/products/prakritik-emulsion/': 'emulsion',
-  '/why-prakritik/': 'why-prakritik',
+  '/products/distemper/': 'distemper',
+  '/products/emulsion/': 'emulsion',
+  '/why-eco-paint/': 'why-eco-paint',
   '/about/': 'about',
   '/sustainability/': 'innovation',
   '/innovation/': 'innovation',
@@ -79,9 +79,9 @@ const OG_NAMES: Record<string, string> = {
 /** Breadcrumb name per canonical route — duplicate-key last-wins, as rendered. */
 const CRUMB_NAMES: Record<string, string> = {
   '/products/': 'Products',
-  '/products/prakritik-distemper/': 'Prakritik Distemper Paint',
-  '/products/prakritik-emulsion/': 'Prakritik Emulsion Paint',
-  '/why-prakritik/': 'Why Prakritik',
+  '/products/distemper/': 'Gaurikrit Distemper Paint',
+  '/products/emulsion/': 'Gaurikrit Emulsion Paint',
+  '/why-eco-paint/': 'Why Gaurikrit',
   '/about/': 'Our Story',
   '/sustainability/': 'Innovation',
   '/innovation/': 'Innovation',
@@ -93,8 +93,8 @@ const CRUMB_NAMES: Record<string, string> = {
 };
 
 const PRODUCT_SLUGS: Record<string, string> = {
-  '/products/prakritik-distemper/': 'prakritik-distemper',
-  '/products/prakritik-emulsion/': 'prakritik-emulsion',
+  '/products/distemper/': 'distemper',
+  '/products/emulsion/': 'emulsion',
 };
 
 function pretty(obj: unknown): string {
@@ -158,7 +158,7 @@ function breadcrumbLd(base: string, canonical: string, fullCanonical: string): s
   const items: object[] = [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${base}/` },
   ];
-  if (canonical.startsWith('/products/prakritik-')) {
+  if (canonical.startsWith('/products/gaurikrit-')) {
     items.push({ '@type': 'ListItem', position: 2, name: 'Products', item: `${base}/products/` });
     items.push({ '@type': 'ListItem', position: 3, name: CRUMB_NAMES[canonical], item: fullCanonical });
   } else {

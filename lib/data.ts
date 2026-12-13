@@ -75,9 +75,9 @@ export const COMPANY = {
  */
 export const PRODUCTS: Product[] = [
   {
-    id: 'prakritik-distemper',
-    slug: 'prakritik-distemper',
-    name: 'Prakritik Distemper Paint',
+    id: 'distemper',
+    slug: 'distemper',
+    name: 'Gaurikrit Distemper Paint',
     descriptor: 'Eco-Friendly Cow Dung Paint',
     packaging: ['1 kg', '5 kg', '10 kg', '20 kg'],
     packagingShort: '1, 5, 10 & 20 kg',
@@ -87,18 +87,18 @@ export const PRODUCTS: Product[] = [
     coverage: '200 sq.ft.**',
     voc: 'Negligible',
     usage: 'Interior & Exterior',
-    officialImage: '/assets/images/client/prakritik-distemper-single-cut.png',
-    officialImageWebp: '/assets/images/client/prakritik-distemper-single-cut.webp',
+    officialImage: '/assets/images/client/distemper-single-cut.png',
+    officialImageWebp: '/assets/images/client/distemper-single-cut.webp',
     officialImageW: 1269,
     officialImageH: 1240,
-    image: 'prakritik-distemper',
+    image: 'distemper',
     accent: 'indigo',
-    route: '/products/prakritik-distemper/',
+    route: '/products/distemper/',
   },
   {
-    id: 'prakritik-emulsion',
-    slug: 'prakritik-emulsion',
-    name: 'Prakritik Emulsion Paint',
+    id: 'emulsion',
+    slug: 'emulsion',
+    name: 'Gaurikrit Emulsion Paint',
     descriptor: 'Eco-Friendly Cow Dung Paint',
     packaging: ['1 litre', '4 litre', '10 litre', '20 litre'],
     packagingShort: '1, 4, 10 & 20 litre',
@@ -108,13 +108,13 @@ export const PRODUCTS: Product[] = [
     coverage: '300 sq.ft.**',
     voc: 'Negligible',
     usage: 'Interior & Exterior',
-    officialImage: '/assets/images/client/prakritik-emulsion-single-cut.png',
-    officialImageWebp: '/assets/images/client/prakritik-emulsion-single-cut.webp',
+    officialImage: '/assets/images/client/emulsion-single-cut.png',
+    officialImageWebp: '/assets/images/client/emulsion-single-cut.webp',
     officialImageW: 1122,
     officialImageH: 1402,
-    image: 'prakritik-emulsion',
+    image: 'emulsion',
     accent: 'haldi',
-    route: '/products/prakritik-emulsion/',
+    route: '/products/emulsion/',
   },
 ];
 
@@ -137,7 +137,7 @@ export const ASHTA_LAABH: { name: string; hindi: string }[] = [
 ];
 
 /**
- * V18 — Prakritik Paint shade catalogue (client-supplied, 2026-09-27 batch).
+ * V18 — Gaurikrit Eco-Paint shade catalogue (client-supplied, 2026-09-27 batch).
  * Signature collection (GK-101…GK-112) + Premium collection in the five
  * supplied groups (GK-201…GK-230 as printed on the card). Names and codes
  * are transcribed from the supplied Gaurikrit shade references. Signature
@@ -239,8 +239,8 @@ export const SHADE_PREMIUM_GROUPS: ShadeGroup[] = [
 export const PRODUCTS_MENU: NavLink[] = [
   { label: 'Product Ecosystem', href: '/products/', strong: true },
   { label: 'Eco-Paints', href: '/products/#eco-paints' },
-  { label: 'Distemper Paint', href: '/products/prakritik-distemper/' },
-  { label: 'Emulsion Paint', href: '/products/prakritik-emulsion/' },
+  { label: 'Distemper Paint', href: '/products/distemper/' },
+  { label: 'Emulsion Paint', href: '/products/emulsion/' },
   { label: 'Colours', href: '/colours/' },
   { label: 'Cow-Dung Logs', href: '/products/#cow-dung-logs' },
   { label: 'Bio-Briquettes', href: '/products/#bio-briquettes' },
@@ -250,7 +250,7 @@ export const PRODUCTS_MENU: NavLink[] = [
 /**
  * Colours of India — editorial design moods. NOT available product shades.
  * (V18: superseded on the public site by the real /colours/ catalogue above;
- * kept for reference — the editorial study was retired from why-prakritik.)
+ * kept for reference — the editorial study was retired from why-eco-paint.)
  */
 export const COLOUR_STUDY = [
   { name: 'Haldi', hex: '#E3A51A', label: 'Turmeric' },
@@ -266,7 +266,7 @@ export const COLOUR_STUDY = [
  */
 export const MATERIAL_JOURNEY = [
   { num: '01', title: 'Natural material', desc: 'Cow dung is the material inspiration.' },
-  { num: '02', title: 'Prakritik Paint', desc: 'Available as Distemper and Emulsion.' },
+  { num: '02', title: 'Gaurikrit Eco-Paint', desc: 'Available as Distemper and Emulsion.' },
   { num: '03', title: 'Finished wall', desc: 'Both are listed for interior and exterior use.' },
 ] as const;
 
@@ -274,7 +274,7 @@ export const MATERIAL_JOURNEY = [
  * Project pathways (enquiry categories, NOT existing clients/partners).
  */
 export const PROJECT_PATHWAYS = [
-  { title: 'Homeowners', desc: 'Explore Prakritik Paint for your space.' },
+  { title: 'Homeowners', desc: 'Explore Gaurikrit Eco-Paint for your space.' },
   { title: 'Architects & Builders', desc: 'Discuss product and project requirements.' },
   { title: 'Institutions / CSR', desc: 'Talk to Gaurikrit about institutional or sustainability-led projects.' },
   { title: 'Gaushalas / Partners', desc: 'Explore collaboration around cow-dung-based bio-products.' },
@@ -301,8 +301,8 @@ export const PARTNER_AUDIENCES = [
 export const INTEREST_OPTIONS: Record<string, string> = {
   general: 'General enquiry',
   'eco-paints': 'Eco-Paints',
-  'prakritik-distemper': 'Distemper Paint',
-  'prakritik-emulsion': 'Emulsion Paint',
+  'distemper': 'Distemper Paint',
+  'emulsion': 'Emulsion Paint',
   'gocast-logs': 'Cow-Dung Logs',
   'bio-coal-logs': 'Bio-Briquettes',
   'utility-products': 'Eco Utility Products',
@@ -335,7 +335,7 @@ export const PROJECT_TYPES = [
  * FAQ — only questions the supplied data can answer.
  */
 export const FAQ = [
-  { q: 'What products are available?', a: 'Prakritik Distemper Paint and Prakritik Emulsion Paint.' },
+  { q: 'What products are available?', a: 'Gaurikrit Distemper Paint and Gaurikrit Emulsion Paint.' },
   { q: 'What is the finish?', a: 'Matt.' },
   { q: 'What is the drying time?', a: '4 hrs.' },
   { q: 'Can they be used indoors and outdoors?', a: 'The supplied product specifications list usage as Interior & Exterior.' },
@@ -456,7 +456,7 @@ export const INNOVATION_AREAS = [
 /**
  * Application map — where the ecosystem works. Sub-items marked as
  * APPLICATION DIRECTIONS, not products currently for sale (except the
- * two documented Prakritik Paint formats).
+ * two documented Gaurikrit Eco-Paint formats).
  */
 export const APPLICATION_GROUPS = [
   {
@@ -528,8 +528,8 @@ export const NAV_UTILITIES: NavLink[] = [
  */
 export const FOOTER_PRODUCTS: NavLink[] = [
   { label: 'Eco-Paints', href: '/products/#eco-paints' },
-  { label: 'Distemper Paint', href: '/products/prakritik-distemper/' },
-  { label: 'Emulsion Paint', href: '/products/prakritik-emulsion/' },
+  { label: 'Distemper Paint', href: '/products/distemper/' },
+  { label: 'Emulsion Paint', href: '/products/emulsion/' },
   { label: 'Cow-Dung Logs', href: '/products/#cow-dung-logs' },
   { label: 'Bio-Briquettes', href: '/products/#bio-briquettes' },
   { label: 'Eco Utility Products', href: '/products/#utility-products' },

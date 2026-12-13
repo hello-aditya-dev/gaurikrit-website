@@ -271,7 +271,7 @@ export default function NotFound() {
       </h1>
       {"\n      "}
       <p className="error-page__sub">
-        {"\n        The page you were looking for is not here. The wall it would have\n        painted hasn't been finished — or the URL has moved. Head back to the\n        Gaurikrit homepage, or explore Prakritik Paint directly.\n      "}
+        {"\n        The page you were looking for is not here. The wall it would have\n        painted hasn't been finished — or the URL has moved. Head back to the\n        Gaurikrit homepage, or explore Gaurikrit Eco-Paint directly.\n      "}
       </p>
       {"\n      "}
       <div className="error-page__actions">

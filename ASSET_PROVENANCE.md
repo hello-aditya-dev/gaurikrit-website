@@ -3,7 +3,23 @@
 Maps each client original to its public derivatives. Client originals in
 `source-assets/client-originals/` are immutable — never modify them.
 
-Last verified: V10 pass — zebu-study retired from all pages; five new
+Last verified: **V111/V112 (2026-12-13)** — client removed the "Prakritik"
+product name from the whole site. Every product artwork file was
+regenerated: the pack-shot cutouts, ecosystem compositions and hero
+carousel now read "Gaurikrit Paint" (label headline), the red cow head
+on the distemper label was redrawn with natural proportions, and the
+Devanagari side strip reads गौरीकृत पेंट. The AI edit was applied to
+derivative masters only — the client originals (which still contain the
+old printed name) were NOT modified and remain the historical record.
+Files renamed: `prakritik-*-single-cut.*` → `{distemper,emulsion}-single-cut.*`,
+`ecosystem/prakritik-*` → `ecosystem/{distemper,emulsion}-*`,
+`prakritik-paint-brochure.*` → `gaurikrit-paint-brochure.*`,
+`og-why-prakritik.jpg` → `og-why-eco-paint.jpg`; unused
+`products/prakritik-group.jpg` deleted. NOTE: the brochure PDF content
+itself is the client document and still prints the old name — replace it
+when the client issues a reprinted brochure.
+
+Previous verification: V10 pass — zebu-study retired from all pages; five new
 surface-study editorial derivatives added (raw-material / finished-surface /
 interior-finish / exterior-finish / colour-wall). Commit of record for the
 originals: `215f5df47d41fc18c332ff3505a5ab0e16126741`.

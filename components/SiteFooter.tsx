@@ -74,11 +74,11 @@ export default function SiteFooter() {
               Eco-Paints
             </a>
             {"\n                "}
-            <a href="/products/prakritik-distemper/">
+            <a href="/products/distemper/">
               Distemper Paint
             </a>
             {"\n                "}
-            <a href="/products/prakritik-emulsion/">
+            <a href="/products/emulsion/">
               Emulsion Paint
             </a>
             {"\n                "}

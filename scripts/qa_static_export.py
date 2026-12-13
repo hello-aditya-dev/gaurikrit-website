@@ -6,8 +6,8 @@ import os, re, json
 OUT = '/tmp/hostinger-export'
 ROUTES = ['', 'about/', 'colours/', 'contact/', 'downloads/', 'for-business/',
           'innovation/', 'paint-calculator/', 'products/',
-          'products/prakritik-distemper/', 'products/prakritik-emulsion/',
-          'sustainability/', 'why-prakritik/']
+          'products/distemper/', 'products/emulsion/',
+          'sustainability/', 'why-eco-paint/']
 
 def page_files():
     yield '404.html', os.path.join(OUT, '404.html')

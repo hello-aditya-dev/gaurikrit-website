@@ -46,11 +46,11 @@ export default function Page() {
       <hr className="dl-hero__rule" />
       {"\n      "}
       <h1 className="dl-hero__title" id="dl-title">
-        Prakritik Paint brochure
+        Gaurikrit Eco-Paint brochure
       </h1>
       {"\n      "}
       <p className="dl-hero__sub">
-        {"\n        Browse the supplied Prakritik Paint brochure or download a copy.\n      "}
+        {"\n        Browse the supplied Gaurikrit Eco-Paint brochure or download a copy.\n      "}
       </p>
       {"\n    "}
     </div>
@@ -71,10 +71,10 @@ export default function Page() {
       {"\n      "}
       <div className="dl-cover">
         {"\n        "}
-        <img className="dl-cover__image" src="/assets/documents/prakritik-paint-brochure-cover.jpg" alt="Prakritik Paint brochure cover" width="848" height="1200" loading="eager" fetchPriority="high" decoding="async" />
+        <img className="dl-cover__image" src="/assets/documents/gaurikrit-paint-brochure-cover.jpg" alt="Gaurikrit Eco-Paint brochure cover" width="848" height="1200" loading="eager" fetchPriority="high" decoding="async" />
         {"\n        "}
         <div className="dl-cover__fallback" aria-hidden="true">
-          {"\n          PRAKRITIK"}
+          {"\n          GAURIKRIT"}
           <br />
           PAINT
           <br />
@@ -91,7 +91,7 @@ export default function Page() {
            to "available" (HEAD 2xx) or "missing" (HEAD 4xx/5xx).
            CSS shows available by default, swaps to missing on demand. */}
       {"\n      "}
-      <div className="dl-card" data-brochure-detect="/assets/documents/prakritik-paint-brochure.pdf" data-brochure-state="unknown">
+      <div className="dl-card" data-brochure-detect="/assets/documents/gaurikrit-paint-brochure.pdf" data-brochure-state="unknown">
         {"\n        "}
         <div data-brochure-if-available="">
           {"\n          "}
@@ -100,11 +100,11 @@ export default function Page() {
           </span>
           {"\n          "}
           <h2 className="brochure__detail-title">
-            Prakritik Paint — product brochure
+            Gaurikrit Eco-Paint — product brochure
           </h2>
           {"\n          "}
           <p className="brochure__detail-desc">
-            {"\n            The brochure covers both Prakritik Distemper and Prakritik Emulsion:\n            pack sizes, listed specifications, finish, drying time, coverage,\n            V.O.C. and usage. Suitable for architects, builders, institutions and\n            homeowners.\n          "}
+            {"\n            The brochure covers both Gaurikrit Distemper and Gaurikrit Emulsion:\n            pack sizes, listed specifications, finish, drying time, coverage,\n            V.O.C. and usage. Suitable for architects, builders, institutions and\n            homeowners.\n          "}
           </p>
           {"\n\n          "}
           <dl>
@@ -146,11 +146,11 @@ export default function Page() {
           {"\n\n          "}
           <div className="brochure__detail-actions">
             {"\n            "}
-            <a className="btn btn--primary btn--lg" href="/assets/documents/prakritik-paint-brochure.pdf" target="_blank" rel="noopener">
+            <a className="btn btn--primary btn--lg" href="/assets/documents/gaurikrit-paint-brochure.pdf" target="_blank" rel="noopener">
               View Brochure
             </a>
             {"\n            "}
-            <a className="btn btn--outline" href="/assets/documents/prakritik-paint-brochure.pdf" download="">
+            <a className="btn btn--outline" href="/assets/documents/gaurikrit-paint-brochure.pdf" download="">
               Download PDF
             </a>
             {"\n          "}

@@ -150,11 +150,11 @@ export default function Page() {
         {"\n        "}
         <div className="eco-family__links">
           {"\n          "}
-          <a className="btn btn--primary" href="/products/prakritik-distemper/">
+          <a className="btn btn--primary" href="/products/distemper/">
             View Distemper
           </a>
           {"\n          "}
-          <a className="btn btn--secondary" href="/products/prakritik-emulsion/">
+          <a className="btn btn--secondary" href="/products/emulsion/">
             View Emulsion
           </a>
           {"\n          "}
@@ -162,8 +162,8 @@ export default function Page() {
             Painting Calculator
           </a>
           {"\n          "}
-          <a className="btn btn--outline" href="/why-prakritik/">
-            Why Prakritik?
+          <a className="btn btn--outline" href="/why-eco-paint/">
+            Why Gaurikrit?
           </a>
           {"\n        "}
         </div>
@@ -194,9 +194,9 @@ export default function Page() {
           {"\n          "}
           <picture>
             {"\n            "}
-            <source type="image/webp" srcSet="/assets/images/client/prakritik-distemper-single-cut.webp" />
+            <source type="image/webp" srcSet="/assets/images/client/distemper-single-cut.webp" />
             {"\n            "}
-            <img className="chapter-product chapter-product--distemper" src="/assets/images/client/prakritik-distemper-single-cut.png" alt="Distemper Paint paint pack" width="1269" height="1240" loading="lazy" decoding="async" />
+            <img className="chapter-product chapter-product--distemper" src="/assets/images/client/distemper-single-cut.png" alt="Distemper Paint paint pack" width="1269" height="1240" loading="lazy" decoding="async" />
             {"\n          "}
           </picture>
           {"\n        "}
@@ -262,11 +262,11 @@ export default function Page() {
         {"\n        "}
         <div className="product-chapter__cta">
           {"\n          "}
-          <a className="btn btn--secondary" href="/products/prakritik-distemper/">
+          <a className="btn btn--secondary" href="/products/distemper/">
             View Distemper
           </a>
           {"\n          "}
-          <a className="btn btn--outline" href="/contact/?interest=prakritik-distemper">
+          <a className="btn btn--outline" href="/contact/?interest=distemper">
             Enquire About Distemper
           </a>
           {"\n        "}
@@ -296,9 +296,9 @@ export default function Page() {
           {"\n          "}
           <picture>
             {"\n            "}
-            <source type="image/webp" srcSet="/assets/images/client/prakritik-emulsion-single-cut.webp" />
+            <source type="image/webp" srcSet="/assets/images/client/emulsion-single-cut.webp" />
             {"\n            "}
-            <img className="chapter-product chapter-product--emulsion" src="/assets/images/client/prakritik-emulsion-single-cut.png" alt="Emulsion Paint paint pack" width="1122" height="1402" loading="lazy" decoding="async" />
+            <img className="chapter-product chapter-product--emulsion" src="/assets/images/client/emulsion-single-cut.png" alt="Emulsion Paint paint pack" width="1122" height="1402" loading="lazy" decoding="async" />
             {"\n          "}
           </picture>
           {"\n        "}
@@ -364,11 +364,11 @@ export default function Page() {
         {"\n        "}
         <div className="product-chapter__cta">
           {"\n          "}
-          <a className="btn btn--secondary" href="/products/prakritik-emulsion/">
+          <a className="btn btn--secondary" href="/products/emulsion/">
             View Emulsion
           </a>
           {"\n          "}
-          <a className="btn btn--outline" href="/contact/?interest=prakritik-emulsion">
+          <a className="btn btn--outline" href="/contact/?interest=emulsion">
             Enquire About Emulsion
           </a>
           {"\n        "}

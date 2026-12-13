@@ -31,10 +31,10 @@ const PAGE_CLASSES: Record<string, string> = {
   '/innovation': 'innovation',
   '/paint-calculator': 'paint-calculator',
   '/products': 'products',
-  '/products/prakritik-distemper': 'product-distemper',
-  '/products/prakritik-emulsion': 'product-emulsion',
+  '/products/distemper': 'product-distemper',
+  '/products/emulsion': 'product-emulsion',
   '/sustainability': 'sustainability',
-  '/why-prakritik': 'why-prakritik',
+  '/why-eco-paint': 'why-eco-paint',
 };
 
 export function proxy(request: NextRequest) {

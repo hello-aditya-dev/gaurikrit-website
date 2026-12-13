@@ -155,7 +155,7 @@ export default async function Page() {
         </h3>
         {"\n          "}
         <p className="audience-card__desc">
-          Bring Prakritik Paint — and future Gaurikrit families — to your market.
+          Bring Gaurikrit Eco-Paint — and future Gaurikrit families — to your market.
         </p>
         {"\n        "}
       </div>
@@ -531,11 +531,11 @@ export default async function Page() {
                 Eco-Paints
               </option>
               {"\n                "}
-              <option value="prakritik-distemper">
+              <option value="distemper">
                 Distemper Paint
               </option>
               {"\n                "}
-              <option value="prakritik-emulsion">
+              <option value="emulsion">
                 Emulsion Paint
               </option>
               {"\n                "}

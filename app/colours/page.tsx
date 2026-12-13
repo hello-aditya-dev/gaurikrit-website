@@ -41,7 +41,7 @@ export default function Page() {
       <div className="colours-hero__stack">
         {"\n        "}
         <span className="eyebrow">
-          Prakritik Paint
+          Gaurikrit Eco-Paint
         </span>
         {"\n        "}
         <h1 className="story-hero__title" id="colours-title">
@@ -49,7 +49,7 @@ export default function Page() {
         </h1>
         {"\n        "}
         <p className="story-hero__lead">
-          {"\n          Explore the Signature and Premium shade collections supplied for\n          Gaurikrit Prakritik Paint — every shade name and code exactly as\n          printed on the client shade card, previewed live on the wall.\n        "}
+          {"\n          Explore the Signature and Premium shade collections supplied for\n          Gaurikrit Eco-Paint — every shade name and code exactly as\n          printed on the client shade card, previewed live on the wall.\n        "}
         </p>
         {"\n        "}
         <div className="story-hero__ctas">
@@ -1312,7 +1312,7 @@ export default function Page() {
         </h2>
         {"\n        "}
         <p className="vision-mission__text">
-          {"\n          These collections belong to Gaurikrit's documented Eco-Paints\n          direction — Prakritik Distemper and Prakritik Emulsion, finished in\n          a natural matt.\n        "}
+          {"\n          These collections belong to Gaurikrit's documented Eco-Paints\n          direction — Gaurikrit Distemper and Gaurikrit Emulsion, finished in\n          a natural matt.\n        "}
         </p>
         {"\n      "}
       </div>

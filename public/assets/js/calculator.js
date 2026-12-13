@@ -62,8 +62,8 @@
             exterior: 'Exterior'
         },
         paint: {
-            distemper: 'Prakritik Distemper',
-            emulsion:  'Prakritik Emulsion'
+            distemper: 'Gaurikrit Distemper',
+            emulsion:  'Gaurikrit Emulsion'
         }
     };
 
@@ -178,8 +178,8 @@
 
         // ---- Step 3: Choose Paint ----
         root.appendChild(buildStep(3, 'Choose Paint', 'paint', [
-            { value: 'distemper', title: 'Prakritik Distemper', desc: 'Cow-dung-based distemper paint.' },
-            { value: 'emulsion',  title: 'Prakritik Emulsion',  desc: 'Cow-dung-based emulsion paint.' }
+            { value: 'distemper', title: 'Gaurikrit Distemper', desc: 'Cow-dung-based distemper paint.' },
+            { value: 'emulsion',  title: 'Gaurikrit Emulsion',  desc: 'Cow-dung-based emulsion paint.' }
         ]));
 
         // ---- Step 4: Wall Area ----
@@ -525,7 +525,7 @@
             // V13: refresh the copy-summary payload to match this result.
             if (ui.copyBtn) {
                 ui.copyBtn.setAttribute('data-copy',
-                    'Prakritik Paint project details\n' +
+                    'Gaurikrit Paint project details\n' +
                     'Painting type: ' + formatValue('painting_type', state.painting_type) + '\n' +
                     'Location: ' + formatValue('location', state.location) + '\n' +
                     'Paint: ' + formatValue('paint', state.paint) + '\n' +

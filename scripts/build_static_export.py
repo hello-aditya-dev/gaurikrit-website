@@ -21,8 +21,8 @@ PROD = 'https://gaurikrit.com'
 
 ROUTES = ['', 'about/', 'colours/', 'contact/', 'downloads/', 'for-business/',
           'innovation/', 'paint-calculator/', 'products/',
-          'products/prakritik-distemper/', 'products/prakritik-emulsion/',
-          'sustainability/', 'why-prakritik/']
+          'products/distemper/', 'products/emulsion/',
+          'sustainability/', 'why-eco-paint/']
 
 HTACCESS = '''# Gaurikrit Bio Products — static hosting config (v110)
 # Ported from next.config.ts headers() (the Node server is not used on
@@ -34,6 +34,12 @@ ErrorDocument 404 /404.html
 # /about -> /about/ (Next trailingSlash: true; index.html lives in dirs)
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  # V111 — renamed routes (client removed the "Prakritik" product name from
+  # the whole site): old URLs 301 to the new ones. Placed BEFORE the
+  # trailing-slash rule so they resolve in one hop.
+  RewriteRule ^products/prakritik-distemper/?$ /products/distemper/ [R=301,L]
+  RewriteRule ^products/prakritik-emulsion/?$ /products/emulsion/ [R=301,L]
+  RewriteRule ^why-prakritik/?$ /why-eco-paint/ [R=301,L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule ^(.+?[^/])$ /$1/ [R=301,L]

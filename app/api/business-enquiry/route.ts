@@ -103,7 +103,7 @@ export async function POST(request: NextRequest) {
   }
 
   // Paint-specific optional fields — only meaningful for paint interests.
-  const paintInterests = ['eco-paints', 'prakritik-distemper', 'prakritik-emulsion', 'bulk-project'];
+  const paintInterests = ['eco-paints', 'distemper', 'emulsion', 'bulk-project'];
   const isPaintInterest = INTEREST_OPTIONS[interest] !== undefined && paintInterests.includes(interest);
   if (!isPaintInterest) {
     wallArea = '';

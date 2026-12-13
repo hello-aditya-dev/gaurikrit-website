@@ -29,7 +29,7 @@
         'home':           '/',
         'hero':           '/',
         'products':       '/products/',
-        'why-prakritik':  '/why-prakritik/',
+        'why-gaurikrit':  '/why-gaurikrit/',
         'about':          '/about/',
         'for-business':   '/for-business/',
         'contact':        '/contact/'

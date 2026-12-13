@@ -1,7 +1,7 @@
 # Gaurikrit Website
 
 Production website for **Gaurikrit Bio Products (OPC) Private Limited** —
-maker of Prakritik Paint (cow dung-based natural paint in Distemper and
+maker of Gaurikrit Eco-Paint (cow dung-based natural paint in Distemper and
 Emulsion formats).
 
 ## Stack
@@ -100,17 +100,17 @@ CREATE TABLE business_enquiries (
 ```
 /                                   Home
 /about/                             Our Story
-/colours/                           Prakritik Paint Colours
+/colours/                           Eco-Paint Colours
 /contact/                           Contact (enquiry form; ?interest= prefill)
 /downloads/                         Product Documents (brochure)
 /for-business/                      Partners & Business Enquiries (business form)
 /innovation/                        Research & Innovation
 /paint-calculator/                  Painting Calculator
 /products/                          Product Ecosystem
-/products/prakritik-distemper/      Prakritik Distemper
-/products/prakritik-emulsion/       Prakritik Emulsion
+/products/distemper/      Gaurikrit Distemper
+/products/emulsion/       Gaurikrit Emulsion
 /sustainability/                    Sustainability & Circular Economy
-/why-prakritik/                     Why Prakritik
+/why-eco-paint/                     Why Gaurikrit
 404                                 Custom branded 404
 /api/contact                        form endpoint (CSRF + honeypot + rate limit)
 /api/business-enquiry               business form endpoint

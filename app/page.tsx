@@ -57,7 +57,7 @@ export default function Page() {
         </h1>
         {"\n        "}
         <p className="hero__body">
-          {"\n          Nature provides the resource. Gaurikrit explores how natural waste\n          can be carried into practical material solutions—from\n          Prakritik Paint to organic fuel and environmentally friendly utility\n          products that help build a cleaner future.\n        "}
+          {"\n          Nature provides the resource. Gaurikrit explores how natural waste\n          can be carried into practical material solutions—from\n          Gaurikrit Eco-Paint to organic fuel and environmentally friendly utility\n          products that help build a cleaner future.\n        "}
         </p>
         {"\n        "}
         <p className="hero__strapline">
@@ -92,7 +92,7 @@ export default function Page() {
             {"\n            "}
             <div className="hero-showcase__track">
               {"\n              "}
-              <figure className="hero-showcase__slide" role="group" aria-label="Slide 1 of 4: Eco-Paints" aria-hidden="false" data-slide="0" data-label="Eco-Paints" data-sub="Prakritik Paint family">
+              <figure className="hero-showcase__slide" role="group" aria-label="Slide 1 of 4: Eco-Paints" aria-hidden="false" data-slide="0" data-label="Eco-Paints" data-sub="Gaurikrit Eco-Paint family">
                 {"\n                "}
                 <picture>
                   {"\n                  "}
@@ -100,7 +100,7 @@ export default function Page() {
                   {"\n                  "}
                   <source type="image/webp" srcSet="/assets/images/ecosystem/carousel-eco-paints-640.webp 640w, /assets/images/ecosystem/carousel-eco-paints-960.webp 960w, /assets/images/ecosystem/carousel-eco-paints-1280.webp 1280w, /assets/images/ecosystem/carousel-eco-paints-1920.webp 1920w" sizes="(min-width: 1200px) 58vw, (min-width: 900px) 50vw, calc(100vw - 2.5rem)" />
                   {"\n                  "}
-                  <img src="/assets/images/ecosystem/carousel-eco-paints-1920.jpg" alt="Gaurikrit Prakritik Paint — eco-friendly cow dung paint, Distemper and Emulsion buckets with natural backdrop" width="1920" height="1080" fetchPriority="high" loading="eager" decoding="async" />
+                  <img src="/assets/images/ecosystem/carousel-eco-paints-1920.jpg" alt="Gaurikrit Eco-Paint — eco-friendly cow dung paint, Distemper and Emulsion buckets with natural backdrop" width="1920" height="1080" fetchPriority="high" loading="eager" decoding="async" />
                   {"\n                "}
                 </picture>
                 {"\n              "}
@@ -161,7 +161,7 @@ export default function Page() {
               </span>
               {"\n              "}
               <span className="hero-showcase__sub">
-                Prakritik Paint family
+                Gaurikrit Eco-Paint family
               </span>
               {"\n            "}
             </span>
@@ -266,7 +266,7 @@ export default function Page() {
           <picture>
             <source type="image/avif" srcSet="/assets/images/ecosystem/gbp-paint-bucket-640.avif 640w, /assets/images/ecosystem/gbp-paint-bucket-960.avif 960w, /assets/images/ecosystem/gbp-paint-bucket-1280.avif 1280w, /assets/images/ecosystem/gbp-paint-bucket-1536.avif 1536w" sizes="(min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
             <source type="image/webp" srcSet="/assets/images/ecosystem/gbp-paint-bucket-640.webp 640w, /assets/images/ecosystem/gbp-paint-bucket-960.webp 960w, /assets/images/ecosystem/gbp-paint-bucket-1280.webp 1280w, /assets/images/ecosystem/gbp-paint-bucket-1536.webp 1536w" sizes="(min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            <img src="/assets/images/ecosystem/gbp-paint-bucket-1536.jpg" alt="Prakritik Distemper and Emulsion paint packs — the actual Eco-Paints product from the 2026-11-14 client asset pack" width="1536" height="1024" loading="lazy" decoding="async" />
+            <img src="/assets/images/ecosystem/gbp-paint-bucket-1536.jpg" alt="Gaurikrit Distemper and Emulsion paint packs — the actual Eco-Paints product from the 2026-11-14 client asset pack" width="1536" height="1024" loading="lazy" decoding="async" />
           </picture>
           {"\n            "}
         </figure>
@@ -639,7 +639,7 @@ export default function Page() {
           <picture>
             <source type="image/avif" srcSet="/assets/images/ecosystem/flow-portfolio-640.avif 640w, /assets/images/ecosystem/flow-portfolio-960.avif 960w, /assets/images/ecosystem/flow-portfolio-1254.avif 1254w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
             <source type="image/webp" srcSet="/assets/images/ecosystem/flow-portfolio-640.webp 640w, /assets/images/ecosystem/flow-portfolio-960.webp 960w, /assets/images/ecosystem/flow-portfolio-1254.webp 1254w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            <img src="/assets/images/ecosystem/flow-portfolio-960.jpg" alt="Gaurikrit Biodegradable Product Showcase — Prakritik Paint (eco-friendly cow-dung paint), Dhoop Cups, cow-dung logs and diyas, and biodegradable cups made from natural materials" width="1254" height="1254" loading="lazy" decoding="async" />
+            <img src="/assets/images/ecosystem/flow-portfolio-960.jpg" alt="Gaurikrit Biodegradable Product Showcase — Gaurikrit Eco-Paint (eco-friendly cow-dung paint), Dhoop Cups, cow-dung logs and diyas, and biodegradable cups made from natural materials" width="1254" height="1254" loading="lazy" decoding="async" />
           </picture>
           {"\n        "}
         </figure>

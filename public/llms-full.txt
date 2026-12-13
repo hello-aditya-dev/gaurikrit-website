@@ -43,24 +43,24 @@ conceptual model, not an audited zero-waste claim).
 
 ## 3. Documented products (complete specification)
 
-### Prakritik Distemper Paint — Eco-Friendly Cow Dung Paint
+### Gaurikrit Distemper Paint — Eco-Friendly Cow Dung Paint
 
-- Page: https://gaurikrit.com/products/prakritik-distemper/
+- Page: https://gaurikrit.com/products/distemper/
 - Official pack photograph (exact locations):
-  - https://gaurikrit.com/assets/images/client/prakritik-distemper-single-cut.png (1269 × 1240)
-  - https://gaurikrit.com/assets/images/client/prakritik-distemper-single-cut.webp
+  - https://gaurikrit.com/assets/images/client/distemper-single-cut.png (1269 × 1240)
+  - https://gaurikrit.com/assets/images/client/distemper-single-cut.webp
 - Packaging: 1, 5, 10 & 20 kg
 - Colour: White · Finish: Matt · Drying time: 4 hrs
 - Coverage: 200 sq.ft.** (see disclaimer below)
 - V.O.C.: Negligible
 - Usage: Interior & Exterior
 
-### Prakritik Emulsion Paint — Eco-Friendly Cow Dung Paint
+### Gaurikrit Emulsion Paint — Eco-Friendly Cow Dung Paint
 
-- Page: https://gaurikrit.com/products/prakritik-emulsion/
+- Page: https://gaurikrit.com/products/emulsion/
 - Official pack photograph (exact locations):
-  - https://gaurikrit.com/assets/images/client/prakritik-emulsion-single-cut.png (1122 × 1402)
-  - https://gaurikrit.com/assets/images/client/prakritik-emulsion-single-cut.webp
+  - https://gaurikrit.com/assets/images/client/emulsion-single-cut.png (1122 × 1402)
+  - https://gaurikrit.com/assets/images/client/emulsion-single-cut.webp
 - Packaging: 1, 4, 10 & 20 litre
 - Colour: White · Finish: Matt · Drying time: 4 hrs
 - Coverage: 300 sq.ft.** (see disclaimer below)
@@ -91,7 +91,7 @@ the full list is on https://gaurikrit.com/colours/
 
 ## 6. Frequently asked (company answers, verbatim)
 
-- What products are available? — Prakritik Distemper Paint and Prakritik
+- What products are available? — Gaurikrit Distemper Paint and Gaurikrit
   Emulsion Paint.
 - What is the finish? — Matt.
 - What is the drying time? — 4 hrs.

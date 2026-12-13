@@ -306,16 +306,16 @@ export default function Page() {
         </h2>
         {"\n        "}
         <p className="innov-documented__body">
-          {"\n          The natural-coatings focus is the most developed: Prakritik Distemper\n          and Prakritik Emulsion are documented, specified products with real\n          client photography — the reference point for how a research\n          direction becomes a Gaurikrit family.\n        "}
+          {"\n          The natural-coatings focus is the most developed: Gaurikrit Distemper\n          and Gaurikrit Emulsion are documented, specified products with real\n          client photography — the reference point for how a research\n          direction becomes a Gaurikrit family.\n        "}
         </p>
         {"\n        "}
         <div className="innov-documented__links">
           {"\n          "}
-          <a className="btn btn--primary" href="/products/prakritik-distemper/">
+          <a className="btn btn--primary" href="/products/distemper/">
             Distemper Paint
           </a>
           {"\n          "}
-          <a className="btn btn--secondary" href="/products/prakritik-emulsion/">
+          <a className="btn btn--secondary" href="/products/emulsion/">
             Emulsion Paint
           </a>
           {"\n          "}
@@ -332,11 +332,11 @@ export default function Page() {
         <picture>
           <source type="image/avif" srcSet="/assets/images/ecosystem/eco-paints-pair-640.avif 640w, /assets/images/ecosystem/eco-paints-pair-960.avif 960w, /assets/images/ecosystem/eco-paints-pair-1280.avif 1280w, /assets/images/ecosystem/eco-paints-pair-1920.avif 1920w" sizes="(min-width: 1024px) 55vw, calc(100vw - 2.5rem)" />
           <source type="image/webp" srcSet="/assets/images/ecosystem/eco-paints-pair-640.webp 640w, /assets/images/ecosystem/eco-paints-pair-960.webp 960w, /assets/images/ecosystem/eco-paints-pair-1280.webp 1280w, /assets/images/ecosystem/eco-paints-pair-1920.webp 1920w" sizes="(min-width: 1024px) 55vw, calc(100vw - 2.5rem)" />
-          <img src="/assets/images/ecosystem/eco-paints-pair-1280.jpg" alt="Prakritik Distemper and Emulsion paint packs — the documented Eco-Paints product family" width="1280" height="800" loading="lazy" decoding="async" />
+          <img src="/assets/images/ecosystem/eco-paints-pair-1280.jpg" alt="Gaurikrit Distemper and Emulsion paint packs — the documented Eco-Paints product family" width="1280" height="800" loading="lazy" decoding="async" />
         </picture>
         {"\n        "}
         <figcaption style={{"padding": "0.75rem 1.25rem", "fontSize": "0.75rem", "color": "var(--fg-muted)", "borderTop": "1px solid var(--border)", "fontStyle": "italic"} as React.CSSProperties}>
-          {"\n          Prakritik Distemper and Emulsion — the documented Eco-Paints family.\n        "}
+          {"\n          Gaurikrit Distemper and Emulsion — the documented Eco-Paints family.\n        "}
         </figcaption>
         {"\n      "}
       </figure>

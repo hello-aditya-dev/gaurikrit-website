@@ -61,17 +61,25 @@ export default function SiteHeader() {
                   Product Ecosystem
                 </a>
                 {"\n                            "}
-                <a href="/products/#eco-paints" className="nav-menu__link">
-                  Eco-Paints
-                </a>
-                {"\n                            "}
-                <a href="/products/prakritik-distemper/" className="nav-menu__link">
-                  Distemper Paint
-                </a>
-                {"\n                            "}
-                <a href="/products/prakritik-emulsion/" className="nav-menu__link">
-                  Emulsion Paint
-                </a>
+                <div className="nav-menu__group">
+                  {"\n                            "}
+                  <a href="/products/#eco-paints" className="nav-menu__link nav-menu__link--group">
+                    Eco-Paints
+                  </a>
+                  {"\n                            "}
+                  <div className="nav-menu__sub">
+                    {"\n                                "}
+                    <a href="/products/distemper/" className="nav-menu__link nav-menu__link--sub">
+                      Distemper Paint
+                    </a>
+                    {"\n                                "}
+                    <a href="/products/emulsion/" className="nav-menu__link nav-menu__link--sub">
+                      Emulsion Paint
+                    </a>
+                    {"\n                            "}
+                  </div>
+                  {"\n                        "}
+                </div>
                 {"\n                            "}
                 <a href="/colours/" className="nav-menu__link">
                   Colours
@@ -171,17 +179,21 @@ export default function SiteHeader() {
                 Product Ecosystem
               </a>
               {"\n                          "}
-              <a href="/products/#eco-paints" className="mobile-menu__sub-link">
+              <a href="/products/#eco-paints" className="mobile-menu__sub-link mobile-menu__sub-link--group">
                 Eco-Paints
               </a>
               {"\n                          "}
-              <a href="/products/prakritik-distemper/" className="mobile-menu__sub-link">
-                Distemper Paint
-              </a>
-              {"\n                          "}
-              <a href="/products/prakritik-emulsion/" className="mobile-menu__sub-link">
-                Emulsion Paint
-              </a>
+              <div className="mobile-menu__sub-sub">
+                {"\n                            "}
+                <a href="/products/distemper/" className="mobile-menu__sub-link mobile-menu__sub-link--nested">
+                  Distemper Paint
+                </a>
+                {"\n                            "}
+                <a href="/products/emulsion/" className="mobile-menu__sub-link mobile-menu__sub-link--nested">
+                  Emulsion Paint
+                </a>
+                {"\n                          "}
+              </div>
               {"\n                          "}
               <a href="/colours/" className="mobile-menu__sub-link">
                 Colours

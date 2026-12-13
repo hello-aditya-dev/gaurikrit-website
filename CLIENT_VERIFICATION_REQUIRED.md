@@ -8,7 +8,7 @@ The source brochure contains "BIS Standards: Confirm". Do NOT publicly state
 "BIS Certified", "BIS Approved", or "BIS Compliant" until exact documentation
 is supplied. Record the BIS status privately here when confirmed.
 
-## 2. Khadi India / Khadi Prakritik Paint marks
+## 2. Khadi India / Khadi Gaurikrit Eco-Paint marks
 Client packaging and brochure visibly contain Khadi India branding.
 Exact trademark/brand-use authorisation has not been supplied to this coding
 agent. Do NOT recreate the Khadi India logo or use Khadi branding as
@@ -64,7 +64,7 @@ if confirmed.
 
 ## 14. Additional bio-products — V16 four-family ecosystem
 The client strategy now presents FOUR product families: Eco-Paints
-(documented: Prakritik Distemper + Emulsion) plus GoCast Logs, Bio-Coal
+(documented: Gaurikrit Distemper + Emulsion) plus GoCast Logs, Bio-Coal
 Logs and Eco-Friendly Utility Products (development directions). The
 website presents the three undocumented families qualitatively ONLY —
 no photography, no specifications, no availability. Verify before
@@ -148,9 +148,9 @@ Confirm that `https://gaurikrit.com` is the final owned production domain before
 
 ### BROCHURE CLAIMS (GBP Broucher1.pdf) — NOT propagated until confirmed
 - [ ] "100% Eco-Friendly", "Low VOC Emissions", "Safe for Children & Families", "Allows Walls to Breathe", "Thermal Insulating" as site-wide claims
-- [ ] The chemical-paint-vs-Prakritik comparison (negative claims about conventional paint) — intentionally NOT published (no fear marketing)
+- [ ] The chemical-paint-vs-Gaurikrit comparison (negative claims about conventional paint) — intentionally NOT published (no fear marketing)
 - [ ] "Sourced from healthy dairy cows" + 6-step process descriptions — kept off-site until confirmed
-- [ ] Khadi India affiliation wording (visible on actual product label + brochure cover "GAURIKRIT KHADI PRAKRITIK PAINT") — may it be referenced on the site?
+- [ ] Khadi India affiliation wording (visible on actual product label + brochure cover "GAURIKRIT KHADI GAURIKRIT PAINT") — may it be referenced on the site?
 - [ ] Brochure address spellings ("Khurayawali / Post Amia / Khuruj") are typos — the company board spellings (Khuriyawali / Arniya / Khurja) are used on the site; confirm
 
 ### Already verified via company hoarding board (2026-09-27)
@@ -222,16 +222,16 @@ immediately below the artwork.
 
 ## 8. Brochure approval status
 
-The repository contains `prakritik-paint-brochure.pdf` (1,577,971 bytes,
+The repository contains `gaurikrit-paint-brochure.pdf` (1,577,971 bytes,
 4 pages, valid PDF 1.3) at `dist-hostinger/assets/documents/`. This file
 was supplied by the client but has not been explicitly confirmed as the
 approved public edition. The brochure cover image
-(`prakritik-paint-brochure-cover.jpg`) and the download link are
+(`gaurikrit-paint-brochure-cover.jpg`) and the download link are
 functional. The Downloads page uses a `data-brochure-detect` attribute
 that checks for the PDF's presence and shows/hides the download card
 accordingly.
 
-**Client action required**: Confirm that `prakritik-paint-brochure.pdf`
+**Client action required**: Confirm that `gaurikrit-paint-brochure.pdf`
 is the approved public edition, or supply the corrected version.
 
 ## 9. Stage 03 Product Portfolio image — RESOLVED

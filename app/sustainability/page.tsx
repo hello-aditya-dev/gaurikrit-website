@@ -311,9 +311,9 @@ export default function Page() {
         <figure className="resource-step__figure resource-step__figure--plate">
           {"\n          "}
           <picture>
-            <source type="image/avif" srcSet="/assets/images/ecosystem/prakritik-distemper-640.avif 640w, /assets/images/ecosystem/prakritik-distemper-960.avif 960w, /assets/images/ecosystem/prakritik-distemper-1280.avif 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            <source type="image/webp" srcSet="/assets/images/ecosystem/prakritik-distemper-640.webp 640w, /assets/images/ecosystem/prakritik-distemper-960.webp 960w, /assets/images/ecosystem/prakritik-distemper-1280.webp 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
-            <img src="/assets/images/ecosystem/prakritik-distemper-960.jpg" alt="Prakritik Distemper paint pack — the Eco-Paints product" width="960" height="720" loading="lazy" decoding="async" />
+            <source type="image/avif" srcSet="/assets/images/ecosystem/distemper-640.avif 640w, /assets/images/ecosystem/distemper-960.avif 960w, /assets/images/ecosystem/distemper-1280.avif 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
+            <source type="image/webp" srcSet="/assets/images/ecosystem/distemper-640.webp 640w, /assets/images/ecosystem/distemper-960.webp 960w, /assets/images/ecosystem/distemper-1280.webp 1280w" sizes="(min-width: 1100px) 22vw, (min-width: 768px) 45vw, calc(100vw - 2.5rem)" />
+            <img src="/assets/images/ecosystem/distemper-960.jpg" alt="Gaurikrit Distemper paint pack — the Eco-Paints product" width="960" height="720" loading="lazy" decoding="async" />
           </picture>
           {"\n        "}
         </figure>

@@ -21,9 +21,9 @@ LASTMOD = '2026-12-12'
 URLS = [
     ('/', 'weekly', '1.0'),
     ('/products/', 'weekly', '0.9'),
-    ('/products/prakritik-distemper/', 'monthly', '0.8'),
-    ('/products/prakritik-emulsion/', 'monthly', '0.8'),
-    ('/why-prakritik/', 'monthly', '0.7'),
+    ('/products/distemper/', 'monthly', '0.8'),
+    ('/products/emulsion/', 'monthly', '0.8'),
+    ('/why-eco-paint/', 'monthly', '0.7'),
     ('/about/', 'monthly', '0.7'),
     ('/sustainability/', 'monthly', '0.7'),
     ('/innovation/', 'monthly', '0.7'),
@@ -36,17 +36,17 @@ URLS = [
 
 # Authoritative image locations per route (exact on-site paths)
 PRODUCT_IMAGES = {
-    '/products/prakritik-distemper/': [
-        '/assets/images/client/prakritik-distemper-single-cut.png',
-        '/assets/images/client/prakritik-distemper-single-cut.webp',
+    '/products/distemper/': [
+        '/assets/images/client/distemper-single-cut.png',
+        '/assets/images/client/distemper-single-cut.webp',
     ],
-    '/products/prakritik-emulsion/': [
-        '/assets/images/client/prakritik-emulsion-single-cut.png',
-        '/assets/images/client/prakritik-emulsion-single-cut.webp',
+    '/products/emulsion/': [
+        '/assets/images/client/emulsion-single-cut.png',
+        '/assets/images/client/emulsion-single-cut.webp',
     ],
     '/products/': [
-        '/assets/images/client/prakritik-distemper-single-cut.png',
-        '/assets/images/client/prakritik-emulsion-single-cut.png',
+        '/assets/images/client/distemper-single-cut.png',
+        '/assets/images/client/emulsion-single-cut.png',
     ],
 }
 

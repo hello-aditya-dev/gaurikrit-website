@@ -52,7 +52,7 @@ export default function Page() {
         </h1>
         {"\n      "}
         <p className="calc-hero__sub">
-          {"\n        Walk through four quick choices — what you are painting, where, which\n        Prakritik format, and how much wall area. We summarise the project for\n        you to send to Gaurikrit.\n      "}
+          {"\n        Walk through four quick choices — what you are painting, where, which\n        Gaurikrit format, and how much wall area. We summarise the project for\n        you to send to Gaurikrit.\n      "}
         </p>
         {"\n      "}
       </div>
