@@ -1,0 +1,362 @@
+1:"$Sreact.fragment"
+4:"/gaurikrit-website/_next/static/chunks/2s-l65kls38yf.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+11:"ViewportBoundary"
+12:I[97367,["$4"],"$11"]
+14:"MetadataBoundary"
+15:I[97367,["$4"],"$14"]
+16:"$Sreact.suspense"
+18:I[68027,["$4"],"default",1]
+:HS["/assets/css/app.css","gk"]
+7:X
+b:Ta2d,
+  /* ===== Editorial image reset (V4 — NO mix-blend-mode, NO blur filters) ===== */
+  .editorial-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* ===== HERO — REVERSED (product left, copy right — warm env) ===== */
+  .product-detail { padding-bottom: 2rem; }
+  .product-detail__hero {
+    display: grid; gap: 2rem; padding-top: calc(var(--header-h) + 2rem);
+    padding-bottom: 2rem; align-items: center;
+  }
+  @media (min-width: 1024px) {
+    .product-detail__hero {
+      grid-template-columns: minmax(0, 11fr) minmax(0, 9fr); gap: clamp(2.5rem, 5vw, 4rem);
+    }
+    /* Reversed: product is the first child, on the left. */
+    .product-detail--warm .product-detail__hero > :first-child { order: 1; }
+    .product-detail--warm .product-detail__hero > :last-child  { order: 2; }
+  }
+  /* V12: media is ONE designed catalogue panel (same language as the home
+     product chapters, app.css §14) — soft neutral wall plate tinted with
+     the format wash, complete pack anchored toward the base, slim
+     wall-finish strip. Hairline border only: no 3px accent stripe,
+     no shadow. */
+  .product-detail__media {
+    display: flex; flex-direction: column;
+    /* V81: limewash page ground — cutout bucket floats without a backdrop box. */
+    background: var(--limewash);
+    border: 0;
+    aspect-ratio: auto;
+    border-radius: var(--r-panel); overflow: hidden;
+  }
+  /* V20 §37: landscape catalogue presentation — the new master IS the
+     composition (product at native-scale with negative space), so
+     contain-fit shows the whole designed plate. Product is never cropped:
+     lid, body and base always visible. */
+  .product-detail__panel { position: relative; aspect-ratio: 4 / 3; }
+  .product-detail__panel img {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: contain;
+  }
+  .product-detail__info { display: flex; flex-direction: column; gap: 0.75rem; }
+  .product-detail__name { margin-top: 0.5rem; }
+  .product-detail__descriptor { color: var(--leaf); }
+
+  /* ===== SPEC SHEET ===== */
+  .emulsion-specs-section { padding-block: var(--section-y); }
+  .spec-sheet__head { margin-bottom: 1.5rem; }
+  .spec-sheet__list { grid-template-columns: minmax(0, 1fr); }
+
+  /* ===== COVERAGE DISCLAIMER ===== */
+  .coverage-disclaimer { margin-top: 2rem; border-left-color: var(--leaf); }
+
+  /* ===== ASHTA LAABH — the shared typographic grid (app.css §18) ===== */
+  .emulsion-ashta-section { padding-block: var(--section-y); }
+  .emulsion-ashta-section__head { max-width: 48rem; margin-bottom: 2.5rem; }
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$La","\n",["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$b"}}],"\n\n","\n",["$","section",null,{"className":"product-detail product-detail--warm","aria-labelledby":"emulsion-title","children":["\n  ","$Lc","\n"]}],"\n\n","\n","$Ld","\n\n","\n","$Le","\n\n","\n","$Lf","\n    "],null,"$L10"]}],"p":false,"v":null}}]]
+8:[["children",{"s":"emulsion","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q9"}]]
+3:[["children",{"s":"products","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$7"},"c":"$Q8"}]]
+0:{"P":null,"c":["","products","emulsion",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/gaurikrit-website/_next/static/chunks/2s-l65kls38yf.js","async":true,"nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Fsk6nrE6htOoYmwmY7yDt"}
+1d:I[97367,["$4"],"OutletBoundary"]
+:HL["/assets/brand/gaurikrit-logo-mark-sm.png","image",{"type":"image/png"}]
+:HL["/assets/fonts/manrope-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+:HL["/assets/fonts/newsreader-latin.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
+7:C
+19:[["$","source",null,{"type":"image/webp","srcSet":"/assets/images/client/emulsion-single-cut.webp"}],["$","img",null,{"className":"media-product","src":"/assets/images/client/emulsion-single-cut.png","alt":"Emulsion paint pack — a clean single Emulsion bucket from the Eco-Paint range","width":"1122","height":"1402","loading":"eager","fetchPriority":"high","decoding":"async"}]]
+c:["$","div",null,{"className":"container","children":["\n    ",["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":["\n      ",["$","a",null,{"href":"/","children":"Home"}],["$","span",null,{"children":"›"}],"\n      ",["$","a",null,{"href":"/products/","children":"Products"}],["$","span",null,{"children":"›"}],"\n      ",["$","span",null,{"children":"Emulsion"}],"\n    "]}],"\n\n    ",["$","div",null,{"className":"product-detail__hero","data-hero-enter":"","children":["\n      ",["$","figure",null,{"className":"product-detail__media","children":["\n        ",["$","div",null,{"className":"product-detail__panel","children":["\n          ","\n          ",["$","picture",null,{"children":"$19"}],"\n        "]}],"\n      "]}],"\n\n      ",["$","div",null,{"className":"product-detail__info","children":["\n        ",["$","span",null,{"className":"emulsion-hero__eyebrow","children":"Format 02 — Emulsion"}],"\n        ",["$","h1",null,{"className":"product-detail__name","id":"emulsion-title","children":"Emulsion Paint"}],"\n        ",["$","p",null,{"className":"product-detail__descriptor","children":"Eco-Friendly Cow Dung Paint"}],"\n        ",["$","p",null,{"className":"emulsion-hero__body","children":"\n          The emulsion format of the Eco-Paint family — supplied in\n          1, 4, 10 & 20 litre packs, with a listed coverage of\n          300 sq.ft..\n        "}],"\n        ",["$","div",null,{"className":"emulsion-hero__cta-row","children":["\n          ",["$","a",null,{"className":"btn btn--primary btn--lg","href":"/contact/?interest=emulsion","children":"Enquire About Emulsion"}],"\n          ",["$","a",null,{"className":"btn btn--outline","href":"/products/","children":"View All Products"}],"\n        "]}],"\n      "]}],"\n    "]}],"\n  "]}]
+d:["$","section",null,{"className":"section section--paper emulsion-specs-section","aria-labelledby":"specs-title","children":["\n  ",["$","div",null,{"className":"container","children":["\n    ",["$","div",null,{"className":"spec-sheet__head section-heading section-heading--left","data-reveal":"","children":["\n      ",["$","span",null,{"className":"spec-sheet__eyebrow","children":"Specifications"}],"\n      ",["$","h2",null,{"className":"spec-sheet__title","id":"specs-title","children":"Product specifications"}],"\n      ","\n      ",["$","button",null,{"type":"button","className":"spec-sheet__print","data-print-spec":"","children":["\n        ",["$","svg",null,{"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"M6 9V2h12v7"}],["$","path",null,{"d":"M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"}],["$","rect",null,{"x":"6","y":"14","width":"12","height":"8","rx":"1"}]]}],"\n        ",["$","span",null,{"children":"Print spec sheet"}],"\n      "]}],"\n    "]}],"\n\n    ",["$","dl",null,{"className":"spec-sheet__list","data-reveal":"","children":["\n        ",["$","div",null,{"className":"spec-sheet__item","children":["\n          ",["$","span",null,{"className":"spec-sheet__num","children":"01"}],"\n          ",["$","div",null,{"children":["\n            ",["$","dt",null,{"className":"spec-sheet__label","children":"Packaging"}],"\n            ",["$","dd",null,{"className":"spec-sheet__value","children":["\n              1, 4, 10 & 20 litre\n              ",["$","small",null,{"children":"1 litre / 4 litre / 10 litre / 20 litre packs"}],"\n            "]}],"\n          "]}],"\n        "]}],"\n        ",["$","div",null,{"className":"spec-sheet__item","children":["\n          ",["$","span",null,{"className":"spec-sheet__num","children":"02"}],"\n          ",["$","div",null,{"children":["\n            ",["$","dt",null,{"className":"spec-sheet__label","children":"Colour"}],"\n            ",["$","dd",null,{"className":"spec-sheet__value","children":"\n              White\n            "}],"\n          "]}],"\n        "]}],"\n        ",["$","div",null,{"className":"spec-sheet__item","children":["\n          ",["$","span",null,{"className":"spec-sheet__num","children":"03"}],"\n          ",["$","div",null,{"children":["\n            ",["$","dt",null,{"className":"spec-sheet__label","children":"Finish"}],"\n            ",["$","dd",null,{"className":"spec-sheet__value","children":"\n              Matt\n            "}],"\n          "]}],"\n        "]}],"\n        ",["$","div",null,{"className":"spec-sheet__item","children":["\n          ",["$","span",null,{"className":"spec-sheet__num","children":"04"}],"\n          ",["$","div",null,{"children":["\n            ",["$","dt",null,{"className":"spec-sheet__label","children":"Drying time"}],"\n            ",["$","dd",null,{"className":"spec-sheet__value","children":"\n              4 hrs\n            "}],"\n          "]}],"\n        "]}],"\n        ",["$","div",null,{"className":"spec-sheet__item","children":["\n          ",["$","span",null,{"className":"spec-sheet__num","children":"05"}],"\n          ",["$","div",null,{"children":["\n            ",["$","dt",null,{"className":"spec-sheet__label","children":"Coverage"}],"\n            ",["$","dd",null,{"className":"spec-sheet__value","children":["\n              300 sq.ft.**\n              ",["$","small",null,{"children":"** Actual coverage may vary from mentioned coverage due to factors such as method, condition of application surface, roughness and porosity."}],"\n            "]}],"\n          "]}],"\n        "]}],"\n        ",["$","div",null,{"className":"spec-sheet__item","children":["\n          ",["$","span",null,{"className":"spec-sheet__num","children":"06"}],"\n          ",["$","div",null,{"children":["\n            ",["$","dt",null,{"className":"spec-sheet__label","children":"V.O.C."}],"\n            ",["$","dd",null,{"className":"spec-sheet__value","children":"\n              Negligible\n            "}],"\n          "]}],"\n        "]}],"\n        ",["$","div",null,{"className":"spec-sheet__item","children":["\n          ",["$","span",null,{"className":"spec-sheet__num","children":"07"}],"\n          ",["$","div",null,{"children":["\n            ",["$","dt",null,{"className":"spec-sheet__label","children":"Usage"}],"\n            ",["$","dd",null,{"className":"spec-sheet__value","children":"\n              Interior & Exterior\n            "}],"\n          "]}],"\n        "]}],"\n    "]}],"\n\n    ","$L1a","\n\n    ","\n    ","$L1b","\n    ","\n    ","$L1c","\n  "]}],"\n"]}]
+e:["$","section",null,{"className":"section section--haldi-wash emulsion-ashta-section","aria-labelledby":"emulsion-ashta-title","children":["\n  ",["$","div",null,{"className":"container","children":["\n    ",["$","div",null,{"className":"emulsion-ashta-section__head section-heading section-heading--left","data-reveal":"","children":["\n      ",["$","span",null,{"className":"section-heading__eyebrow","children":"Ashta Laabh — अष्ट लाभ"}],"\n      ",["$","h2",null,{"className":"section-heading__title","id":"emulsion-ashta-title","children":"Eight benefits of Eco-Paint"}],"\n      ",["$","p",null,{"className":"section-heading__desc","children":"\n        Benefits as listed in the Eco-Paint brochure.\n      "}],"\n    "]}],"\n\n    ",["$","ol",null,{"className":"benefits-grid","data-reveal-stagger":"","children":["\n        ",["$","li",null,{"className":"benefits-grid__item","children":["\n          ",["$","span",null,{"className":"benefits-grid__num","aria-hidden":"true","children":"01"}],"\n          ",["$","span",null,{"className":"benefits-grid__name","children":"Antibacterial"}],"\n          ",["$","span",null,{"className":"benefits-grid__deva","children":"जीवाणुरोधी"}],"\n        "]}],"\n        ",["$","li",null,{"className":"benefits-grid__item","children":["\n          ",["$","span",null,{"className":"benefits-grid__num","aria-hidden":"true","children":"02"}],"\n          ",["$","span",null,{"className":"benefits-grid__name","children":"Antifungal"}],"\n          ",["$","span",null,{"className":"benefits-grid__deva","children":"कवकरोधी"}],"\n        "]}],"\n        ",["$","li",null,{"className":"benefits-grid__item","children":["\n          ",["$","span",null,{"className":"benefits-grid__num","aria-hidden":"true","children":"03"}],"\n          ",["$","span",null,{"className":"benefits-grid__name","children":"Eco-Friendly"}],"\n          ",["$","span",null,{"className":"benefits-grid__deva","children":"पर्यावरण-मित्र"}],"\n        "]}],"\n        ",["$","li",null,{"className":"benefits-grid__item","children":["\n          ",["$","span",null,{"className":"benefits-grid__num","aria-hidden":"true","children":"04"}],"\n          ",["$","span",null,{"className":"benefits-grid__name","children":"Natural Thermal Insulator"}],"\n          ",["$","span",null,{"className":"benefits-grid__deva","children":"प्राकृतिक ऊष्मीय इन्सुलेटर"}],"\n        "]}],"\n        ",["$","li",null,{"className":"benefits-grid__item","children":["\n          ",["$","span",null,{"className":"benefits-grid__num","aria-hidden":"true","children":"05"}],"\n          ",["$","span",null,{"className":"benefits-grid__name","children":"Cost-Effective"}],"\n          ",["$","span",null,{"className":"benefits-grid__deva","children":"किफ़ायती"}],"\n        "]}],"\n        ",["$","li",null,{"className":"benefits-grid__item","children":["\n          ",["$","span",null,{"className":"benefits-grid__num","aria-hidden":"true","children":"06"}],"\n          ",["$","span",null,{"className":"benefits-grid__name","children":"Free from Heavy Metals"}],"\n          ",["$","span",null,{"className":"benefits-grid__deva","children":"भारी धातुओं से मुक्त"}],"\n        "]}],"\n        ",["$","li",null,{"className":"benefits-grid__item","children":["\n          ",["$","span",null,{"className":"benefits-grid__num","aria-hidden":"true","children":"07"}],"\n          ",["$","span",null,{"className":"benefits-grid__name","children":"Non-Toxic"}],"\n          ",["$","span",null,{"className":"benefits-grid__deva","children":"गैर-विषाक्त"}],"\n        "]}],"\n        ",["$","li",null,{"className":"benefits-grid__item","children":["\n          ",["$","span",null,{"className":"benefits-grid__num","aria-hidden":"true","children":"08"}],"\n          ",["$","span",null,{"className":"benefits-grid__name","children":"Odourless"}],"\n          ",["$","span",null,{"className":"benefits-grid__deva","children":"गंधरहित"}],"\n        "]}],"\n    "]}],"\n  "]}],"\n"]}]
+f:["$","section",null,{"className":"section section--paper","aria-labelledby":"cross-title","children":["\n  ",["$","div",null,{"className":"container","children":["\n    ",["$","div",null,{"className":"emulsion-cta","data-reveal":"","children":["\n      ",["$","div",null,{"className":"emulsion-cta__inner","children":["\n        ",["$","div",null,{"children":["\n          ",["$","span",null,{"className":"emulsion-hero__eyebrow","children":"Looking at the other format?"}],"\n          ",["$","h2",null,{"className":"emulsion-cta__title","id":"cross-title","children":"Distemper"}],"\n          ",["$","p",null,{"className":"emulsion-cta__body","children":"\n            Cow dung-based Distemper Paint. Coverage 200 sq.ft.**.\n            Supplied in 1, 5, 10 & 20 kg packs.\n          "}],"\n        "]}],"\n        ",["$","div",null,{"className":"emulsion-cta__actions","children":["\n          ",["$","a",null,{"className":"btn btn--secondary","href":"/products/distemper/","children":"View Distemper"}],"\n        "]}],"\n      "]}],"\n    "]}],"\n  "]}],"\n"]}]
+10:["$","$L1d",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]
+2:["$","html",null,{"lang":"en","children":["$","body",null,{"className":"page-error-404","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var d=document.documentElement;d.classList.add('anim');setTimeout(function(){if(!d.classList.contains('reveal-ready'))d.classList.remove('anim')},1600)}}catch(e){}"}}],["$","link",null,{"rel":"icon","href":"/favicon.ico","sizes":"any"}],["$","link",null,{"rel":"icon","href":"/favicon-32x32.png","type":"image/png","sizes":"32x32"}],["$","link",null,{"rel":"icon","href":"/favicon-16x16.png","type":"image/png","sizes":"16x16"}],["$","link",null,{"rel":"apple-touch-icon","href":"/apple-touch-icon.png"}],["$","link",null,{"rel":"manifest","href":"/site.webmanifest"}],["$","link",null,{"rel":"preload","href":"/assets/brand/gaurikrit-logo-mark-sm.png","as":"image","type":"image/png"}],["$","link",null,{"rel":"preload","href":"/assets/fonts/manrope-latin.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}],["$","link",null,{"rel":"preload","href":"/assets/fonts/newsreader-latin.woff2","as":"font","type":"font/woff2","crossOrigin":"anonymous"}],[["$","a",null,{"href":"#main","className":"skip-link","children":"Skip to content"}],["$","header",null,{"className":"site-header","id":"site-header","data-scrolled":"false","children":["\n        ",["$","div",null,{"className":"container site-header__inner","children":["\n            ",["$","a",null,{"href":"/","className":"brand","aria-label":"Gaurikrit home","children":["\n                ",["$","span",null,{"className":"brand__mark","data-official-image":"/assets/brand/gaurikrit-logo-mark-sm.png","children":["\n                    ",["$","img",null,{"className":"brand__official","src":"/assets/brand/gaurikrit-logo-mark-sm.png","alt":"Gaurikrit","width":"36","height":"36"}],"\n                    "]}],"\n                ",["$","span",null,{"className":"brand__text","children":["\n                    ",["$","span",null,{"className":"brand__name","children":"Gaurikrit"}],"\n                    ",["$","span",null,{"className":"brand__sub","children":"Bio Products"}],"\n                "]}],"\n            "]}],"\n\n            ",["$","nav",null,{"className":"site-nav","aria-label":"Primary","data-spy":"","children":["\n        ",["$","a",null,{"href":"/","className":"site-nav__link","data-nav-link":"/","children":"Home"}],"\n        ",["$","a",null,{"href":"/about/","className":"site-nav__link","data-nav-link":"/about/","children":"Our Story"}],"\n                    ",["$","div",null,{"className":"site-nav__item","data-nav-menu":"","children":["\n                        ",["$","button",null,{"type":"button","className":"site-nav__link site-nav__link--parent","data-nav-link":"/products/","aria-expanded":"false","aria-haspopup":"true","aria-controls":"nav-products-menu","children":["\n                            Products\n                            ",["$","svg",null,{"className":"site-nav__chevron","width":"10","height":"10","viewBox":"0 0 10 10","fill":"none","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"round","aria-hidden":"true","children":["$","path",null,{"d":"M2 3.5 5 6.5 8 3.5"}]}],"\n                        "]}],"\n                        ",["$","div",null,{"className":"nav-menu","id":"nav-products-menu","hidden":true,"children":["\n                            ",["$","a",null,{"href":"/products/","className":"nav-menu__link nav-menu__link--strong","children":"Product Ecosystem"}],"\n                            ",["$","div",null,{"className":"nav-menu__group","children":["\n                            ",["$","a",null,{"href":"/products/#eco-paints","className":"nav-menu__link nav-menu__link--group","children":"Eco-Paints"}],"\n                            ",["$","div",null,{"className":"nav-menu__sub","children":["\n                                ",["$","a",null,{"href":"/products/distemper/","className":"nav-menu__link nav-menu__link--sub","children":"Distemper Paint"}],"\n                                ",["$","a",null,{"href":"/products/emulsion/","className":"nav-menu__link nav-menu__link--sub","children":"Emulsion Paint"}],"\n                            "]}],"\n                        "]}],"\n                            ",["$","a",null,{"href":"/products/#cow-dung-logs","className":"nav-menu__link","children":"Cow-Dung Logs"}],"\n                            ","$L1f","\n                            ","$L20","\n                        "]}],"\n                    "]}],"\n        ","$L21","\n        ","$L22","\n            "]}],"\n\n            ","$L23","\n        "]}],"\n    "]}],"$L24"],"$L25","$L26","$L27","$L28","$L29"]}]}]
+57:I[75989,["$4"],"default"]
+1a:["$","p",null,{"className":"coverage-disclaimer","data-reveal":"","children":["\n      ",["$","span",null,{"className":"coverage-disclaimer__label","children":"Coverage note"}],"\n      ",["$","span",null,{"className":"coverage-disclaimer__text","children":"Actual coverage may vary from mentioned coverage due to factors such as method, condition of application surface, roughness and porosity."}],"\n    "]}]
+1b:["$","p",null,{"className":"spec-plan","data-reveal":"","children":["\n      ",["$","span",null,{"className":"spec-plan__label","children":"Plan your quantity"}],"\n      ",["$","a",null,{"className":"spec-plan__link","href":"/paint-calculator/?paint=emulsion","children":["\n        Open the paint calculator, pre-set for Emulsion\n        ",["$","span",null,{"className":"spec-plan__arrow","aria-hidden":"true","children":"→"}],"\n      "]}],"\n    "]}]
+1c:["$","p",null,{"className":"spec-plan","data-reveal":"","style":{"marginTop":"0.5rem"},"children":["\n      ",["$","span",null,{"className":"spec-plan__label","children":"Explore colours"}],"\n      ",["$","a",null,{"className":"spec-plan__link","href":"/colours/","children":["\n        Explore the shade collections\n        ",["$","span",null,{"className":"spec-plan__arrow","aria-hidden":"true","children":"→"}],"\n      "]}],"\n    "]}]
+1f:["$","a",null,{"href":"/products/#bio-briquettes","className":"nav-menu__link","children":"Bio-Briquettes"}]
+20:["$","a",null,{"href":"/products/#utility-products","className":"nav-menu__link","children":"Eco Utility Products"}]
+21:["$","a",null,{"href":"/sustainability/","className":"site-nav__link","data-nav-link":"/sustainability/","children":"Sustainability"}]
+22:["$","a",null,{"href":"/contact/","className":"site-nav__link","data-nav-link":"/contact/","children":"Contact"}]
+23:["$","div",null,{"className":"site-header__actions","children":["\n                ",["$","a",null,{"href":"/contact/","className":"btn btn--primary btn--sm site-header__cta","children":"Talk to Us"}],"\n                ",["$","button",null,{"className":"menu-toggle","aria-label":"Open menu","data-menu-toggle":"","aria-expanded":"false","children":["\n                    ",["$","svg",null,{"width":"24","height":"24","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","children":["$","path",null,{"d":"M3 6h18M3 12h18M3 18h18"}]}],"\n                "]}],"\n            "]}]
+24:["$","div",null,{"className":"mobile-menu","data-mobile-menu":"","hidden":true,"children":["\n        ",["$","div",null,{"className":"mobile-menu__panel","children":["\n            ",["$","div",null,{"className":"mobile-menu__head","children":["\n                ",["$","span",null,{"className":"mobile-menu__title","children":"Menu"}],"\n                ",["$","button",null,{"className":"mobile-menu__close","aria-label":"Close menu","data-menu-close":"","children":["\n                    ",["$","svg",null,{"width":"24","height":"24","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","children":["$","path",null,{"d":"M18 6 6 18M6 6l12 12"}]}],"\n                "]}],"\n            "]}],"\n            ",["$","nav",null,{"className":"mobile-menu__nav","aria-label":"Mobile","children":["\n                ",["$","a",null,{"href":"/","className":"mobile-menu__link","data-nav-link":"/","children":["Home",["$","span",null,{"className":"mobile-menu__arrow","children":"→"}]]}],"\n                ",["$","a",null,{"href":"/about/","className":"mobile-menu__link","data-nav-link":"/about/","children":["Our Story",["$","span",null,{"className":"mobile-menu__arrow","children":"→"}]]}],"\n                ",["$","a",null,{"href":"/products/","className":"mobile-menu__link","data-nav-link":"/products/","children":["Products",["$","span",null,{"className":"mobile-menu__arrow","children":"→"}]]}],"\n                      ",["$","div",null,{"className":"mobile-menu__sub","children":["\n                          ",["$","a",null,{"href":"/products/","className":"mobile-menu__sub-link","children":"Product Ecosystem"}],"\n                          ",["$","a",null,{"href":"/products/#eco-paints","className":"mobile-menu__sub-link mobile-menu__sub-link--group","children":"Eco-Paints"}],"\n                          ",["$","div",null,{"className":"mobile-menu__sub-sub","children":["\n                            ",["$","a",null,{"href":"/products/distemper/","className":"mobile-menu__sub-link mobile-menu__sub-link--nested","children":"Distemper Paint"}],"\n                            ",["$","a",null,{"href":"/products/emulsion/","className":"mobile-menu__sub-link mobile-menu__sub-link--nested","children":"Emulsion Paint"}],"\n                          "]}],"\n                          ",["$","a",null,{"href":"/products/#cow-dung-logs","className":"mobile-menu__sub-link","children":"Cow-Dung Logs"}],"\n                          ",["$","a",null,{"href":"/products/#bio-briquettes","className":"mobile-menu__sub-link","children":"Bio-Briquettes"}],"\n                          ",["$","a",null,{"href":"/products/#utility-products","className":"mobile-menu__sub-link","children":"Eco Utility Products"}],"\n                      "]}],"\n                ",["$","a",null,{"href":"/sustainability/","className":"mobile-menu__link","data-nav-link":"/sustainability/","children":["Sustainability",["$","span",null,{"className":"mobile-menu__arrow","children":"→"}]]}],"\n                ",["$","a",null,{"href":"/contact/","className":"mobile-menu__link","data-nav-link":"/contact/","children":["Contact",["$","span",null,{"className":"mobile-menu__arrow","children":"→"}]]}],"\n            "]}],"\n            ","\n            ",["$","div",null,{"className":"mobile-menu__utilities","children":["\n                ",["$","p",null,{"className":"mobile-menu__utilities-label","children":"Tools"}],"\n                    ",["$","a",null,{"href":"/paint-calculator/","className":"mobile-menu__utility-link","children":"Painting Calculator"}],"\n                    ",["$","a",null,{"href":"/downloads/","className":"mobile-menu__utility-link","children":"Downloads / Brochure"}],"\n            "]}],"\n            ",["$","div",null,{"className":"mobile-menu__foot","children":["\n                ",["$","a",null,{"href":"/contact/","className":"btn btn--primary btn--block","children":"Talk to Us"}],"\n            "]}],"\n        "]}],"\n    "]}]
+2b:T9f1,
+  .error-page {
+    min-height: 80vh; min-height: 80dvh; display: flex; align-items: center; justify-content: flex-start;
+    text-align: left; padding-block: clamp(3rem, 8vw, 6rem);
+    padding-top: calc(var(--header-h) + 3rem);
+    position: relative; overflow: hidden;
+  }
+  /* V4: field-botanicals SVG kept as small decorative accent at low opacity. */
+  .error-page__bg {
+    position: absolute; right: -2rem; top: 50%; transform: translateY(-50%);
+    width: 22rem; height: 22rem; opacity: 0.08; z-index: 0;
+    pointer-events: none; color: var(--forest);
+  }
+  @media (max-width: 768px) {
+    .error-page__bg { width: 14rem; height: 14rem; right: -3rem; opacity: 0.06; }
+  }
+  .error-page__inner {
+    position: relative; z-index: 1; max-width: 40rem;
+  }
+  /* V4: use the real official logo mark (696×700) for the brand seal.
+     Falls back to the gaurikrit-cow-mark SVG if the PNG is missing. */
+  .error-page__seal {
+    position: relative;
+    width: 4rem; height: 4rem; margin: 0 0 1.5rem;
+    display: flex; align-items: center; justify-content: center;
+    background: transparent; /* V26: the official mark carries genuine alpha — no plate */
+    border-radius: var(--r-card);
+    overflow: hidden;
+  }
+  .error-page__seal .error-page__seal-img {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: contain;
+    padding: 0.375rem;
+    z-index: 2;
+  }
+  .error-page__seal .error-page__seal-fallback {
+    position: absolute; inset: 0; z-index: 1;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--forest);
+  }
+  .error-page__seal .error-page__seal-fallback svg { width: 70%; height: 70%; }
+  .error-page__code {
+    font-family: var(--font-display); font-size: clamp(3rem, 10vw, 5.5rem);
+    font-weight: 700; color: var(--primary); line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .error-page__deva {
+    font-family: var(--font-deva); font-size: clamp(1.25rem, 2.5vw, 1.625rem);
+    color: var(--haldi-deep); margin-top: 0.75rem;
+  }
+  .error-page__msg {
+    font-family: var(--font-display); font-size: clamp(1.5rem, 4vw, 2.25rem);
+    margin-top: 1.25rem; color: var(--fg); line-height: 1.2;
+    text-wrap: balance;
+  }
+  .error-page__sub {
+    margin-top: 1.25rem; font-size: 1rem; color: var(--fg-muted);
+    line-height: 1.7; max-width: 50ch;
+  }
+  .error-page__actions {
+    margin-top: 2rem; display: flex; flex-direction: column; gap: 0.75rem;
+  }
+  @media (min-width: 480px) {
+    .error-page__actions { flex-direction: row; align-items: center; }
+  }
+25:["$","main",null,{"id":"main","className":"site-main","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$L2a","\n",["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$2b"}}],"\n\n",["$","section",null,{"className":"error-page bg-limewash","aria-labelledby":"error-title","children":["\n  ",["$","div",null,{"className":"error-page__bg","aria-hidden":"true","children":["\n    ",["$","svg",null,{"viewBox":"0 0 220 220","xmlns":"http://www.w3.org/2000/svg","role":"img","aria-hidden":"true","preserveAspectRatio":"xMidYMid meet","width":"100%","height":"100%","children":["\n  ",["$","title",null,{"children":"Field botanicals"}],"\n\n  ",["$","g",null,{"fill":"none","stroke":"var(--forest)","strokeWidth":"1.2","strokeLinecap":"round","strokeLinejoin":"round","children":["\n\n    ","\n    ","\n    ",["$","path",null,{"d":"M 40 200 L 40 60","strokeWidth":"1.3"}],"\n\n    ","\n    ","$L2c","\n    ","$L2d","\n    ","$L2e","\n    ","$L2f","\n    ","\n    ","$L30","\n    ","\n    ","$L31","\n\n    ","\n    ","$L32","\n    ","$L33","\n\n    ","\n    ","$L34","\n    ","$L35","\n    ","$L36","\n\n\n    ","\n    ","\n    ","$L37","\n\n    ","\n    ","$L38","\n    ","$L39","\n    ","$L3a","\n    ","$L3b","\n    ","$L3c","\n\n    ","\n    ","$L3d","\n    ","$L3e","\n    ","$L3f","\n    ","$L40","\n    ","$L41","\n\n    ","\n    ","$L42","\n    ","$L43","\n    ","$L44","\n    ","$L45","\n\n    ","\n    ","$L46","\n\n\n    ","\n    ","\n    ","$L47","\n\n    ","\n    ","$L48","\n    ","$L49","\n\n    ","\n    ","$L4a","\n    ","$L4b","\n\n    ","\n    ","$L4c","\n\n    ","\n    ","$L4d","\n\n  "]}],"\n\n  ","\n  ","$L4e","\n\n"]}],"\n  "]}],"\n  ","$L4f","\n"]}],"\n    "],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]
+26:[["$","footer",null,{"className":"site-footer","id":"footer","children":["\n        ",["$","div",null,{"className":"container site-footer__main","children":["\n            ",["$","div",null,{"className":"site-footer__brand","children":["\n                ",["$","a",null,{"href":"/","className":"brand brand--footer","children":["\n                    ",["$","span",null,{"className":"brand__mark","data-official-image":"/assets/brand/gaurikrit-logo-mark-sm.png","children":["\n                        ",["$","img",null,{"className":"brand__official","src":"/assets/brand/gaurikrit-logo-mark-sm.png","alt":"Gaurikrit","width":"36","height":"36"}],"\n                        "]}],"\n                    ",["$","span",null,{"className":"brand__name","children":"Gaurikrit"}],"\n                "]}],"\n                ",["$","p",null,{"className":"site-footer__brandline","children":"Good for Nature. Good for Life."}],"\n                ",["$","p",null,{"className":"site-footer__legal-name","children":"Khurja, District Bulandshahr, Uttar Pradesh – 203131"}],"\n            "]}],"\n            ",["$","nav",null,{"className":"site-footer__col site-footer__col--company","aria-label":"Company","children":["\n                ",["$","h4",null,{"className":"site-footer__heading","children":"Company"}],"\n                ",["$","a",null,{"href":"/","children":"Home"}],"\n                ",["$","a",null,{"href":"/about/","children":"Our Story"}],"\n                ",["$","a",null,{"href":"/colours/","children":"Colours"}],"\n                ",["$","a",null,{"href":"/sustainability/","children":"Sustainability"}],"\n                ",["$","a",null,{"href":"/sustainability/","children":"Innovation"}],"\n            "]}],"\n            ",["$","nav",null,{"className":"site-footer__col","aria-label":"Products","children":["\n                ",["$","h4",null,{"className":"site-footer__heading","children":"Products"}],"\n                ",["$","a",null,{"href":"/products/#eco-paints","children":"Eco-Paints"}],"\n                ",["$","a",null,{"href":"/products/distemper/","children":"Distemper Paint"}],"\n                ",["$","a",null,{"href":"/products/emulsion/","children":"Emulsion Paint"}],"\n                ",["$","a",null,{"href":"/products/#cow-dung-logs","children":"Cow-Dung Logs"}],"\n                ",["$","a",null,{"href":"/products/#bio-briquettes","children":"Bio-Briquettes"}],"\n                ",["$","a",null,{"href":"/products/#utility-products","children":"Eco Utility Products"}],"\n            "]}],"\n            ",["$","nav",null,{"className":"site-footer__col site-footer__col--work","aria-label":"Work with us","children":["\n                ",["$","h4",null,{"className":"site-footer__heading","children":"Work With Us"}],"\n                ",["$","a",null,{"href":"/contact/","children":"Partners"}],"\n                ",["$","a",null,{"href":"/paint-calculator/","children":"Painting Calculator"}],"\n                ",["$","a",null,{"href":"/downloads/","children":"Downloads"}],"\n                ",["$","a",null,{"href":"/contact/","children":"Contact"}],"\n            "]}],"\n            ",["$","div",null,{"className":"site-footer__col site-footer__col--contact","children":["\n                ",["$","h4",null,{"className":"site-footer__heading","children":"Contact"}],"\n                ",["$","p",null,{"className":"site-footer__contact-line","children":["\n                    ",["$","a",null,{"href":"mailto:seva@gaurikrit.com","children":"seva@gaurikrit.com"}],"\n                "]}],"\n                ",["$","p",null,{"className":"site-footer__contact-line","children":["$","a",null,{"href":"tel:+919999624446","children":"+91 9999624446"}]}],"\n                ",["$","p",null,{"className":"site-footer__contact-line","children":["$","a",null,{"href":"tel:+919837638842","children":"+91 9837638842"}]}],"\n                ",["$","div",null,{"className":"site-footer__social","aria-label":"Connect with Gaurikrit","children":["\n                    ",["$","a",null,{"className":"site-footer__social-link","href":"mailto:seva@gaurikrit.com","aria-label":"Email Gaurikrit","title":"Email seva@gaurikrit.com","children":["\n                        ",["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$L50","$L51"]}],"\n                    "]}],"\n                    ","$L52","\n                    ","$L53","\n                "]}],"\n            "]}],"\n        "]}],"\n\n        ","$L54","\n    "]}],"$L55","$L56"]
+27:null
+28:["$","$L57",null,{}]
+29:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var R='/gaurikrit-website',SL=String.fromCharCode(47),p=location.pathname;if(p.lastIndexOf(R+SL,0)===0)p=p.slice(R.length)||SL;while(p.length>1&&p.charCodeAt(p.length-1)===47)p=p.slice(0,-1);if(p===R)p=SL;var M={about:'about',colours:'colours',contact:'contact',downloads:'downloads','for-business':'for-business',innovation:'innovation','paint-calculator':'paint-calculator',products:'products','products/distemper':'product-distemper','products/emulsion':'product-emulsion',sustainability:'sustainability','why-eco-paint':'why-eco-paint'};document.body.className='page-'+(p===SL||p===''?'home':M[p.slice(1)]||'error-404')}catch(e){}"}}]
+58:T51b,{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gaurikrit.com/#organization",
+    "name": "Gaurikrit",
+    "legalName": "Gaurikrit Bio Products (OPC) Private Limited",
+    "alternateName": "गौरीकृत",
+    "slogan": "Good for Nature. Good for Life.",
+    "description": "Transforming waste into wonder, one wall at a time.",
+    "url": "https://gaurikrit.com",
+    "logo": "https://gaurikrit.com/assets/brand/gaurikrit-logo-full.png",
+    "email": "seva@gaurikrit.com",
+    "telephone": [
+        "+91 9999624446",
+        "+91 9837638842"
+    ],
+    "vatID": "09AAMCG8400F1ZK",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House No. 55, Village Khuriyawali, Post Arniya",
+        "addressLocality": "Khurja",
+        "addressRegion": "District Bulandshahr",
+        "postalCode": "203131",
+        "addressCountry": "IN"
+    },
+    "areaServed": [
+        {
+            "@type": "City",
+            "name": "Khurja"
+        },
+        {
+            "@type": "AdministrativeArea",
+            "name": "District Bulandshahr"
+        },
+        {
+            "@type": "AdministrativeArea",
+            "name": "Uttar Pradesh"
+        },
+        {
+            "@type": "Country",
+            "name": "India"
+        }
+    ]
+}a:[["$","title",null,{"children":"Emulsion Paint — Cow Dung-Based"}],["$","meta",null,{"name":"description","content":"Emulsion Paint: cow dung-based, matt finish, 1-20 litre packs, 300 sq.ft.** coverage, interior and exterior use."}],["$","link",null,{"rel":"canonical","href":"https://gaurikrit.com/products/emulsion/"}],["$","meta",null,{"name":"robots","content":"index, follow"}],["$","meta",null,{"property":"og:title","content":"Emulsion Paint — Cow Dung-Based"}],["$","meta",null,{"property":"og:description","content":"Emulsion Paint: cow dung-based, matt finish, 1-20 litre packs, 300 sq.ft.** coverage, interior and exterior use."}],["$","meta",null,{"property":"og:url","content":"https://gaurikrit.com/products/emulsion/"}],["$","meta",null,{"property":"og:type","content":"website"}],["$","meta",null,{"property":"og:site_name","content":"Gaurikrit Bio Products"}],["$","meta",null,{"property":"og:locale","content":"en_IN"}],["$","meta",null,{"property":"og:image","content":"https://gaurikrit.com/assets/social/og-emulsion.jpg"}],["$","meta",null,{"property":"og:image:width","content":"1200"}],["$","meta",null,{"property":"og:image:height","content":"630"}],["$","meta",null,{"property":"og:image:alt","content":"Gaurikrit — Emulsion Paint — Cow Dung-Based"}],["$","meta",null,{"name":"twitter:card","content":"summary_large_image"}],["$","meta",null,{"name":"twitter:title","content":"Emulsion Paint — Cow Dung-Based"}],["$","meta",null,{"name":"twitter:description","content":"Emulsion Paint: cow dung-based, matt finish, 1-20 litre packs, 300 sq.ft.** coverage, interior and exterior use."}],["$","meta",null,{"name":"twitter:image","content":"https://gaurikrit.com/assets/social/og-emulsion.jpg"}],["$","meta",null,{"name":"twitter:image:alt","content":"Gaurikrit — Emulsion Paint — Cow Dung-Based"}],["$","meta",null,{"name":"theme-color","content":"#173F2B"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$58"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"WebSite\",\n    \"@id\": \"https://gaurikrit.com/#website\",\n    \"name\": \"Gaurikrit\",\n    \"url\": \"https://gaurikrit.com\",\n    \"inLanguage\": \"en\",\n    \"publisher\": {\n        \"@id\": \"https://gaurikrit.com/#organization\"\n    }\n}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n        {\n            \"@type\": \"ListItem\",\n            \"position\": 1,\n            \"name\": \"Home\",\n            \"item\": \"https://gaurikrit.com/\"\n        },\n        {\n            \"@type\": \"ListItem\",\n            \"position\": 2,\n            \"name\": \"Emulsion Paint\",\n            \"item\": \"https://gaurikrit.com/products/emulsion/\"\n        }\n    ]\n}"}}],"$L59"]
+5a:"/gaurikrit-website/_next/static/chunks/41flkecyukq0x.js"
+5b:I[50114,["$4","$5a"],"default"]
+2c:["$","path",null,{"d":"M 40 180 C 28 175, 22 165, 26 152\n             C 36 162, 42 172, 40 180 Z","strokeWidth":"1.1"}]
+2d:["$","path",null,{"d":"M 40 155 C 52 150, 58 140, 54 127\n             C 44 137, 38 147, 40 155 Z","strokeWidth":"1.1"}]
+2e:["$","path",null,{"d":"M 40 130 C 28 125, 22 115, 26 102\n             C 36 112, 42 122, 40 130 Z","strokeWidth":"1.1"}]
+2f:["$","path",null,{"d":"M 40 105 C 52 100, 58 90, 54 77\n             C 44 87, 38 97, 40 105 Z","strokeWidth":"1.1"}]
+30:["$","path",null,{"d":"M 40 80 C 35 75, 36 67, 42 61\n             C 40 71, 40 75, 40 80 Z","strokeWidth":"1"}]
+31:["$","path",null,{"d":"M 40 60 C 38 56, 40 50, 44 48","strokeWidth":"1.1"}]
+32:["$","path",null,{"d":"M 40 178 C 34 170, 30 162, 28 156","strokeWidth":"0.7","opacity":"0.45"}]
+33:["$","path",null,{"d":"M 40 128 C 34 120, 30 112, 28 106","strokeWidth":"0.7","opacity":"0.45"}]
+34:["$","path",null,{"d":"M 40 200 L 38 207","strokeWidth":"0.9","opacity":"0.55"}]
+35:["$","path",null,{"d":"M 40 200 L 42 207","strokeWidth":"0.9","opacity":"0.55"}]
+36:["$","path",null,{"d":"M 40 200 L 40 209","strokeWidth":"0.9","opacity":"0.55"}]
+37:["$","path",null,{"d":"M 110 200 L 110 50","strokeWidth":"1.3"}]
+38:["$","path",null,{"d":"M 110 175 L 100 168","strokeWidth":"1"}]
+39:["$","path",null,{"d":"M 110 150 L 122 142","strokeWidth":"1"}]
+3a:["$","path",null,{"d":"M 110 125 L 100 118","strokeWidth":"1"}]
+3b:["$","path",null,{"d":"M 110 100 L 122 92","strokeWidth":"1"}]
+3c:["$","path",null,{"d":"M 110 75 L 100 68","strokeWidth":"1"}]
+3d:["$","path",null,{"d":"M 110 175 C 92 170, 84 162, 88 150\n             C 100 162, 108 170, 110 175 Z","strokeWidth":"1.1"}]
+3e:["$","path",null,{"d":"M 110 150 C 128 145, 136 137, 132 125\n             C 120 137, 112 145, 110 150 Z","strokeWidth":"1.1"}]
+3f:["$","path",null,{"d":"M 110 125 C 92 120, 84 112, 88 100\n             C 100 112, 108 120, 110 125 Z","strokeWidth":"1.1"}]
+40:["$","path",null,{"d":"M 110 100 C 128 95, 136 87, 132 75\n             C 120 87, 112 95, 110 100 Z","strokeWidth":"1.1"}]
+41:["$","path",null,{"d":"M 110 75 C 95 70, 90 62, 95 54\n             C 105 64, 110 70, 110 75 Z","strokeWidth":"1"}]
+42:["$","path",null,{"d":"M 110 173 C 100 165, 94 159, 88 153","strokeWidth":"0.7","opacity":"0.45"}]
+43:["$","path",null,{"d":"M 110 148 C 120 140, 126 134, 132 128","strokeWidth":"0.7","opacity":"0.45"}]
+44:["$","path",null,{"d":"M 110 123 C 100 115, 94 109, 88 103","strokeWidth":"0.7","opacity":"0.45"}]
+45:["$","path",null,{"d":"M 110 98 C 120 90, 126 84, 132 78","strokeWidth":"0.7","opacity":"0.45"}]
+46:["$","path",null,{"d":"M 110 50 C 106 46, 110 40, 114 42\n             C 114 46, 112 50, 110 50 Z","strokeWidth":"1.1"}]
+47:["$","path",null,{"d":"M 180 200 L 180 95","strokeWidth":"1.3"}]
+48:["$","path",null,{"d":"M 180 165 C 168 161, 164 153, 168 143\n             C 176 153, 180 161, 180 165 Z","strokeWidth":"1.1"}]
+49:["$","path",null,{"d":"M 180 165 C 192 161, 196 153, 192 143\n             C 184 153, 180 161, 180 165 Z","strokeWidth":"1.1"}]
+4a:["$","path",null,{"d":"M 180 135 C 170 131, 166 125, 170 117\n             C 178 125, 180 131, 180 135 Z","strokeWidth":"1"}]
+4b:["$","path",null,{"d":"M 180 135 C 190 131, 194 125, 190 117\n             C 182 125, 180 131, 180 135 Z","strokeWidth":"1"}]
+4c:["$","ellipse",null,{"cx":"180","cy":"80","rx":"9","ry":"18","strokeWidth":"1.3"}]
+4d:["$","g",null,{"strokeWidth":"0.8","opacity":"0.7","children":["\n      ",["$","path",null,{"d":"M 174 65 C 172 58, 172 50, 174 44"}],"\n      ",["$","path",null,{"d":"M 180 65 L 180 40"}],"\n      ",["$","path",null,{"d":"M 186 65 C 188 58, 188 50, 186 44"}],"\n      ",["$","path",null,{"d":"M 170 68 C 166 62, 162 56, 160 50"}],"\n      ",["$","path",null,{"d":"M 190 68 C 194 62, 198 56, 200 50"}],"\n    "]}]
+4e:["$","g",null,{"fill":"var(--forest)","stroke":"none","children":["\n    ",["$","ellipse",null,{"cx":"175","cy":"72","rx":"1.5","ry":"2.2"}],"\n    ",["$","ellipse",null,{"cx":"185","cy":"72","rx":"1.5","ry":"2.2"}],"\n    ",["$","ellipse",null,{"cx":"180","cy":"78","rx":"1.5","ry":"2.2"}],"\n    ",["$","ellipse",null,{"cx":"175","cy":"84","rx":"1.5","ry":"2.2"}],"\n    ",["$","ellipse",null,{"cx":"185","cy":"84","rx":"1.5","ry":"2.2"}],"\n    ",["$","ellipse",null,{"cx":"180","cy":"90","rx":"1.5","ry":"2.2"}],"\n    ",["$","ellipse",null,{"cx":"177","cy":"96","rx":"1.2","ry":"1.8"}],"\n    ",["$","ellipse",null,{"cx":"183","cy":"96","rx":"1.2","ry":"1.8"}],"\n  "]}]
+4f:["$","div",null,{"className":"container","children":["\n    ",["$","div",null,{"className":"error-page__inner","data-reveal":"","children":["\n      ",["$","div",null,{"className":"error-page__seal","aria-hidden":"true","children":["\n        ",["$","$L5b",null,{}],"\n        ",["$","span",null,{"className":"error-page__seal-fallback","children":["\n          ",["$","svg",null,{"viewBox":"0 0 140 140","xmlns":"http://www.w3.org/2000/svg","role":"img","aria-hidden":"true","preserveAspectRatio":"xMidYMid meet","width":"100%","height":"100%","children":["\n  ",["$","title",null,{"children":"Gaurikrit cow mark"}],"\n\n  ","\n  ",["$","circle",null,{"cx":"70","cy":"70","r":"60","fill":"var(--haldi)","stroke":"var(--forest)","strokeWidth":"1.5"}],"\n\n  ","\n  ",["$","circle",null,{"cx":"70","cy":"70","r":"54","fill":"none","stroke":"var(--forest)","strokeWidth":"0.8","opacity":"0.35"}],"\n\n  ",["$","g",null,{"fill":"none","stroke":"var(--forest)","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round","children":["\n\n    ","\n    ",["$","path",null,{"d":"M 60 38\n             C 52 28, 42 22, 32 22\n             C 28 22, 26 24, 28 26\n             C 36 30, 46 32, 56 36"}],"\n\n    ","\n    ",["$","path",null,{"d":"M 80 38\n             C 88 28, 98 22, 108 22\n             C 112 22, 114 24, 112 26\n             C 104 30, 94 32, 84 36"}],"\n\n    ","\n    ",["$","path",null,{"d":"M 56 46\n             C 44 50, 32 56, 24 64\n             C 28 66, 36 64, 44 60\n             C 50 56, 54 50, 58 48 Z"}],"\n\n    ","\n    ",["$","path",null,{"d":"M 84 46\n             C 96 50, 108 56, 116 64\n             C 112 66, 104 64, 96 60\n             C 90 56, 86 50, 82 48 Z"}],"\n\n    ","\n    ",["$","path",null,{"d":"M 70 36\n             C 62 36, 56 40, 54 46\n             C 52 52, 52 60, 54 66\n             C 56 76, 60 86, 64 92\n             C 66 96, 74 96, 76 92\n             C 80 86, 84 76, 86 66\n             C 88 60, 88 52, 86 46\n             C 84 40, 78 36, 70 36 Z"}],"\n\n    ","\n    ",["$","path",null,{"d":"M 70 40 L 70 52","strokeWidth":"1.2","opacity":"0.5"}],"\n\n    ","\n    ",["$","path",null,{"d":"M 64 44 Q 70 46, 76 44","strokeWidth":"1.2","opacity":"0.5"}],"\n\n    ","\n    ",["$","path",null,{"d":"M 58 76 Q 70 80, 82 76","strokeWidth":"1.2","opacity":"0.65"}],"\n\n    ","\n    ",["$","path",null,{"d":"M 62 90 Q 70 93, 78 90","strokeWidth":"1.2","opacity":"0.7"}],"\n\n  "]}],"\n\n  ","\n  ",["$","circle",null,{"cx":"62","cy":"56","r":"1.6","fill":"var(--forest)"}],"\n  ",["$","circle",null,{"cx":"78","cy":"56","r":"1.6","fill":"var(--forest)"}],"\n\n  ","\n  ",["$","circle",null,{"cx":"64","cy":"84","r":"1.1","fill":"var(--forest)"}],"\n  ",["$","circle",null,{"cx":"76","cy":"84","r":"1.1","fill":"var(--forest)"}],"\n\n"]}],"\n        "]}],"\n      "]}],"\n      ",["$","p",null,{"className":"error-page__code","children":"404"}],"\n      ",["$","p",null,{"className":"error-page__deva","children":"गौरीकृत"}],"\n      ",["$","h1",null,{"className":"error-page__msg","id":"error-title","children":"This Wall Hasn't Been Painted Yet"}],"\n      ",["$","p",null,{"className":"error-page__sub","children":"\n        The page you were looking for is not here. The wall it would have\n        painted hasn't been finished — or the URL has moved. Head back to the\n        Gaurikrit homepage, or explore Gaurikrit Eco-Paint directly.\n      "}],"\n      ",["$","div",null,{"className":"error-page__actions","children":["\n        ",["$","a",null,{"className":"btn btn--primary btn--lg","href":"/","children":"Back to Home"}],"\n        ",["$","a",null,{"className":"btn btn--outline btn--lg","href":"/products/","children":"Explore Products"}],"\n      "]}],"\n    "]}],"\n  "]}]
+50:["$","rect",null,{"width":"20","height":"16","x":"2","y":"4","rx":"2"}]
+51:["$","path",null,{"d":"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"}]
+52:["$","a",null,{"className":"site-footer__social-link","href":"tel:+919999624446","aria-label":"Call +91 9999624446","title":"Call +91 9999624446","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"}]}]}]
+53:["$","a",null,{"className":"site-footer__social-link","href":"tel:+919837638842","aria-label":"Call +91 9837638842","title":"Call +91 9837638842","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"}]}]}]
+54:["$","div",null,{"className":"site-footer__bottom","children":["\n            ",["$","div",null,{"className":"container site-footer__bottom-inner","children":["\n                ",["$","p",null,{"children":"© 2026 Gaurikrit Bio Products (OPC) Private Limited. GSTIN: 09AAMCG8400F1ZK."}],"\n                ",["$","p",null,{"className":"site-footer__bottom-deva","lang":"hi","aria-label":"Prakriti se, deewaron tak","children":"प्रकृति से, दीवारों तक."}],"\n            "]}],"\n        "]}]
+55:["$","button",null,{"className":"back-to-top","data-back-to-top":"","aria-label":"Back to top","hidden":true,"children":["\n        ",["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.75","strokeLinecap":"round","strokeLinejoin":"round","children":["$","path",null,{"d":"M12 19V5M5 12l7-7 7 7"}]}],"\n    "]}]
+56:["$","div",null,{"className":"toast-region","data-toast-region":"","aria-live":"polite","aria-atomic":"true"}]
+5c:T64b,{
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Emulsion Paint",
+    "alternateName": "Eco-Friendly Cow Dung Paint",
+    "description": "Emulsion Paint: cow dung-based, matt finish, 1-20 litre packs, 300 sq.ft.** coverage, interior and exterior use.",
+    "brand": {
+        "@type": "Brand",
+        "name": "Eco-Paint"
+    },
+    "manufacturer": {
+        "@id": "https://gaurikrit.com/#organization"
+    },
+    "category": "Emulsion Paint",
+    "url": "https://gaurikrit.com/products/emulsion/",
+    "image": [
+        "https://gaurikrit.com/assets/images/client/emulsion-single-cut.png",
+        "https://gaurikrit.com/assets/images/client/emulsion-single-cut.webp"
+    ],
+    "additionalProperty": [
+        {
+            "@type": "PropertyValue",
+            "name": "Packaging",
+            "value": "1, 4, 10 & 20 litre"
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "Colour",
+            "value": "White"
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "Finish",
+            "value": "Matt"
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "Drying time",
+            "value": "4 hrs"
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "Coverage",
+            "value": "300 sq.ft.**"
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "VOC",
+            "value": "Negligible"
+        },
+        {
+            "@type": "PropertyValue",
+            "name": "Usage",
+            "value": "Interior & Exterior"
+        }
+    ]
+}59:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$5c"}}]
+5d:T51b,{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gaurikrit.com/#organization",
+    "name": "Gaurikrit",
+    "legalName": "Gaurikrit Bio Products (OPC) Private Limited",
+    "alternateName": "गौरीकृत",
+    "slogan": "Good for Nature. Good for Life.",
+    "description": "Transforming waste into wonder, one wall at a time.",
+    "url": "https://gaurikrit.com",
+    "logo": "https://gaurikrit.com/assets/brand/gaurikrit-logo-full.png",
+    "email": "seva@gaurikrit.com",
+    "telephone": [
+        "+91 9999624446",
+        "+91 9837638842"
+    ],
+    "vatID": "09AAMCG8400F1ZK",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House No. 55, Village Khuriyawali, Post Arniya",
+        "addressLocality": "Khurja",
+        "addressRegion": "District Bulandshahr",
+        "postalCode": "203131",
+        "addressCountry": "IN"
+    },
+    "areaServed": [
+        {
+            "@type": "City",
+            "name": "Khurja"
+        },
+        {
+            "@type": "AdministrativeArea",
+            "name": "District Bulandshahr"
+        },
+        {
+            "@type": "AdministrativeArea",
+            "name": "Uttar Pradesh"
+        },
+        {
+            "@type": "Country",
+            "name": "India"
+        }
+    ]
+}2a:[["$","title",null,{"children":"404 — This wall hasn't been painted yet | Gaurikrit"}],["$","meta",null,{"name":"description","content":"The page you were looking for has not been painted yet. Return to the Gaurikrit homepage."}],["$","link",null,{"rel":"canonical","href":"https://gaurikrit.com/"}],["$","meta",null,{"name":"robots","content":"index, follow"}],["$","meta",null,{"property":"og:title","content":"404 — This wall hasn't been painted yet | Gaurikrit"}],["$","meta",null,{"property":"og:description","content":"The page you were looking for has not been painted yet. Return to the Gaurikrit homepage."}],["$","meta",null,{"property":"og:url","content":"https://gaurikrit.com/"}],["$","meta",null,{"property":"og:type","content":"website"}],["$","meta",null,{"property":"og:site_name","content":"Gaurikrit Bio Products"}],["$","meta",null,{"property":"og:locale","content":"en_IN"}],["$","meta",null,{"property":"og:image","content":"https://gaurikrit.com/assets/social/og-home.jpg"}],["$","meta",null,{"property":"og:image:width","content":"1200"}],["$","meta",null,{"property":"og:image:height","content":"630"}],["$","meta",null,{"property":"og:image:alt","content":"Gaurikrit — 404 — This wall hasn't been painted yet | Gaurikrit"}],["$","meta",null,{"name":"twitter:card","content":"summary_large_image"}],["$","meta",null,{"name":"twitter:title","content":"404 — This wall hasn't been painted yet | Gaurikrit"}],["$","meta",null,{"name":"twitter:description","content":"The page you were looking for has not been painted yet. Return to the Gaurikrit homepage."}],["$","meta",null,{"name":"twitter:image","content":"https://gaurikrit.com/assets/social/og-home.jpg"}],["$","meta",null,{"name":"twitter:image:alt","content":"Gaurikrit — 404 — This wall hasn't been painted yet | Gaurikrit"}],["$","meta",null,{"name":"theme-color","content":"#173F2B"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$5d"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"WebSite\",\n    \"@id\": \"https://gaurikrit.com/#website\",\n    \"name\": \"Gaurikrit\",\n    \"url\": \"https://gaurikrit.com\",\n    \"inLanguage\": \"en\",\n    \"publisher\": {\n        \"@id\": \"https://gaurikrit.com/#organization\"\n    }\n}"}}],null,null]
+13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:[]
+1e:null

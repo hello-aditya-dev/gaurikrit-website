@@ -1,0 +1,195 @@
+2:"$Sreact.fragment"
+3:"/gaurikrit-website/_next/static/chunks/2s-l65kls38yf.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+13:"ViewportBoundary"
+14:I[97367,["$3"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3"],"$15"]
+17:"$Sreact.suspense"
+7:X
+7:C
+8:X
+a:T51b,{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://gaurikrit.com/#organization",
+    "name": "Gaurikrit",
+    "legalName": "Gaurikrit Bio Products (OPC) Private Limited",
+    "alternateName": "गौरीकृत",
+    "slogan": "Good for Nature. Good for Life.",
+    "description": "Transforming waste into wonder, one wall at a time.",
+    "url": "https://gaurikrit.com",
+    "logo": "https://gaurikrit.com/assets/brand/gaurikrit-logo-full.png",
+    "email": "seva@gaurikrit.com",
+    "telephone": [
+        "+91 9999624446",
+        "+91 9837638842"
+    ],
+    "vatID": "09AAMCG8400F1ZK",
+    "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House No. 55, Village Khuriyawali, Post Arniya",
+        "addressLocality": "Khurja",
+        "addressRegion": "District Bulandshahr",
+        "postalCode": "203131",
+        "addressCountry": "IN"
+    },
+    "areaServed": [
+        {
+            "@type": "City",
+            "name": "Khurja"
+        },
+        {
+            "@type": "AdministrativeArea",
+            "name": "District Bulandshahr"
+        },
+        {
+            "@type": "AdministrativeArea",
+            "name": "Uttar Pradesh"
+        },
+        {
+            "@type": "Country",
+            "name": "India"
+        }
+    ]
+}9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[[["$","title",null,{"children":"Partners & Business Enquiries — Gaurikrit"}],["$","meta",null,{"name":"description","content":"Build with Gaurikrit: distribution, dealership, architecture, contracting, institutional, industrial and sustainability partnerships."}],["$","link",null,{"rel":"canonical","href":"https://gaurikrit.com/for-business/"}],["$","meta",null,{"name":"robots","content":"index, follow"}],["$","meta",null,{"property":"og:title","content":"Partners & Business Enquiries — Gaurikrit"}],["$","meta",null,{"property":"og:description","content":"Build with Gaurikrit: distribution, dealership, architecture, contracting, institutional, industrial and sustainability partnerships."}],["$","meta",null,{"property":"og:url","content":"https://gaurikrit.com/for-business/"}],["$","meta",null,{"property":"og:type","content":"website"}],["$","meta",null,{"property":"og:site_name","content":"Gaurikrit Bio Products"}],["$","meta",null,{"property":"og:locale","content":"en_IN"}],["$","meta",null,{"property":"og:image","content":"https://gaurikrit.com/assets/social/og-contact.jpg"}],["$","meta",null,{"property":"og:image:width","content":"1200"}],["$","meta",null,{"property":"og:image:height","content":"630"}],["$","meta",null,{"property":"og:image:alt","content":"Gaurikrit — Partners & Business Enquiries — Gaurikrit"}],["$","meta",null,{"name":"twitter:card","content":"summary_large_image"}],["$","meta",null,{"name":"twitter:title","content":"Partners & Business Enquiries — Gaurikrit"}],["$","meta",null,{"name":"twitter:description","content":"Build with Gaurikrit: distribution, dealership, architecture, contracting, institutional, industrial and sustainability partnerships."}],["$","meta",null,{"name":"twitter:image","content":"https://gaurikrit.com/assets/social/og-contact.jpg"}],["$","meta",null,{"name":"twitter:image:alt","content":"Gaurikrit — Partners & Business Enquiries — Gaurikrit"}],["$","meta",null,{"name":"theme-color","content":"#173F2B"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$a"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"WebSite\",\n    \"@id\": \"https://gaurikrit.com/#website\",\n    \"name\": \"Gaurikrit\",\n    \"url\": \"https://gaurikrit.com\",\n    \"inLanguage\": \"en\",\n    \"publisher\": {\n        \"@id\": \"https://gaurikrit.com/#organization\"\n    }\n}"}}],"$Lb",null],"\n","$Lc","\n\n","\n","$Ld","\n\n","\n","$Le","\n\n","\n","$Lf","\n\n","\n","$L10","\n    "],null,"$L11"]}],"p":"$@12","v":null,"s":"$8"}}]]
+1:[["children",{"s":"for-business","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$8"}},"u":"$@19","b":"Fsk6nrE6htOoYmwmY7yDt"}
+29:I[97367,["$3"],"OutletBoundary"]
+b:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\n    \"@context\": \"https://schema.org\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n        {\n            \"@type\": \"ListItem\",\n            \"position\": 1,\n            \"name\": \"Home\",\n            \"item\": \"https://gaurikrit.com/\"\n        },\n        {\n            \"@type\": \"ListItem\",\n            \"position\": 2,\n            \"name\": \"Contact\",\n            \"item\": \"https://gaurikrit.com/for-business/\"\n        }\n    ]\n}"}}]
+1a:T117f,
+  /* ===== Editorial image reset (V4 — NO mix-blend-mode, NO blur filters) ===== */
+  .editorial-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* ===== HERO (V23: text left / 2x2 client-artwork tile grid right) ===== */
+  .biz-hero { padding-top: calc(var(--header-h) + 2rem); padding-bottom: 2rem; }
+  @media (min-width: 1024px) { .biz-hero { padding-bottom: 2rem; } }
+  .biz-hero__container { display: grid; gap: 2rem; align-items: center; }
+  @media (min-width: 1024px) {
+    .biz-hero__container { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; }
+  }
+  .biz-hero__lockup { max-width: 42rem; }
+  .biz-hero__art { padding: 0; background: none; border: 0;
+    aspect-ratio: 686 / 388; /* V49: reserve the tile-grid height so
+    nothing below shifts when the four images decode in. */ }
+  /* V23: four s in a 2x2 mat grid —
+     same reading as the homepage portfolio; nothing cropped (16:9 tiles
+     + object-fit:contain keep every label/claim fully visible). */
+  .biz-hero__ecosystem {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px;
+    width: 100%; /* V49: definite width from first layout - as a flex item
+       it shrink-to-fit until the images decoded, snapping 11px -> 686px. */
+  }
+  .biz-hero__tile {
+    margin: 0; overflow: hidden;
+    background: var(--paper-warm);
+    border: 1px solid var(--border); border-radius: 0.25rem;
+    aspect-ratio: 16 / 9;
+  }
+  .biz-hero__tile picture { display: block; width: 100%; height: 100%; margin: 0; }
+  .biz-hero__tile img {
+    display: block; width: 100%; height: 100%;
+    object-fit: contain; object-position: center;
+  }
+
+  /* ===== AUDIENCES ===== */
+  .biz-audiences-section { padding-block: var(--section-y); }
+  .biz-audiences__head { max-width: 48rem; margin-bottom: 2.5rem; }
+
+  /* ===== PRACTICAL SECTION ===== */
+  .biz-practical { padding-block: var(--section-y); }
+  .biz-practical__grid {
+    display: grid; gap: 2rem; align-items: start;
+  }
+  @media (min-width: 768px) {
+    .biz-practical__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; }
+  }
+  .biz-practical__head { max-width: 36rem; }
+  .biz-practical__title {
+    font-family: var(--font-display); font-size: clamp(1.75rem, 4vw, 2.5rem);
+    line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance;
+  }
+  .biz-practical__body {
+    margin-top: 1rem; color: var(--fg-muted); line-height: 1.65;
+  }
+  .biz-practical__list {
+    display: grid; gap: 0;
+    border-top: 1px solid var(--border);
+  }
+  .biz-practical__item {
+    display: grid; gap: 0.5rem; padding: 1rem 0;
+    border-bottom: 1px solid var(--border);
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @media (min-width: 768px) {
+    .biz-practical__item { grid-template-columns: 14rem 1fr; gap: 1rem; align-items: baseline; }
+  }
+  .biz-practical__item-label {
+    font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--fg-muted);
+  }
+  .biz-practical__item-hint { font-size: 0.9375rem; color: var(--fg); }
+
+  /* ===== FORM ===== */
+  .biz-form-section { padding-block: var(--section-y); }
+  .biz-form-layout__aside { display: flex; flex-direction: column; gap: 1.5rem; }
+  .biz-form-layout__aside .help-cta { padding: 1.5rem; }
+  .biz-form-card {
+    background: var(--paper); border: 1px solid var(--border);
+    border-radius: var(--r-panel); padding: 2rem;
+    box-shadow: 0 8px 24px -8px rgba(34, 36, 27, 0.12);
+  }
+  @media (min-width: 768px) { .biz-form-card { padding: 2.5rem; } }
+  .biz-form-card__intro { font-size: 0.875rem; color: var(--fg-muted); margin-bottom: 2rem; }
+  .biz-form-card__intro .req { color: var(--mitti); }
+  .form-grid { gap: 1.5rem; }
+  .biz-form-card .form-input,
+  .biz-form-card .form-select,
+  .biz-form-card .form-textarea {
+    transition: border-color var(--dur), box-shadow var(--dur);
+  }
+  .biz-form-card .form-input:focus,
+  .biz-form-card .form-select:focus,
+  .biz-form-card .form-textarea:focus {
+    outline: 0;
+    border-color: var(--forest);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--haldi) 25%, transparent);
+  }
+  .biz-aside-card {
+    border-top: 1px solid var(--border); padding: 0; background: transparent;
+  }
+  .biz-aside-card__row { padding-block: 1rem; border-bottom: 1px solid var(--border); }
+  .biz-aside-card dt { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fg-muted); }
+c:["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$1a"}}]
+1b:[["$","source",null,{"type":"image/avif","srcSet":"/assets/images/ecosystem/eco-paints-pair-640.avif 640w, /assets/images/ecosystem/eco-paints-pair-960.avif 960w","sizes":"(min-width: 1024px) 34vw, calc(100vw - 2.5rem)"}],["$","source",null,{"type":"image/webp","srcSet":"/assets/images/ecosystem/eco-paints-pair-640.webp 640w, /assets/images/ecosystem/eco-paints-pair-960.webp 960w","sizes":"(min-width: 1024px) 34vw, calc(100vw - 2.5rem)"}],["$","img",null,{"src":"/assets/images/ecosystem/eco-paints-pair-960.jpg","alt":"","width":"1280","height":"800","loading":"lazy","decoding":"async"}]]
+1c:[["$","source",null,{"type":"image/avif","srcSet":"/assets/images/ecosystem/gocast-material-640.avif 640w, /assets/images/ecosystem/gocast-material-960.avif 960w","sizes":"(min-width: 1024px) 34vw, calc(100vw - 2.5rem)"}],["$","source",null,{"type":"image/webp","srcSet":"/assets/images/ecosystem/gocast-material-640.webp 640w, /assets/images/ecosystem/gocast-material-960.webp 960w","sizes":"(min-width: 1024px) 34vw, calc(100vw - 2.5rem)"}],["$","img",null,{"src":"/assets/images/ecosystem/gocast-material-960.jpg","alt":"","width":"960","height":"640","loading":"lazy","decoding":"async"}]]
+1d:[["$","source",null,{"type":"image/avif","srcSet":"/assets/images/ecosystem/gbp-bio-briquettes-640.avif 640w, /assets/images/ecosystem/gbp-bio-briquettes-960.avif 960w","sizes":"(min-width: 1024px) 34vw, calc(100vw - 2.5rem)"}],["$","source",null,{"type":"image/webp","srcSet":"/assets/images/ecosystem/gbp-bio-briquettes-640.webp 640w, /assets/images/ecosystem/gbp-bio-briquettes-960.webp 960w","sizes":"(min-width: 1024px) 34vw, calc(100vw - 2.5rem)"}],["$","img",null,{"src":"/assets/images/ecosystem/gbp-bio-briquettes-960.jpg","alt":"","width":"1024","height":"1024","loading":"lazy","decoding":"async"}]]
+1e:[["$","source",null,{"type":"image/avif","srcSet":"/assets/images/ecosystem/showcase-utility-640.avif 640w, /assets/images/ecosystem/showcase-utility-960.avif 960w","sizes":"(min-width: 1024px) 34vw, calc(100vw - 2.5rem)"}],["$","source",null,{"type":"image/webp","srcSet":"/assets/images/ecosystem/showcase-utility-640.webp 640w, /assets/images/ecosystem/showcase-utility-960.webp 960w","sizes":"(min-width: 1024px) 34vw, calc(100vw - 2.5rem)"}],["$","img",null,{"src":"/assets/images/ecosystem/showcase-utility-960.jpg","alt":"","width":"1022","height":"1095","loading":"lazy","decoding":"async"}]]
+d:["$","section",null,{"className":"biz-hero bg-limewash","aria-labelledby":"biz-title","children":["\n  ",["$","div",null,{"className":"container","children":["\n    ",["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":["\n      ",["$","a",null,{"href":"/","children":"Home"}],["$","span",null,{"children":"›"}],"\n      ",["$","span",null,{"children":"Partners"}],"\n    "]}],"\n    ",["$","div",null,{"className":"biz-hero__container","data-hero-enter":"","children":["\n      ",["$","div",null,{"className":"biz-hero__lockup","children":["\n        ",["$","span",null,{"className":"biz-hero__eyebrow","children":[["$","span",null,{"className":"biz-hero__eyebrow-dot","aria-hidden":"true"}],"Partners"]}],"\n        ",["$","hr",null,{"className":"biz-hero__rule"}],"\n        ",["$","h1",null,{"className":"biz-hero__title","id":"biz-title","children":"Build with Gaurikrit"}],"\n        ",["$","p",null,{"className":"biz-hero__sub","children":"\n          For distributors, dealers, architects, contractors, institutions,\n          industries and sustainability partners. Talk to us about\n          Eco-Paints today — and the Cow-Dung Logs, Bio-Briquettes and Eco Utility Products\n          directions as they develop. Bio-Briquettes and Eco Utility Products\n          are Futureline product directions, not yet in production.\n        "}],"\n        ",["$","div",null,{"className":"biz-hero__ctas","children":["\n          ",["$","a",null,{"className":"btn btn--primary btn--lg","href":"#enquire","children":"Discuss a Project"}],"\n          ",["$","a",null,{"className":"btn btn--secondary","href":"/products/","children":"Explore the Ecosystem"}],"\n        "]}],"\n      "]}],"\n      ",["$","div",null,{"className":"biz-hero__art","aria-hidden":"true","children":["\n        ",["$","div",null,{"className":"biz-hero__ecosystem","role":"img","aria-label":"The Gaurikrit material ecosystem — Eco-Paints, Cow-Dung Logs, Bio-Briquettes (Futureline) and Eco Utility Products (Futureline)","children":["\n          ",["$","figure",null,{"className":"biz-hero__tile","children":["\n            ",["$","picture",null,{"children":"$1b"}],"\n          "]}],"\n          ",["$","figure",null,{"className":"biz-hero__tile","children":["\n            ",["$","picture",null,{"children":"$1c"}],"\n          "]}],"\n          ",["$","figure",null,{"className":"biz-hero__tile","children":["\n            ",["$","picture",null,{"children":"$1d"}],"\n          "]}],"\n          ",["$","figure",null,{"className":"biz-hero__tile","children":["\n            ",["$","picture",null,{"children":"$1e"}],"\n          "]}],"\n        "]}],"\n      "]}],"\n    "]}],"\n  "]}],"\n"]}]
+e:["$","section",null,{"className":"section section--paper biz-audiences-section","aria-labelledby":"audiences-title","children":["\n  ",["$","div",null,{"className":"container","children":["\n    ",["$","div",null,{"className":"biz-audiences__head section-heading section-heading--left","data-reveal":"","children":["\n      ",["$","span",null,{"className":"section-heading__eyebrow","children":"Who this is for"}],"\n      ",["$","h2",null,{"className":"section-heading__title","id":"audiences-title","children":"Partner with a material ecosystem"}],"\n    "]}],"\n\n    ",["$","div",null,{"className":"biz-audiences","data-reveal-stagger":"","children":["\n        ",["$","div",null,{"className":"audience-card","children":["\n          ",["$","span",null,{"className":"audience-card__num","children":"01"}],"\n          ",["$","h3",null,{"className":"audience-card__title","children":"Distributors & Dealers"}],"\n          ",["$","p",null,{"className":"audience-card__desc","children":"Bring Gaurikrit Eco-Paint — and future Gaurikrit families — to your market."}],"\n        "]}],"\n        ",["$","div",null,{"className":"audience-card","children":["\n          ",["$","span",null,{"className":"audience-card__num","children":"02"}],"\n          ",["$","h3",null,{"className":"audience-card__title","children":"Architects & Contractors"}],"\n          ",["$","p",null,{"className":"audience-card__desc","children":"Discuss product and project requirements for residential, commercial, or institutional work."}],"\n        "]}],"\n        ",["$","div",null,{"className":"audience-card","children":["\n          ",["$","span",null,{"className":"audience-card__num","children":"03"}],"\n          ",["$","h3",null,{"className":"audience-card__title","children":"Institutions, CSR & NGOs"}],"\n          ",["$","p",null,{"className":"audience-card__desc","children":"Talk to Gaurikrit about institutional or sustainability-led projects."}],"\n        "]}],"\n        ",["$","div",null,{"className":"audience-card","children":["\n          ",["$","span",null,{"className":"audience-card__num","children":"04"}],"\n          ",["$","h3",null,{"className":"audience-card__title","children":"Industries & Sustainability Partners"}],"\n          ",["$","p",null,{"className":"audience-card__desc","children":"Explore collaboration around cow-dung-based bio-products and material directions."}],"\n        "]}],"\n    "]}],"\n  "]}],"\n"]}]
+f:["$","section",null,{"className":"section section--limewash biz-practical","aria-labelledby":"include-title","children":["\n  ",["$","div",null,{"className":"container","children":["\n    ",["$","div",null,{"className":"biz-practical__grid","data-reveal":"","children":["\n      ",["$","div",null,{"className":"biz-practical__head","children":["\n        ",["$","span",null,{"className":"biz-hero__eyebrow","children":[["$","span",null,{"className":"biz-hero__eyebrow-dot","aria-hidden":"true"}],"Practical"]}],"\n        ",["$","h2",null,{"className":"biz-practical__title","id":"include-title","children":"Include these details for a faster response"}],"\n        ",["$","p",null,{"className":"biz-practical__body","children":"\n          A few practical details up front let us respond with what we can\n          supply — for paint projects, pack sizes and format; for the other\n          directions, scale and requirement.\n        "}],"\n      "]}],"\n      ",["$","ul",null,{"className":"biz-practical__list","children":["\n        ",["$","li",null,{"className":"biz-practical__item","children":["\n          ",["$","span",null,{"className":"biz-practical__item-label","children":"Interest"}],"\n          ",["$","span",null,{"className":"biz-practical__item-hint","children":"Eco-Paints, Cow-Dung Logs, Bio-Briquettes, Eco Utility Products, distribution or collaboration"}],"\n        "]}],"\n        ",["$","li",null,{"className":"biz-practical__item","children":["\n          ",["$","span",null,{"className":"biz-practical__item-label","children":"City / market"}],"\n          ",["$","span",null,{"className":"biz-practical__item-hint","children":"Where the requirement is located"}],"\n        "]}],"\n        ",["$","li",null,{"className":"biz-practical__item","children":["\n          ",["$","span",null,{"className":"biz-practical__item-label","children":"Use case / requirement"}],"\n          ",["$","span",null,{"className":"biz-practical__item-hint","children":"What your organisation needs"}],"\n        "]}],"\n        ",["$","li",null,{"className":"biz-practical__item","children":["\n          ",["$","span",null,{"className":"biz-practical__item-label","children":"Approximate quantity"}],"\n          ",["$","span",null,{"className":"biz-practical__item-hint","children":"If known"}],"\n        "]}],"\n      "]}],"\n    "]}],"\n  "]}],"\n"]}]
+10:["$","section",null,{"className":"section section--paper biz-form-section","id":"enquire","aria-labelledby":"form-title","children":["\n  ",["$","div",null,{"className":"container","children":["\n    ",["$","div",null,{"className":"biz-form-layout","data-reveal":"","children":["\n      ","\n      ",["$","aside",null,{"className":"biz-form-layout__aside","children":["\n        ",["$","div",null,{"children":["\n          ",["$","span",null,{"className":"biz-form-card__eyebrow","children":"Project enquiry"}],"\n          ",["$","h2",null,{"className":"biz-form-card__title","id":"form-title","children":"Discuss a Project"}],"\n          ",["$","p",null,{"className":"biz-form-card__note","children":"\n            Tell us about the project or the partnership. We will respond with\n            what we can practically supply — for paint projects, pack sizes\n            and format; for the other directions, scale and availability.\n          "}],"\n        "]}],"\n\n        ",["$","div",null,{"className":"help-cta","children":["\n          ",["$","h3",null,{"className":"help-cta__title","children":"Prefer to talk first?"}],"\n          ",["$","p",null,{"className":"help-cta__sub","children":"\n            Call +91 9999624446 or email seva@gaurikrit.com.\n          "}],"\n          ",["$","div",null,{"className":"help-cta__btn","children":["\n            ",["$","a",null,{"className":"btn btn--secondary btn--block","href":"/contact/","children":"Contact Gaurikrit"}],"\n          "]}],"\n        "]}],"\n\n        ",["$","dl",null,{"className":"biz-aside-card","children":["\n        ",["$","div",null,{"className":"biz-aside-card__row","children":["\n          ",["$","dt",null,{"children":"Phone"}],"\n          ",["$","dd",null,{"children":["$","a",null,{"href":"tel:+919999624446","children":"+91 9999624446"}]}],"\n        "]}],"\n        ",["$","div",null,{"className":"biz-aside-card__row","children":["\n          ",["$","dt",null,{"children":"Phone (alternate)"}],"\n          ",["$","dd",null,{"children":["$","a",null,{"href":"tel:+919837638842","children":"+91 9837638842"}]}],"\n        "]}],"\n          ",["$","div",null,{"className":"biz-aside-card__row","children":["\n            ",["$","dt",null,{"children":"Email"}],"\n            ",["$","dd",null,{"children":["$","a",null,{"href":"mailto:seva@gaurikrit.com","children":"seva@gaurikrit.com"}]}],"\n          "]}],"\n          ",["$","div",null,{"className":"biz-aside-card__row","children":["\n            ",["$","dt",null,{"children":"Location"}],"\n            ",["$","dd",null,{"children":"Khurja, District Bulandshahr"}],"\n          "]}],"\n        "]}],"\n      "]}],"\n\n      ","\n\n      ","\n      ",["$","form",null,{"className":"biz-form-card","action":"/api/business-enquiry","method":"post","data-business-form":"","noValidate":true,"children":[["$","input",null,{"type":"hidden","name":"csrf_token","value":""}],"\n        ",["$","p",null,{"className":"biz-form-card__intro","children":["\n          Fields marked ",["$","span",null,{"className":"req","children":"*"}]," are required.\n        "]}],"\n\n        ",["$","div",null,{"className":"form-grid","children":["\n          ",["$","div",null,{"className":"form-field","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-name","children":["Name ",["$","span",null,{"className":"req","children":"*"}]]}],"\n            ",["$","input",null,{"className":"form-input","type":"text","id":"biz-name","name":"name","required":true,"maxLength":80,"autoComplete":"name"}],"\n            ",["$","div",null,{"className":"form-error","data-error-for":"name","role":"alert"}],"\n          "]}],"\n          ",["$","div",null,{"className":"form-field","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-phone","children":["Phone ",["$","span",null,{"className":"req","children":"*"}]]}],"\n            ",["$","input",null,{"className":"form-input","type":"tel","id":"biz-phone","name":"phone","required":true,"maxLength":20,"autoComplete":"tel","placeholder":"+91 ..."}],"\n            ",["$","div",null,{"className":"form-error","data-error-for":"phone","role":"alert"}],"\n          "]}],"\n          ",["$","div",null,{"className":"form-field","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-email","children":["Email ",["$","span",null,{"className":"req","children":"*"}]]}],"\n            ",["$","input",null,{"className":"form-input","type":"email","id":"biz-email","name":"email","required":true,"maxLength":254,"autoComplete":"email"}],"\n            ","$L1f","\n          "]}],"\n          ","$L20","\n          ","$L21","\n          ","$L22","\n          ","$L23","\n          ","\n          ","$L24","\n          ","$L25","\n          ","$L26","\n          ","$L27","\n        "]}],"\n\n        ","$L28","\n      "]}],"\n    "]}],"\n  "]}],"\n"]}]
+11:["$","$L29",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+19:true
+8:300
+1f:["$","div",null,{"className":"form-error","data-error-for":"email","role":"alert"}]
+20:["$","div",null,{"className":"form-field","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-organisation","children":"Organisation"}],"\n            ",["$","input",null,{"className":"form-input","type":"text","id":"biz-organisation","name":"organisation","maxLength":120,"autoComplete":"organization"}],"\n          "]}]
+21:["$","div",null,{"className":"form-field","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-role","children":"Role"}],"\n            ",["$","input",null,{"className":"form-input","type":"text","id":"biz-role","name":"role","maxLength":80,"autoComplete":"organization-title"}],"\n          "]}]
+22:["$","div",null,{"className":"form-field","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-city","children":["City ",["$","span",null,{"className":"req","children":"*"}]]}],"\n            ",["$","input",null,{"className":"form-input","type":"text","id":"biz-city","name":"city","required":true,"maxLength":80,"autoComplete":"address-level2"}],"\n            ",["$","div",null,{"className":"form-error","data-error-for":"city","role":"alert"}],"\n          "]}]
+23:["$","div",null,{"className":"form-field","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-interest","children":["Interest ",["$","span",null,{"className":"req","children":"*"}]]}],"\n            ",["$","select",null,{"className":"form-select","id":"biz-interest","name":"interest","required":true,"data-interest-toggle":"","defaultValue":"","children":["\n              ",["$","option",null,{"value":"","disabled":true,"children":"Choose…"}],"\n                ",["$","option",null,{"value":"general","children":"General enquiry"}],"\n                ",["$","option",null,{"value":"eco-paints","children":"Eco-Paints"}],"\n                ",["$","option",null,{"value":"distemper","children":"Distemper Paint"}],"\n                ",["$","option",null,{"value":"emulsion","children":"Emulsion Paint"}],"\n                ",["$","option",null,{"value":"gocast-logs","children":"Cow-Dung Logs"}],"\n                ",["$","option",null,{"value":"bio-coal-logs","children":"Bio-Briquettes"}],"\n                ",["$","option",null,{"value":"utility-products","children":"Eco Utility Products"}],"\n                ",["$","option",null,{"value":"bulk-project","children":"Bulk / Project"}],"\n                ",["$","option",null,{"value":"business-partnership","children":"Business Partnership"}],"\n                ",["$","option",null,{"value":"gaushala-collaboration","children":"Gaushala Collaboration"}],"\n            "]}],"\n            ",["$","div",null,{"className":"form-error","data-error-for":"interest","role":"alert"}],"\n          "]}]
+24:["$","div",null,{"className":"form-field","data-paint-fields":"","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-wall-area","children":"Approximate wall area"}],"\n            ",["$","input",null,{"className":"form-input","type":"text","id":"biz-wall-area","name":"wall_area","maxLength":60,"inputMode":"numeric","placeholder":"sq.ft., if you have a number"}],"\n          "]}]
+25:["$","div",null,{"className":"form-field","data-paint-fields":"","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-paint-format","children":"Paint format"}],"\n            ",["$","select",null,{"className":"form-select","id":"biz-paint-format","name":"paint_format","children":["\n              ",["$","option",null,{"value":"","children":"Not sure yet"}],"\n              ",["$","option",null,{"value":"distemper","children":"Distemper Paint"}],"\n              ",["$","option",null,{"value":"emulsion","children":"Emulsion Paint"}],"\n            "]}],"\n          "]}]
+26:["$","div",null,{"className":"form-field","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-requirement","children":"Approximate requirement"}],"\n            ",["$","input",null,{"className":"form-input","type":"text","id":"biz-requirement","name":"approximate_requirement","maxLength":100,"placeholder":"Quantity or scale, if known."}],"\n          "]}]
+27:["$","div",null,{"className":"form-field form-field--full","children":["\n            ",["$","label",null,{"className":"form-label","htmlFor":"biz-message","children":["About the project ",["$","span",null,{"className":"req","children":"*"}]]}],"\n            ",["$","textarea",null,{"className":"form-textarea","id":"biz-message","name":"message","required":true,"maxLength":2000,"rows":6,"placeholder":"Tell us what you need, where it is required, and what you would like to discuss."}],"\n            ",["$","div",null,{"className":"form-error","data-error-for":"message","role":"alert"}],"\n          "]}]
+28:["$","div",null,{"className":"calc-actions","children":["\n          ",["$","button",null,{"type":"submit","className":"btn btn--primary btn--lg","children":["\n            ",["$","span",null,{"data-submit-label":"","children":"Discuss a Project"}],"\n          "]}],"\n        "]}]
+2a:null
+8:C
+6:"$undefined"
+18:"$undefined"
+12:"$undefined"
