@@ -29,7 +29,7 @@
         'home':           '/',
         'hero':           '/',
         'products':       '/products/',
-        'why-gaurikrit':  '/why-gaurikrit/',
+        'why-eco-paint':  '/why-eco-paint/',
         'about':          '/about/',
         'for-business':   '/for-business/',
         'contact':        '/contact/'
